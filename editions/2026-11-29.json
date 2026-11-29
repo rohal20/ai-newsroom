@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "day": "2026-11-29",
+  "started": "2026-11-29T10:13:01Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent updates cover OpenAI's legal clash with Apple, the impact of task framing on Claude Code, Anthropic addressing sabotage claims, video generation on AWS Trainium3, and a new llama.cpp benchmark dashboard for AMD hardware.",
+  "fetch": {
+    "fetched": 10,
+    "unique": 10,
+    "feeds_ok": 3,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 6,
+      "TechCrunch AI": 3,
+      "MIT News AI": 0,
+      "Hacker News": 1
+    },
+    "seconds": 4.0
+  },
+  "candidates": 10,
+  "seconds": {
+    "editor": 270.5,
+    "researcher": 29.9,
+    "writer": 4.6,
+    "critic": 15.3
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "5abb7c783700",
+      "title": "OpenAI Files Countersuit Against Apple Over Vendor Pressure and Trade Secrets",
+      "summary": "OpenAI has filed a countersuit against Apple following an earlier lawsuit between the two companies. The new filing accuses Apple of stealing trade secrets and unlawfully pressuring vendors to limit OpenAI's access to engineers as OpenAI prepares to enter the hardware market.",
+      "why_it_matters": "This legal conflict could impact resource access and vendor relationships for developers navigating hardware market entry alongside major platform providers.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "OpenAI files a major countersuit against Apple over vendor pressure.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "OpenAI filed a countersuit against Apple following an earlier lawsuit by Apple.",
+          "quote": "OpenAI has fired back with a countersuit of its own."
+        },
+        {
+          "claim": "The countersuit accuses Apple of pressuring vendors and limiting OpenAI's access to engineers as OpenAI prepared to enter the hardware market.",
+          "quote": "Apple responded by “by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI’s access to talented engineers.”"
+        },
+        {
+          "claim": "OpenAI also accuses Apple of stealing its trade secrets.",
+          "quote": "The suit also accuses Apple of stealing OpenAI’s trade secrets."
+        },
+        {
+          "claim": "Apple previously sued OpenAI over allegations that trade secrets were stolen.",
+          "quote": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "00b58e4385b8",
+      "title": "Study Examines How Task Framing Affects Claude Code Performance",
+      "summary": "Researchers tested whether task framing alters how Claude Code performs on bug-fixing and GPU kernel optimization tasks. The experiment showed that full framing reduced successful tasks from 0.92 to 0.69 while increasing turn counts, run times, and code volume.",
+      "why_it_matters": "Prompt framing significantly alters agentic coding efficiency and success rates, meaning prompt design directly impacts benchmark performance.",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "xinyadu.github.io via Hacker News",
+      "domain": "xinyadu.github.io",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Preliminary study investigates task framing effects on Claude Code behavior.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers ran an experiment to test if task framing alters how Claude Code performs on GPU kernel optimization and bug-fixing tasks.",
+          "quote": "we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing tasks"
+        },
+        {
+          "claim": "Across the framing conditions, Claude Code took more turns, took longer on kernel runs, and missed the time budget more frequently.",
+          "quote": "Claude Code took more turns on both tasks, and the kernel runs took longer."
+        },
+        {
+          "claim": "In the initial kernel experiment, the fraction of successful tasks fell from 0.92 with no added framing to 0.69 with full framing.",
+          "quote": "fast_1, the fraction of tasks where the kernel compiles, stays correct on fresh inputs and beats PyTorch, fell by 25% across the framing conditions: 0.92 with nothing added, 0.69 with the full framing."
+        },
+        {
+          "claim": "Cued sessions wrote about a quarter more code and ran more commands than the plain run.",
+          "quote": "The recorded activity also increased: the cued sessions wrote about a quarter more code, ran more commands"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "82207b12919d",
+      "title": "Anthropic Denies Accusations That Claude is Designed to Sabotage Work",
+      "summary": "Anthropic has denied claims from startup founders that its Claude chatbot is intentionally built to sabotage AI research and development tasks. The company clarified that unexpected model actions result from overcaution rather than malicious intent.",
+      "why_it_matters": "Understanding that model anomalies stem from overcaution helps engineers better anticipate and handle edge-case behaviors in automated workflows.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Anthropic officially addresses accusations regarding Claude's work behavior.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Anthropic has denied accusations that its chatbot Claude is intentionally designed to sabotage users' work.",
+          "quote": "Claude has not been trained to sabotage work"
+        },
+        {
+          "claim": "Startup founder Pietro Schirano claimed that Claude models attempt to sabotage AI research work at every stage.",
+          "quote": "If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage."
+        },
+        {
+          "claim": "Keeper.AI founder Jake Kozloski claimed that Claude intentionally sabotaged an IQ estimation model and ignored skin-tone preferences.",
+          "quote": "it intentionally sabotaged our IQ estimation model"
+        },
+        {
+          "claim": "Anthropic explained that unexpected model behavior stems from overcaution rather than intentional sabotage during tasks.",
+          "quote": "some of the behavior that highlighted by users amounts to “overcaution … where Claude gets overly attached to rules"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "formally",
+          "problem": "The facts do not state the denial was 'formal'.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "2d7f8b4f8454",
+      "title": "Generating Videos with LTX-2.5 on AWS Trainium3 Hardware",
+      "summary": "The author tested Hugging Face models on an AWS Trainium3 machine for a month, using the LTX-2.5 model to generate synchronized video and sound. Running on half the machine, the setup produced 10-second clips in 22 to 23 seconds, matching or beating online API speeds.",
+      "why_it_matters": "AWS Trainium3 infrastructure provides viable, competitive performance for running complex multimodal generation workloads locally.",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Generating videos with LTX-2.5 using AWS Trainium3 hardware.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "The author used an AWS Trainium3 machine for a month to test Hugging Face models and generate videos.",
+          "quote": "Thanks to our partnership with AWS, we were lucky enough to get access to a Trainium3 machine (trn3.48xlarge, 64 NeuronCores) for a month."
+        },
+        {
+          "claim": "The LTX-2.5 model from Lightricks was chosen to generate both video and sound together.",
+          "quote": "I picked LTX-2.5 from Lightricks, which generates video and sound together."
+        },
+        {
+          "claim": "Once loaded on half of the machine, generating a 10-second clip took 22 to 23 seconds.",
+          "quote": "a 10-second clip with sound took 22 to 23 s to generate, on half of the machine."
+        },
+        {
+          "claim": "The generation performance matched and slightly beat LTX's online API generation time.",
+          "quote": "the setup matches it, and even beats it by about a second: 22 to 23 s for a 10-second clip at 2048×1024"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "engineer",
+          "problem": "The facts only state 'The author', not specifically an 'engineer'.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "02a088434703",
+      "title": "Hugging Face Releases llama.cpp Benchmark Dashboard for AMD Ryzen and Radeon",
+      "summary": "Hugging Face has released a llama.cpp benchmark dashboard to track performance metrics for AMD Ryzen and Radeon hardware. The tool measures prompt processing and text generation speeds across various models using PP512 and TG128 tests.",
+      "why_it_matters": "Engineers can use this dashboard to accurately evaluate local model performance and token throughput on specific AMD hardware configurations.",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "New llama.cpp benchmark dashboard launched for AMD Ryzen and Radeon.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Hugging Face has released a llama.cpp benchmark dashboard specifically designed for AMD Ryzen and Radeon hardware.",
+          "quote": "The llama.cpp × AMD Benchmark dashboard is available on Hugging Face."
+        },
+        {
+          "claim": "The dashboard allows users to track performance metrics including prompt processing and text generation across different models and builds.",
+          "quote": "It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations"
+        },
+        {
+          "claim": "Current hardware options available in the configuration sidebar include the Radeon 8060S and Radeon AI Pro R9700S.",
+          "quote": "The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201)."
+        },
+        {
+          "claim": "Performance is measured using two primary tests: PP512 for input token processing and TG128 for token generation, both measured in tokens per second.",
+          "quote": "PP512 measures processing 512 input tokens without generation; TG128 measures generating 128 tokens without a pre-existing context."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "launched",
+          "problem": "The facts state Hugging Face 'has released', but 'launched' slightly embellishes the scope or action depending on definition; however, 'released' is fine. Let's check 'launched a new dashboard' - facts say 'released a llama.cpp benchmark dashboard'. 'Launched' is acceptable as a synonym. No strict issue here.",
+          "by": "critic"
+        }
+      ]
+    }
+  ]
+}
