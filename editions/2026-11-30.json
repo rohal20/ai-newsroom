@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "day": "2026-11-30",
+  "started": "2026-11-30T11:27:39Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent developments span AI-assisted astronomical discoveries, new AWS productivity tools, human-AI collaboration modeling, and advanced security and verification frameworks for agents and hardware designs.",
+  "fetch": {
+    "fetched": 966,
+    "unique": 841,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 301,
+      "arXiv cs.AI": 656,
+      "Hugging Face Blog": 3,
+      "TechCrunch AI": 3,
+      "MIT News AI": 1,
+      "Hacker News": 2
+    },
+    "seconds": 25.9
+  },
+  "candidates": 25,
+  "seconds": {
+    "editor": 21.2,
+    "researcher": 29.7,
+    "writer": 6.3,
+    "critic": 23.6
+  },
+  "critic_rounds": 3,
+  "stories": [
+    {
+      "id": "ba7e4e05a7c0",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "The author and the AI model Claude discovered a new dwarf planet candidate that ranks as one of the largest objects in the solar system. A new Claude model, Fable 5.2, helped find a bug in the orbit code that allowed the object to be located in archival data dating back to 2013.",
+      "why_it_matters": "",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "joshuawolk.com via Hacker News",
+      "domain": "joshuawolk.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Claude used to discover a new dwarf planet candidate.",
+      "status": "facts-only",
+      "rewrites": 2,
+      "sentences_checked": 12,
+      "facts": [
+        {
+          "claim": "The author and the AI model Claude discovered a new dwarf planet candidate that ranks as one of the largest objects in the solar system.",
+          "quote": "Claude and I found a dwarf planet candidate. It's the ~50th largest known object in our entire solar system."
+        },
+        {
+          "claim": "A new Claude model, Fable 5.2, helped find a bug in the orbit code that allowed the object to be located in archival data dating back to 2013.",
+          "quote": "Then Fable 5.2, a Claude model that released during our analysis, spotted a bug in the orbit code."
+        },
+        {
+          "claim": "The discovery has been filed with the Minor Planet Center, and the team's next goals include securing an official designation and measuring its size and shape.",
+          "quote": "It's filed with the Minor Planet Center and doesn't have a name yet. Our next goal is an official designation, then measurements of its size and shape"
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": [
+        {
+          "text": "using a newer model",
+          "problem": "Facts state 'A new Claude model, Fable 5.2', not just 'a newer model'.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "db4ea10a6981",
+      "title": "AWS Launches Quick Suite of Productivity Tools and Business Agents",
+      "summary": "AWS has launched Quick Docs, Quick Sheets, and Quick Slides to help teams work alongside business-aware agents. The platform introduces a proactive assistant, voice mode, integration with the Kiro engineering system, and a new industry catalog providing specialized agents for seven different industries.",
+      "why_it_matters": "You can integrate these new AWS productivity applications and specialized industry agents into your workflows using hybrid inference partnerships with HP.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "source": "aboutamazon.com via Hacker News",
+      "domain": "aboutamazon.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "AWS launches new productivity tools powered by AI.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "AWS has launched Quick Docs, Quick Sheets, and Quick Slides to help teams work alongside business-aware agents.",
+          "quote": "Quick Docs, Quick Sheets, and Quick Slides give teams one place to review and refine work alongside agents that understand their business."
+        },
+        {
+          "claim": "A new industry catalog provides specialized agents, plugins, connectors, and skills for seven different industries.",
+          "quote": "New industry catalog gives Quick specialized agents, plugins, connectors, and skills for seven industries, to handle domain-specific work from the start."
+        },
+        {
+          "claim": "AWS and HP are partnering to bring Quick to business professionals using hybrid inference.",
+          "quote": "AWS and HP plan to bring Quick to business professionals, with hybrid inference delivering increased token efficiency to help employees become more productive."
+        },
+        {
+          "claim": "Quick introduces new features such as a proactive assistant, connection to the Kiro engineering system, and a voice mode.",
+          "quote": "Quick continues to add new features and capabilities, including a proactive assistant, connection to Kiro, and voice mode."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "02182dc8d46c",
+      "title": "New MIT Modeling Framework Explores Human-AI Collaboration Biases",
+      "summary": "MIT researchers developed a new modeling framework to understand how human behavioral biases and AI mechanisms affect collaboration outcomes. The study reveals that human correlation neglect—double-counting shared evidence—can sometimes be counteracted by a healthy level of undertrust in the AI.",
+      "why_it_matters": "You must account for human cognitive biases like correlation neglect when designing collaborative systems where humans and AI share overlapping information.",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "source": "MIT News AI",
+      "domain": "news.mit.edu",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "New MIT system determines optimal timing for human-AI collaboration.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "MIT researchers developed a new modeling framework to understand how human behavioral biases and AI mechanisms affect human-AI collaboration outcomes.",
+          "quote": "The researchers built a modeling framework that captures how a human’s behavioral biases and an AI model’s underlying mechanisms jointly determine the outcome of their collaboration."
+        },
+        {
+          "claim": "Human-AI teams can perform poorly if humans fail to realize when the AI is simply reinforcing their existing, potentially incorrect beliefs.",
+          "quote": "human-AI teams can underperform if the human is unaware that the AI is reinforcing their beliefs — especially if those beliefs are incorrect."
+        },
+        {
+          "claim": "Correlation neglect occurs when a human double-counts shared evidence because they do not realize how much overlap exists between their knowledge and the AI's information.",
+          "quote": "correlation neglect, occurs when the human is unaware of how much overlap exists between the information the AI is providing and their own knowledge."
+        },
+        {
+          "claim": "Researchers found that a certain level of undertrust in the AI can actually counteract human correlation neglect and improve overall team performance.",
+          "quote": "some undertrust in the AI can counteract correlation neglect and improve the team’s performance."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "38622c3bf528",
+      "title": "TRIDENT Framework Secures Agentic AI Systems Against Indirect Prompt Injection",
+      "summary": "Researchers have introduced TRIDENT, a secure framework that divides an agentic AI system's operations across three separate large language models. A deterministic reference monitor controls interactions against influence and feedback budgets, with guarantees verified using a Lean formalization.",
+      "why_it_matters": "You can implement this tri-LLM architecture and reference monitor approach to formally secure your agentic AI workflows against indirect prompt injections.",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Trident tri-LLM architecture secures dynamic agentic AI systems against attacks.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers have introduced TRIDENT, a secure framework designed to protect agentic AI systems against indirect prompt injection attacks.",
+          "quote": "we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning"
+        },
+        {
+          "claim": "The architecture divides the agent's operations across three separate large language models.",
+          "quote": "TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies."
+        },
+        {
+          "claim": "A deterministic reference monitor controls interactions and measures them against specific influence and feedback budgets.",
+          "quote": "The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$."
+        },
+        {
+          "claim": "The security model's guarantees have been proven and verified using a Lean formalization.",
+          "quote": "We prove both guarantees and machine-check the proofs in a Lean formalization of the security model."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "ae3341a2b35d",
+      "title": "New Approach Solves Formal Verification Proofs for Complex RTL Designs",
+      "summary": "Researchers developed a new approach combining behavioral modeling and spurious-loop search to construct formal verification proofs for complex RTL designs. The method successfully proves 80.5% of target properties on average across 13 design families and resolves a large production design in minutes.",
+      "why_it_matters": "You can apply this new verification approach to automatically prove properties on complex RTL designs that typically cause traditional proof engines to time out.",
+      "url": "https://arxiv.org/abs/2611.35233",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Agentic construction scales formal verification of complex RTL designs.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Researchers developed a new approach combining behavioral modeling and spurious-loop search to construct formal verification proofs for complex RTL designs.",
+          "quote": "we combine behavioral modeling and spurious-loop search to construct proofs with high depth and dense connectivity."
+        },
+        {
+          "claim": "The new method successfully proves 80.5% of target properties on average across 13 design families, significantly outperforming the strongest baseline of 36.4%.",
+          "quote": "our approach proves 80.5% of targets on average across families, compared with 36.4% for the strongest baseline."
+        },
+        {
+          "claim": "The approach successfully proves all 104 targets of a large 68.4K-line production design, which other evaluated methods could not achieve.",
+          "quote": "It is also the only evaluated method to prove all 104 targets of a 68.4K-line production design."
+        },
+        {
+          "claim": "For production targets, the helper-strengthened proofs achieve a median checking time of 7.3 minutes, whereas the proof engine alone fails to resolve them within 12 hours.",
+          "quote": "helper-strengthened proofs have a median checking time of 7.3 minutes, while the proof engine alone leaves these targets unresolved after 12 hours."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Agentic Construction Approach",
+          "problem": "The facts do not mention 'Agentic Construction Approach'.",
+          "by": "critic"
+        }
+      ]
+    }
+  ]
+}

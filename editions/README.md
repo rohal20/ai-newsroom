@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Sunday 29 November 2026](2026-11-29.md): Recent updates cover OpenAI's legal clash with Apple, the impact of task framing on Claude Code, Anthropic addressing sabotage claims, video generation on AWS Trainium3, and a new llama.cpp benchmark dashboard for AMD hardware.
+**Latest:** [Monday 30 November 2026](2026-11-30.md): Recent developments span AI-assisted astronomical discoveries, new AWS productivity tools, human-AI collaboration modeling, and advanced security and verification frameworks for agents and hardware designs.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Mon 30 Nov 2026](2026-11-30.md) | Recent developments span AI-assisted astronomical discoveries, new AWS productivity tools, human-AI collaboration modeling, and advanced security and verification frameworks for agents and hardware designs. | 5 | 1 rewritten, 1 facts only |
 | [Sun 29 Nov 2026](2026-11-29.md) | Recent updates cover OpenAI's legal clash with Apple, the impact of task framing on Claude Code, Anthropic addressing sabotage claims, video generation on AWS Trainium3, and a new llama.cpp benchmark dashboard for AMD hardware. | 5 | 3 rewritten |
 | [Sat 28 Nov 2026](2026-11-28.md) | Recent updates include Google's faster DeepCrossAttention architecture, new native AI coding and visualization tools, an AMD benchmark dashboard from Hugging Face, and NVIDIA's Nemotron 3.5 Parse model. | 5 | 1 rewritten |
 | [Fri 27 Nov 2026](2026-11-27.md) | Recent updates cover Nvidia's export compliance pauses and new releases in document parsing, alongside academic frameworks for context scaling, agent memory, and mathematical formalization. | 5 | all approved |
