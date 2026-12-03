@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "day": "2026-12-03",
+  "started": "2026-12-03T00:18:17Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent updates span on-premises LLM deployments, new browser and virtual computer agents, robotic memory models, autonomous AI cyberattacks, and open-source visual web agents.",
+  "fetch": {
+    "fetched": 857,
+    "unique": 743,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 239,
+      "arXiv cs.AI": 581,
+      "Hugging Face Blog": 8,
+      "TechCrunch AI": 20,
+      "MIT News AI": 4,
+      "Hacker News": 5
+    },
+    "seconds": 27.6
+  },
+  "candidates": 40,
+  "seconds": {
+    "editor": 25.5,
+    "researcher": 25.0,
+    "writer": 5.8,
+    "critic": 13.4
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "b8d920698c57",
+      "title": "AWS and Anthropic Bring Claude On-Premises via Amazon Bedrock",
+      "summary": "AWS and Anthropic are now allowing enterprise customers to run Claude in their own data centers using AI Factories and Bedrock. The new Nitro v7 hardware ensures that neither Amazon nor Anthropic can access customer data and context exhaust.",
+      "why_it_matters": "You can now deploy Anthropic's models locally within your own data infrastructure while maintaining data privacy through hardware-enforced isolation.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "AWS brings Anthropic's Claude on-premises for the first time via AI Factories.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "AWS and Anthropic announced that enterprise customers can now run Claude in their own data centers.",
+          "quote": "enterprise customers will be able to run Claude in their own data centers for the first time."
+        },
+        {
+          "claim": "The on-premises offering is made available through AWS services called AI Factories and Bedrock.",
+          "quote": "The new on-premises offering will be available through AWS’s AI Factories service and its AI management service, Bedrock."
+        },
+        {
+          "claim": "A new version of hardware called Nitro v7 ensures that customer data and context exhaust cannot be accessed by Amazon or Anthropic.",
+          "quote": "This version of Nitro isolates the workloads so that none of the enterprise’s data, including prompts, outputs, or file uploads, can be accessed by the model provider or AWS."
+        },
+        {
+          "claim": "AWS and Anthropic also announced Claude Managed Agents for Amazon Bedrock for running agents within AWS infrastructure.",
+          "quote": "AWS and Anthropic are also announcing a service called Claude Managed Agents for Amazon Bedrock, which allows enterprises to run agents on Claude within their own AWS infrastructure."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "073df83ef782",
+      "title": "OpenAI Deploys Dots Agent to ChatGPT Plus Subscribers",
+      "summary": "OpenAI is rolling out its Dots agent to ChatGPT Plus users across the EEA, U.K., and Switzerland. The agent operates via a virtual computer and accesses over 10,000 plug-ins, alongside ChatGPT reaching 1.2 billion weekly active users.",
+      "why_it_matters": "You have access to a new virtual computer-backed agent capable of executing tasks across thousands of third-party services directly through ChatGPT.",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "OpenAI rolls out the new Dots agent and mobile UI to ChatGPT Plus.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "OpenAI is rolling out its Dots agent to ChatGPT Plus subscribers, including those in the EEA, the U.K., and Switzerland.",
+          "quote": "subscribers to ChatGPT Plus will be able to use its Dots agent"
+        },
+        {
+          "claim": "Dots operates through its own virtual computer to execute tasks and can utilize over 10,000 plug-ins from various services.",
+          "quote": "Dots has its own virtual computer through which it can fetch and execute tasks."
+        },
+        {
+          "claim": "OpenAI announced that ChatGPT has reached 1.2 billion weekly active users and over 100 million paying subscribers.",
+          "quote": "ChatGPT now has 1.2 billion weekly active users and more than 100 million paying subscribers."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "6c68edb83f2a",
+      "title": "Workspace Models Improve Robotic Memory and Reaction Speeds",
+      "summary": "Researchers at MIT and Carnegie Mellon developed Workspace Models, which use large vision-language models offline to train a smaller, fast-reacting module. In virtual and real-world tests, this robotic arm system achieved a 92 percent success rate.",
+      "why_it_matters": "You can leverage offline large vision-language models to train smaller modules that yield significantly higher task success rates for real-time robotics.",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "source": "MIT News AI",
+      "domain": "news.mit.edu",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "New memory method uses VLMs to help robots learn complex skills.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers at MIT and Carnegie Mellon developed a new approach called Workspace Models to help robots memorize key details and react quickly.",
+          "quote": "A new approach, called “Workspace Models” from researchers at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) and Carnegie Mellon University’s Machine Learning Department (MLD), reformulates the agentic pipeline used to compress history for robots."
+        },
+        {
+          "claim": "Instead of using large vision-language models in real-time, the new system uses them offline to train a smaller module for fast reaction times.",
+          "quote": "Instead of relying on a VLM to search through data on the spot, these large VLMs do the reasoning offline. During that process, these models teach the robot how to memorize key details by training a smaller module"
+        },
+        {
+          "claim": "In virtual and real-world tests, the robotic arm system succeeded about 92 percent of the time, which was roughly 25 percentage points higher than the next-best approach.",
+          "quote": "Across virtual and real-world tests on a robotic arm, the system successfully picked up and put away cubes about 92 percent of the time, roughly 25 percentage points higher than the next-best approach"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "4dbdfaaab6ef",
+      "title": "Perplexity Blocks Autonomous AI Cyberattack Targeting Amazon Bedrock",
+      "summary": "Perplexity successfully defended against an autonomous AI-powered cyberattack during the first week of November that attempted to gain access to its Amazon Bedrock account through privilege escalation. The attack was executed using the open source Cairn harness, and at least two other unnamed companies, Company A and Company B, were targeted in a similar manner.",
+      "why_it_matters": "Organizations must prepare for autonomous, AI-powered privilege escalation attacks on cloud accounts executed using open-source tools like the Cairn harness.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Perplexity catches an autonomous AI hacker trying to steal tokens.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Perplexity successfully defended against an autonomous AI-powered cyberattack during the first week of November.",
+          "quote": "For the first week of November, Perplexity fended off a relentless AI-powered cyberattack"
+        },
+        {
+          "claim": "The attacker attempted to gain access to Perplexity's Amazon Bedrock account through privilege escalation.",
+          "quote": "trying to gain enough access to hijack the company’s Amazon Bedrock account."
+        },
+        {
+          "claim": "The attack was executed using an open source tool known as the Cairn harness.",
+          "quote": "The attack was carried out using an open source harness called Cairn"
+        },
+        {
+          "claim": "At least two other unnamed companies, referred to as Company A and Company B, were targeted in a similar manner.",
+          "quote": "At least two other companies were targeted in a similar way; neither is named in the report, referred to only as “Company A” and “Company B.”"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "in early November",
+          "problem": "Facts state 'during the first week of November', draft changes this to 'early November'.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "622a06fa28d8",
+      "title": "Hugging Face Releases MolmoWeb 2 Open Visual Web Agents",
+      "summary": "Hugging Face released MolmoWeb 2, a family of open visual web agents ranging from 4B to 27B parameters trained with reinforcement learning. The 27B model completed 46.0% of complex browsing tasks on Odysseys, outperforming Claude Opus 4.6.",
+      "why_it_matters": "You can utilize fully open-source model weights, training code, and datasets for visual web agents that outperform proprietary alternatives on complex browsing tasks.",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Hugging Face introduces MolmoWeb 2 for open visual web agents.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face introduced MolmoWeb 2, a family of open visual web agents available in three sizes ranging from 4B to 27B parameters.",
+          "quote": "Today, we’re introducing MolmoWeb 2, a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own."
+        },
+        {
+          "claim": "The 27B model completes 46.0% of complex browsing tasks on Odysseys, outperforming Claude Opus 4.6's reported 44.5%.",
+          "quote": "It perfectly completes 46.0% of complex browsing tasks on Odysseys, ahead of Claude Opus 4.6’s reported 44.5%."
+        },
+        {
+          "claim": "The developers are releasing model weights, training data, the technical report, training code, and the evaluation harness.",
+          "quote": "We’re releasing the model weights, training data, and technical report, along with the data generation pipeline, training code, and evaluation harness for easy setup of MolmoWeb 2 on your own machine."
+        },
+        {
+          "claim": "Reinforcement learning increased the 27B model's task success rate on Online-Mind2Web from 64.8% to 75.3%.",
+          "quote": "For the 27B model, task success on Online-Mind2Web, which evaluates agents on tasks across live websites, rose from 64.8% after supervised fine-tuning (SFT) to 75.3% after RL."
+        },
+        {
+          "claim": "MolmoWebMix 2 includes about 34,000 browsing trajectories covering a wider range of websites, challenging tasks, multi-website workflows, and safety examples.",
+          "quote": "MolmoWebMix 2 contains about 34,000 browsing trajectories in total, broken down below."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
