@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Thursday 03 December 2026](2026-12-03.md): Recent updates span on-premises LLM deployments, new browser and virtual computer agents, robotic memory models, autonomous AI cyberattacks, and open-source visual web agents.
+**Latest:** [Friday 04 December 2026](2026-12-04.md): Recent AI releases include massive multimodal models like MiniMax-M4 and Qwen4-35B-A3B, high-speed image generation with FLUX 3.1, 3D-grounded vision models in Molmo 3, and increased regulatory scrutiny facing Nvidia.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Fri 04 Dec 2026](2026-12-04.md) | Recent AI releases include massive multimodal models like MiniMax-M4 and Qwen4-35B-A3B, high-speed image generation with FLUX 3.1, 3D-grounded vision models in Molmo 3, and increased regulatory scrutiny facing Nvidia. | 5 | 1 facts only |
 | [Thu 03 Dec 2026](2026-12-03.md) | Recent updates span on-premises LLM deployments, new browser and virtual computer agents, robotic memory models, autonomous AI cyberattacks, and open-source visual web agents. | 5 | 1 rewritten |
 | [Tue 01 Dec 2026](2026-12-01.md) | Recent releases and evaluations bring new open-weight models, safety benchmarks, and inference monitoring tools to enterprise and research AI workflows. | 5 | 2 rewritten |
 | [Mon 30 Nov 2026](2026-11-30.md) | Recent developments span AI-assisted astronomical discoveries, new AWS productivity tools, human-AI collaboration modeling, and advanced security and verification frameworks for agents and hardware designs. | 5 | 1 rewritten, 1 facts only |

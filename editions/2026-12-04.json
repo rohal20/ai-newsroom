@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "day": "2026-12-04",
+  "started": "2026-12-04T03:04:22Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent AI releases include massive multimodal models like MiniMax-M4 and Qwen4-35B-A3B, high-speed image generation with FLUX 3.1, 3D-grounded vision models in Molmo 3, and increased regulatory scrutiny facing Nvidia.",
+  "fetch": {
+    "fetched": 593,
+    "unique": 524,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 149,
+      "arXiv cs.AI": 408,
+      "Hugging Face Blog": 10,
+      "TechCrunch AI": 17,
+      "MIT News AI": 4,
+      "Hacker News": 5
+    },
+    "seconds": 15.5
+  },
+  "candidates": 40,
+  "seconds": {
+    "editor": 22.1,
+    "researcher": 33.1,
+    "writer": 8.3,
+    "critic": 21.6
+  },
+  "critic_rounds": 3,
+  "stories": [
+    {
+      "id": "386f9e1a0080",
+      "title": "MiniMax-M4 Released as Open-Weight Multimodal MoE Model",
+      "summary": "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model with 2.74 trillion parameters and a 1-million-token context window. It utilizes MiniMax Sparse Attention 2 and MFlashKV to offload runtime KV caches to SSDs while demonstrating strong performance on long-horizon coding tasks.",
+      "why_it_matters": "You can leverage its 1-million-token context window and SSD-offloaded KV caches to handle long-horizon coding and agentic workflows more efficiently.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "github.com via Hacker News",
+      "domain": "github.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "MiniMax-M4 released as an open-weight, natively multimodal MoE model.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model featuring 2.74 trillion total parameters and a 1-million-token context window.",
+          "quote": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window."
+        },
+        {
+          "claim": "The developers introduced MiniMax Sparse Attention 2 and MFlashKV to allow runtime KV caches to be offloaded to SSDs.",
+          "quote": "we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency."
+        },
+        {
+          "claim": "The model's capabilities are consolidated using multi-teacher on-policy distillation after scaling out reinforcement learning training across multiple clusters.",
+          "quote": "scale in by consolidating their capabilities into a single unified model via multi-teacher on-policy distillation (MOPD)."
+        },
+        {
+          "claim": "MiniMax-M4 demonstrates competitive performance on long-horizon coding and agentic tasks while achieving high inference efficiency.",
+          "quote": "demonstrating competitive performance on long-horizon coding and agentic tasks. At the same time, it delivers high inference efficiency"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "60c467420047",
+      "title": "FLUX 3.1 Image Model Launched for Fast Generation and Editing",
+      "summary": "BFL has released FLUX 3.1 Image, an AI model capable of generating images at speeds from 1 MP in 3 seconds up to 16 MP in under 15 seconds. The model is available immediately through Image Studio and the BFL API in fast and quality pricing tiers.",
+      "why_it_matters": "You can integrate FLUX 3.1 into applications via the BFL API for rapid, scalable image generation and editing starting at $0.015 per megapixel.",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "source": "bfl.ai via Hacker News",
+      "domain": "bfl.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Flux 3.1 image generation model announced.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "BFL has introduced FLUX 3.1 Image, an AI model for generating and editing images quickly.",
+          "quote": "We’re introducing FLUX 3.1 Image. Generate and edit images in 3 seconds."
+        },
+        {
+          "claim": "The model generates images at speeds ranging from 1 MP in 3 seconds up to 16 MP in under 15 seconds.",
+          "quote": "It generates at resolutions from 1 MP in 3 seconds to 16 MP in under 15 seconds."
+        },
+        {
+          "claim": "Developers can use the fast mode for $0.015 per image at 1 MP, or the quality mode for $0.030 per image at 1 MP.",
+          "quote": "Use fast for high-volume generation and editing, at $0.015 per image at 1 MP. Choose quality when typography, fine detail, or consistency across multiple references matter more, at $0.030 per image at 1 MP."
+        },
+        {
+          "claim": "FLUX 3.1 Image is available immediately in Image Studio and via the BFL API.",
+          "quote": "FLUX 3.1 Image is available today in Image Studio and through the BFL API."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "dbb2285f26a4",
+      "title": "Alibaba Qwen Team Releases Qwen4-35B-A3B",
+      "summary": "The Alibaba Qwen Team released Qwen4-35B-A3B on Hugging Face as a natively multimodal Mixture-of-Experts model with roughly 35 billion main parameters and a 1M token context window. Licensed under Apache-2.0, it features day-0 ecosystem support across tools like transformers, llama.cpp, and vLLM.",
+      "why_it_matters": "You can immediately deploy this Apache-2.0 licensed, million-token context model using standard inference engines like vLLM and llama.cpp.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Qwen 4 released for cutting-edge on-device intelligence.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "The Alibaba Qwen Team released the Qwen4-35B-A3B model on Hugging Face.",
+          "quote": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!"
+        },
+        {
+          "claim": "The model is a natively multimodal Mixture-of-Experts with roughly 35 billion main parameters and a 1M token context window.",
+          "quote": "It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports native text, image, and video inputs, a 1M token context window, and is licensed under Apache-2.0."
+        },
+        {
+          "claim": "The model is licensed under Apache-2.0.",
+          "quote": "It supports native text, image, and video inputs, a 1M token context window, and is licensed under Apache-2.0."
+        },
+        {
+          "claim": "Day-0 ecosystem support was shipped across various tools including transformers, llama.cpp, and vLLM.",
+          "quote": "We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "c794660dc50f",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "Hugging Face introduced Molmo 3, a family of open-weight vision-language models featuring 3D geometry understanding and spatial reasoning. Molmo 3 comes in two sizes, 4B and 8B, and the release includes the training data and code.",
+      "why_it_matters": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Molmo 3 open vision-language model adds 3D understanding.",
+      "status": "facts-only",
+      "rewrites": 2,
+      "sentences_checked": 11,
+      "facts": [
+        {
+          "claim": "Hugging Face introduced Molmo 3, a family of open-weight vision-language models featuring 3D geometry understanding and spatial reasoning.",
+          "quote": "We're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning"
+        },
+        {
+          "claim": "Molmo 3 comes in two sizes, 4B and 8B, and the release includes the training data and code.",
+          "quote": "We're releasing Molmo 3 4B and 8B along with the data used to train them, and the training code"
+        },
+        {
+          "claim": "In evaluations, Molmo 3 outperformed closed models like Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction.",
+          "quote": "Molmo 3 outperforms closed models including Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction"
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": [
+        {
+          "text": "model weights",
+          "problem": "Facts state the release includes training data and code, but do not explicitly mention 'model weights' (though implied by open-weight, the exact term isn't in facts).",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "8b6fa013cae6",
+      "title": "Nvidia CEO Jensen Huang Faces Senate Scrutiny Over National Security and Chip Diversions",
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning from the Senate Banking, Housing and Urban Affairs Committee regarding national security concerns, chip smuggling to China, and his relationship with a former Megaspeed executive under federal investigation. In response, Huang stated that Nvidia plans to implement stronger compliance roles, enhanced security measures, and tracking technology.",
+      "why_it_matters": "Increased compliance requirements and tracking technologies for hardware shipments may impact how your organization procures and deploys enterprise AI chips.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Nvidia CEO Jensen Huang faces tough questioning in Senate hearing.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Nvidia CEO Jensen Huang faced intense questioning from the Senate Banking, Housing and Urban Affairs Committee regarding national security concerns and potential chip diversions to China.",
+          "quote": "The hearing with the Senate Banking, Housing and Urban Affairs Committee centered on whether Nvidia chips were diverted to China"
+        },
+        {
+          "claim": "Huang faced scrutiny over his relationship with Alice Huang, a former Megaspeed executive and alleged Chinese spy who is under federal investigation.",
+          "quote": "Huang has been under scrutiny since it came to light that he had been having an affair with Alice Huang, a former Megaspeed executive and alleged Chinese spy."
+        },
+        {
+          "claim": "Huang acknowledged that chip smuggling to China happens, though he disputed that Nvidia knowingly sold to customers who would divert the technology.",
+          "quote": "Under questioning, Huang acknowledged that chip smuggling to China occurs, but he disputed that Nvidia knowingly sold to customers it believed would divert chips."
+        },
+        {
+          "claim": "In response to the scrutiny, Huang stated that Nvidia plans to implement stronger controls, including new compliance roles, enhanced security measures, and tracking technology.",
+          "quote": "Huang said that Nvidia would strengthen controls, pointing to new compliance and intelligence roles at the company, a board oversight committee, enhanced physical and cybersecurity measures"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
