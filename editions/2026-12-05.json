@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "day": "2026-12-05",
+  "started": "2026-12-05T10:33:15Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.8-flash",
+  "one_line": "Today's updates cover a massive US chipmaking expansion by TSMC alongside open-source releases in 3D vision, on-device multimodal models, and compressed robotics AI.",
+  "fetch": {
+    "fetched": 18,
+    "unique": 18,
+    "feeds_ok": 4,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 7,
+      "TechCrunch AI": 8,
+      "MIT News AI": 2,
+      "Hacker News": 1
+    },
+    "seconds": 6.4
+  },
+  "candidates": 18,
+  "seconds": {
+    "editor": 7.4,
+    "researcher": 164.5,
+    "writer": 104.0,
+    "critic": 22.4
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "0e8759300aa8",
+      "title": "TSMC Adds $100 Billion to Arizona Chip Campus",
+      "summary": "TSMC has committed an additional $100 billion to its chip manufacturing site in Arizona, bringing its total investment there to $265 billion. CEO C.C. Wei announced the expansion at a groundbreaking event for the campus's fifth wafer factory, attended by leaders from Apple, AMD, Broadcom, and Qualcomm.",
+      "why_it_matters": "The massive capital injection signals a significant long-term increase in domestic advanced semiconductor manufacturing capacity for US-based hardware and AI developers.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "TSMC commits an additional $100B to Arizona chip manufacturing, impacting global AI hardware supply.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 5,
+      "facts": [
+        {
+          "claim": "TSMC plans to invest an additional $100 billion into its chip-making campus located in Arizona.",
+          "quote": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories."
+        },
+        {
+          "claim": "TSMC's CEO announced the investment during a groundbreaking event for the campus's fifth wafer factory.",
+          "quote": "The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory."
+        },
+        {
+          "claim": "TSMC CEO C.C. Wei committed to developing an advanced semiconductor ecosystem within the United States.",
+          "quote": "Anyway, I’m committed to build a most advanced ecosystem in the U.S."
+        },
+        {
+          "claim": "Major tech executives including Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan, and Qualcomm's Cristiano Amon attended the event.",
+          "quote": "Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks."
+        },
+        {
+          "claim": "Since launching in Phoenix in 2020 with a $12 billion plan, TSMC's total investment has expanded to $265 billion.",
+          "quote": "In 2020, TSMC selected Phoenix for its first advanced U.S. chip manufacturing site, a decision that began with a $12 billion investment and has since grown to $265 billion"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "c794660dc50f",
+      "title": "Molmo 3 Releases Open 3D Vision-Language Models",
+      "summary": "The Molmo 3 family introduces open 4B and 8B parameter vision-language models capable of 3D grounding, spatial reasoning, and scene geometry understanding. Trained on 22.32 million examples across 11 new datasets, the models beat Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction benchmarks.",
+      "why_it_matters": "Researchers and engineers gain access to fully open weights, code, and training data for spatial AI tasks that previously required proprietary vision models.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Molmo 3 introduces 3D spatial understanding and grounding to open-source vision-language models.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Molmo 3 is an open vision-language model family that adds 3D grounding, spatial reasoning, and scene geometry understanding to previous capabilities.",
+          "quote": "We're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning"
+        },
+        {
+          "claim": "The release includes 4B and 8B parameter model versions along with the underlying training data and code.",
+          "quote": "We're releasing Molmo 3 4B and 8B along with the data used to train them, and the training code"
+        },
+        {
+          "claim": "Molmo 3 outperformed closed-source models such as Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction benchmarks.",
+          "quote": "In our evaluations, Molmo 3 outperforms closed models including Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction"
+        },
+        {
+          "claim": "The second training stage of Molmo 3 incorporated 22.32 million unique training examples across geometry, grounding, and embodied data.",
+          "quote": "This second stage combines Molmo 2's supervised fine-tuning data, examples from the first stage, and new grounding, geometry, and embodied data, drawing on 22.32 million unique training examples."
+        },
+        {
+          "claim": "The creators built 11 new datasets using curation, synthetic generation, and human annotation to address limitations in existing 3D spatial data.",
+          "quote": "To address these gaps, we built 11 new datasets using human annotation, synthetic generation, and data curation."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "dbb2285f26a4",
+      "title": "Alibaba Releases Qwen4-35B-A3B Multimodal MoE Model",
+      "summary": "Alibaba's Qwen Team has published Qwen4-35B-A3B under an Apache-2.0 license, featuring roughly 56 billion total parameters with about 3.8 billion active per token. The model natively processes text, image, and video inputs across a 1 million token context window and supports four tunable reasoning levels.",
+      "why_it_matters": "You can immediately deploy an open-license, sparse multimodal model across existing tools like transformers, llama.cpp, and vLLM with low active parameter overhead.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Qwen 4 release targets edge devices with high-capability on-device intelligence.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "The Alibaba Qwen Team has released the Qwen4-35B-A3B model on Hugging Face.",
+          "quote": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!"
+        },
+        {
+          "claim": "Qwen4-35B-A3B is a multimodal Mixture-of-Experts model containing roughly 56 billion total parameters, with about 3.8 billion active parameters per token.",
+          "quote": "It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total)."
+        },
+        {
+          "claim": "The model natively processes text, image, and video inputs, offers a 1 million token context window, and is distributed under the Apache-2.0 license.",
+          "quote": "It supports native text, image, and video inputs, a 1M token context window, and is licensed under Apache-2.0."
+        },
+        {
+          "claim": "Qwen4-35B-A3B launched with immediate, day-0 ecosystem support across several frameworks, including transformers, llama.cpp, and vLLM.",
+          "quote": "Qwen4-35B-A3B ships with day-0 support in transformers, llama.cpp, vLLM, SGLang, Inference Providers, and Inference Endpoints."
+        },
+        {
+          "claim": "Users can adjust the model's reasoning effort across four discrete settings, with 'high' applied by default.",
+          "quote": "You can control reasoning effort directly, it takes four values (\"xhigh\", \"high\", \"low\", or \"off”) and defaults to high if no value is provided."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "294380d1fa5d",
+      "title": "Ash Compresses Open Physical AI for Edge Hardware",
+      "summary": "Using Multiverse Computing's CompactifAI technology, the new Ash robotic models compress Physical Intelligence's open-source π0.5 model by roughly 60%. The resulting Ash-Droid and Ash-Libero versions cut memory in half, run 40% to 50% faster, and beat the original model on both the MolmoSpaces and RoboLab benchmarks.",
+      "why_it_matters": "Robotics developers can now execute high-performing physical manipulation policies directly on off-the-shelf edge computers without exceeding hardware memory limits.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "New Physical AI model tailored specifically for edge robotics and embodied AI.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Ash was created by applying Multiverse Computing's CompactifAI compression technology to Physical Intelligence's π0.5 open-source robotic model.",
+          "quote": "Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence."
+        },
+        {
+          "claim": "Ash is released in two versions—Ash-Droid and Ash-Libero—which are approximately 60% smaller, require half the memory, and run 40% to 50% faster than the original.",
+          "quote": "It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and runs in 40-50% less time with half the memory."
+        },
+        {
+          "claim": "Unlike the original model which exceeds memory limits, the Ash model is designed to operate on off-the-shelf edge computers.",
+          "quote": "Most importantly, it fits on an off-the-shelf edge computer, where the original, as released, runs out of memory."
+        },
+        {
+          "claim": "Ash-Droid outperformed the original π0.5 DROID on the MolmoSpaces benchmark with a 30.8% mean success rate across nine tasks compared to 20.5%.",
+          "quote": "MolmoSpaces, mean of 9 tasks: 30.8% for Ash-Droid (1.51B parameters), 20.5% for the original π0.5 DROID (3.62B)."
+        },
+        {
+          "claim": "On NVIDIA's RoboLab benchmark of 120 manipulation tasks, Ash-Droid achieved a 41.8% success rate versus 30.6% for the original model.",
+          "quote": "RoboLab, 120 tasks: 41.8% success rate for Ash-Droid (1.51B parameters), 30.6% for the original π0.5 DROID (3.62B)."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "89c5d2b005a4",
+      "title": "Tether AI Introduces Sub-1B Parameter VisionPsy2 Models",
+      "summary": "Tether AI Research has released VisionPsy2-850M and VisionPsy2-490M under an Apache 2.0 license in safetensors and GGUF formats. Both models support multi-turn dialogues and multi-image reasoning, running in under 4 seconds with 1.2 GB of memory or less on a Galaxy S26+.",
+      "why_it_matters": "Edge developers can deploy multi-image reasoning capabilities on mobile devices with low-second latency and minimal RAM footprints.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Pushes sub-1B parameter limits for running vision-language models directly on edge hardware.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Tether AI Research launched VisionPsy2, introducing two lightweight multimodal models engineered specifically for edge execution: VisionPsy2-850M and VisionPsy2-490M.",
+          "quote": "Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family."
+        },
+        {
+          "claim": "VisionPsy2-850M achieved an average score of 69.30 across 26 benchmarks, outperforming several larger models up to 5.3 times its size.",
+          "quote": "Our flagship model VisionPsy2-850M averages 69.30 across 26 multimodal benchmarks¹, the highest score of any VLM below 4B parameters we evaluated. It outperforms models up to 5.3× its size"
+        },
+        {
+          "claim": "On a Galaxy S26+, VisionPsy2-850M responds in under 4 seconds using 1.2 GB of memory, whereas VisionPsy2-490M responds in 2.9 seconds with 0.8 GB of memory.",
+          "quote": "VisionPsy2-850M answers in under 4 seconds using 1.2 GB of memory on a Galaxy S26+², while every model of comparable accuracy is 1.8–3.9x slower and needs 1.5–3.9x more memory. VisionPsy2-490M keeps 88% of its performance while answering 23% faster (2.9 s) with 36% less memory (0.8 GB)."
+        },
+        {
+          "claim": "VisionPsy2-490M was created by pruning 44% of Qwen3.5-0.8B's parameters, yet it still scored higher than its original source model.",
+          "quote": "Using depth, MLP width and vocabulary pruning, followed by distillation-based recovery, we cut 44% of Qwen3.5-0.8B's parameters, and the resulting VisionPsy2-490M still scores higher than the original"
+        },
+        {
+          "claim": "Both models introduce new capabilities to the VisionPsy family, including multi-turn conversations and reasoning across multiple images.",
+          "quote": "Both models are new to the VisionPsy family in reasoning across multiple images and holding aligned, multi-turn conversations"
+        },
+        {
+          "claim": "The models have been released under an Apache 2.0 license with open weights provided in safetensors and GGUF formats.",
+          "quote": "Both models are released under Apache 2.0 with open weights in safetensors and GGUF for research and educational purposes."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "sub-second to",
+          "problem": "The facts state response times are under 4 seconds and 2.9 seconds; there is no mention of sub-second latency.",
+          "by": "critic"
+        }
+      ]
+    }
+  ]
+}
