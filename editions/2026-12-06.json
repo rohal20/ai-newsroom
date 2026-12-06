@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "day": "2026-12-06",
+  "started": "2026-12-06T10:14:29Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent AI developments include superior agent memory via SQL search, the Qwen4-35B-A3B and Molmo 3 model releases, newly discovered cryptography vulnerabilities, and Microsoft's launch of MAI Transcribe 2.5.",
+  "fetch": {
+    "fetched": 17,
+    "unique": 17,
+    "feeds_ok": 4,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 5,
+      "TechCrunch AI": 5,
+      "MIT News AI": 2,
+      "Hacker News": 5
+    },
+    "seconds": 3.4
+  },
+  "candidates": 17,
+  "seconds": {
+    "editor": 136.3,
+    "researcher": 29.1,
+    "writer": 6.4,
+    "critic": 12.9
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "25ccf90f4c6e",
+      "title": "Agentic Search Outperforms Traditional Memory Systems",
+      "summary": "Allowing an agent to run SQL queries and search over its own event log outperforms or matches specialised memory systems across major benchmarks. Traditional memory systems lose valuable task-relevant information during compression, whereas agentic search defers compression until query time.",
+      "why_it_matters": "You can improve agent performance on major benchmarks by using raw event logs with SQL search instead of losing critical details to premature compression.",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hatchery.build via Hacker News",
+      "domain": "hatchery.build",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Insightful analysis on the scaling laws and limitations of agent memory architectures.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Allowing an agent to run SQL queries and search over its own event log outperforms or matches specialised memory systems across major benchmarks.",
+          "quote": "Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks"
+        },
+        {
+          "claim": "Traditional memory systems lose valuable task-relevant information during compression, whereas agentic search defers compression until query time.",
+          "quote": "memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time."
+        },
+        {
+          "claim": "Supermemory encodes extracted facts into temporal graphs by batching multiple turns asynchronously.",
+          "quote": "Supermemory batches multiple turns asynchronously by default, allowing for an optional per turn extraction. Extracted facts are encoded into temporal graphs."
+        },
+        {
+          "claim": "Codex asynchronously summarises idle past sessions into markdown files within a specific directory linked to raw transcripts.",
+          "quote": "Codex asynchronously summarises idle past sessions into markdown files in a /memories directory, linked to their raw transcripts."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "dbb2285f26a4",
+      "title": "Alibaba Qwen Team Releases Qwen4-35B-A3B",
+      "summary": "The Alibaba Qwen Team released the Qwen4-35B-A3B model on Hugging Face with day-0 support across multiple tools like transformers, llama.cpp, and vLLM. The model is a natively multimodal Mixture-of-Experts with approximately 35B main parameters and a 1M token context window.",
+      "why_it_matters": "You can immediately deploy a 35B parameter multimodal Mixture-of-Experts model with a 1M token context window using standard tools like vLLM and llama.cpp.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Qwen 4 release brings advanced on-device intelligence capabilities.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "The Alibaba Qwen Team released the Qwen4-35B-A3B model on Hugging Face.",
+          "quote": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!"
+        },
+        {
+          "claim": "The model is a natively multimodal Mixture-of-Experts with approximately 35B main parameters and a 1M token context window.",
+          "quote": "It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports native text, image, and video inputs, a 1M token context window, and is licensed under Apache-2.0."
+        },
+        {
+          "claim": "Day-0 support is shipped across multiple tools including transformers, llama.cpp, and vLLM.",
+          "quote": "We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "c794660dc50f",
+      "title": "Hugging Face Introduces Molmo 3 Open Vision-Language Models",
+      "summary": "Hugging Face introduced Molmo 3, a new family of open vision-language models with open weights, data, and code in 4B and 8B sizes. The models integrate spatial and embodied reasoning, scene geometry understanding, and 3D grounding, outperforming certain closed models like Gemini 4 Argon and GPT-6 Astra on depth and normal predictions.",
+      "why_it_matters": "You can leverage open 3D-grounded vision-language models that outperform specific closed alternatives on depth and normal prediction tasks.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Molmo 3 introduces advanced 3D understanding to open vision-language models.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face introduced Molmo 3, a new family of open vision-language models with open weights, data, and code.",
+          "quote": "We're introducing Molmo 3, a vision-language family of models with open weights, data, and code"
+        },
+        {
+          "claim": "Molmo 3 integrates spatial and embodied reasoning, scene geometry understanding, and 3D grounding.",
+          "quote": "brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning"
+        },
+        {
+          "claim": "Molmo 3 outperforms certain closed models like Gemini 4 Argon and GPT-6 Astra on specific depth and normal predictions.",
+          "quote": "Molmo 3 outperforms closed models including Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction"
+        },
+        {
+          "claim": "The release includes two model sizes, Molmo 3 4B and 8B, along with their training data and code.",
+          "quote": "We're releasing Molmo 3 4B and 8B along with the data used to train them, and the training code"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "03ab832ce195",
+      "title": "OpenAI and Anthropic Discover Mathematical Weaknesses in Internet Cryptography",
+      "summary": "Researchers from OpenAI and Anthropic independently discovered mathematical weaknesses in existing internet cryptography, though the vulnerabilities do not pose an immediate public danger. In response, the companies limited access to their research and increased security around advanced models while major tech firms back the transition to post-quantum cryptography.",
+      "why_it_matters": "Major tech companies are backing the government's push to transition toward post-quantum cryptography following the discovery of these internet security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "OpenAI and Anthropic address newly discovered cryptographic vulnerabilities.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "OpenAI and Anthropic researchers independently discovered mathematical weaknesses in existing internet cryptography.",
+          "quote": "researchers at both companies had “separately found weaknesses in some of the cryptography that protects the internet.”"
+        },
+        {
+          "claim": "The discovered cryptographic vulnerabilities do not pose an immediate danger to the public.",
+          "quote": "their discoveries “aren’t an immediate threat to the public.”"
+        },
+        {
+          "claim": "Major tech companies are backing the government's push to transition toward post-quantum cryptography.",
+          "quote": "accelerate the transition” to post-quantum cryptography."
+        },
+        {
+          "claim": "Concerns over potential AI cyberattacks on encryption led to a major sell-off of cryptocurrencies like Bitcoin.",
+          "quote": "widespread sell off of Bitcoin and other cryptocurrencies as traders worried that they might be newly vulnerable to AI cyberattacks."
+        },
+        {
+          "claim": "OpenAI and Anthropic limited access to their research findings and increased security around their advanced models.",
+          "quote": "restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Concerns over potential AI cyberattacks on encryption led to a major sell-off of cryptocurrencies like Bitcoin.",
+          "problem": "Mention of cryptocurrencies like Bitcoin selling off is not present in the verified facts.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "a7a4aabf90b2",
+      "title": "MAI Transcribe 2.5 Availability and Benchmarks",
+      "summary": "MAI Transcribe 2.5 supports 65 languages and up to 10,000 keywords while ranking first on the FLEURS benchmark across 64 languages with an average word error rate of 4.5%. The model is priced at $0.10 per hour of audio and is available through Microsoft Foundry, OpenRouter, Microsoft Labs, and Vercel.",
+      "why_it_matters": "You can access a top-ranking speech recognition model on multiple platforms that supports 65 languages and costs $0.10 per hour of audio.",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "microsoft.ai via Hacker News",
+      "domain": "microsoft.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Microsoft announces MAI Transcribe 2.5 for improved speech recognition.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "The model supports 65 languages, up to 10,000 keywords, and is priced at $0.10 per hour of audio.",
+          "quote": "supports up to 10,000 keywords, and covers 65 languages, all at $0.10 per hour of audio."
+        },
+        {
+          "claim": "MAI Transcribe 2.5 ranks first on the FLEURS benchmark across 64 languages with an average word error rate of 4.5%.",
+          "quote": "MAI Transcribe 2.5 ranks first on FLEURS across 64 languages1, with an average word error rate of 4.5%"
+        },
+        {
+          "claim": "MAI Transcribe 2.5 is currently available through Microsoft Foundry, OpenRouter, Microsoft Labs, and Vercel.",
+          "quote": "MAI Transcribe 2.5 is available now through Microsoft Foundry, OpenRouter, Microsoft Labs, and Vercel."
+        }
+      ],
+      "dropped_facts": 2,
+      "first_issues": [
+        {
+          "text": "Microsoft Launches MAI Transcribe 2.5",
+          "problem": "The facts state the model is available through Microsoft Foundry etc., but do not state that Microsoft 'launched' it.",
+          "by": "critic"
+        }
+      ]
+    }
+  ]
+}
