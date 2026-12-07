@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Sunday 06 December 2026](2026-12-06.md): Recent AI developments include superior agent memory via SQL search, the Qwen4-35B-A3B and Molmo 3 model releases, newly discovered cryptography vulnerabilities, and Microsoft's launch of MAI Transcribe 2.5.
+**Latest:** [Monday 07 December 2026](2026-12-07.md): Today's AI developments span NSA cryptography policy discussions, open-source math assistants, token consumption in developer tools, UI design flaws in generated software, and novel algorithmic discoveries in integer multiplication.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Mon 07 Dec 2026](2026-12-07.md) | Today's AI developments span NSA cryptography policy discussions, open-source math assistants, token consumption in developer tools, UI design flaws in generated software, and novel algorithmic discoveries in integer multiplication. | 5 | all approved |
 | [Sun 06 Dec 2026](2026-12-06.md) | Recent AI developments include superior agent memory via SQL search, the Qwen4-35B-A3B and Molmo 3 model releases, newly discovered cryptography vulnerabilities, and Microsoft's launch of MAI Transcribe 2.5. | 5 | 2 rewritten |
 | [Sat 05 Dec 2026](2026-12-05.md) | Today's updates cover a massive US chipmaking expansion by TSMC alongside open-source releases in 3D vision, on-device multimodal models, and compressed robotics AI. | 5 | 1 rewritten |
 | [Fri 04 Dec 2026](2026-12-04.md) | Recent AI releases include massive multimodal models like MiniMax-M4 and Qwen4-35B-A3B, high-speed image generation with FLUX 3.1, 3D-grounded vision models in Molmo 3, and increased regulatory scrutiny facing Nvidia. | 5 | 1 facts only |

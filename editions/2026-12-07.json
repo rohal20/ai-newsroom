@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "day": "2026-12-07",
+  "started": "2026-12-07T11:24:29Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Today's AI developments span NSA cryptography policy discussions, open-source math assistants, token consumption in developer tools, UI design flaws in generated software, and novel algorithmic discoveries in integer multiplication.",
+  "fetch": {
+    "fetched": 492,
+    "unique": 427,
+    "feeds_ok": 5,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 141,
+      "arXiv cs.AI": 339,
+      "Hugging Face Blog": 3,
+      "TechCrunch AI": 4,
+      "MIT News AI": 0,
+      "Hacker News": 5
+    },
+    "seconds": 10.5
+  },
+  "candidates": 28,
+  "seconds": {
+    "editor": 15.4,
+    "researcher": 29.7,
+    "writer": 5.9,
+    "critic": 3.8
+  },
+  "critic_rounds": 1,
+  "stories": [
+    {
+      "id": "2fd1b547f226",
+      "title": "NSA Weighs Restrictions on AI-Powered Cryptography Work",
+      "summary": "The US National Security Agency is actively discussing potential restrictions on artificial intelligence-powered cryptography work. This topic recently drew significant community engagement on Hacker News with 345 points and 345 comments.",
+      "why_it_matters": "Engineers working on cryptography applications may soon face new regulatory compliance hurdles if official restrictions are enacted.",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "reuters.com via Hacker News",
+      "domain": "reuters.com",
+      "is_paper": false,
+      "text_source": "feed",
+      "editor_reason": "NSA weighing restrictions on AI-powered cryptography work.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "The discussion regarding this topic received 345 points and 345 comments on Hacker News.",
+          "quote": "Points: 345 # Comments: 345"
+        },
+        {
+          "claim": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 345 # Comments: 345",
+          "quote": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 345 # Comments: 345"
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": []
+    },
+    {
+      "id": "f2d94beae2b6",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "summary": "Researchers are working to make open-source AI models reliable research assistants specifically tailored for mathematicians. This initiative gained substantial attention on Hacker News, receiving 924 points and 322 comments.",
+      "why_it_matters": "Mathematical researchers can look forward to more dependable open-source tooling to assist with complex proofs and calculations.",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "hy.tencent.ai via Hacker News",
+      "domain": "hy.tencent.ai",
+      "is_paper": false,
+      "text_source": "feed",
+      "editor_reason": "Tencent releases tools making open-source models reliable assistants for mathematicians.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 924 # Comments: 322",
+          "quote": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 924 # Comments: 322"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "597141b7e5cc",
+      "title": "Claude Code Consumes User Tokens for Anthropic Feedback Drafts",
+      "summary": "Claude Code now automatically uses the user's own token budget to prepare feedback drafts for Anthropic without explicit prompting. The behavior sparked substantial discussion on Hacker News, accumulating 447 points and 122 comments.",
+      "why_it_matters": "Developers using Claude Code need to monitor their token consumption closely as background feedback generation quietly draws from their personal quotas.",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "twitter.com via Hacker News",
+      "domain": "twitter.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Discussion on Claude consuming user tokens to prepare bug reports for Anthropic.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Claude Code now uses the user's own tokens to prepare feedback drafts for Anthropic without being prompted.",
+          "quote": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted)."
+        },
+        {
+          "claim": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 447 # Comments: 122",
+          "quote": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 447 # Comments: 122"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "ee15c5b8f713",
+      "title": "Identifying and Avoiding LLM UI Smells in AI-Generated Software",
+      "summary": "AI-generated software frequently exhibits 'LLM UI smells,' characterized by unmotivated visual flourishes, distributional convergence toward average templates, and flashy styling driven by RLHF. Additionally, models can suffer from context leakage where internal prompt instructions bleed into user-facing copy.",
+      "why_it_matters": "Frontend engineers must actively audit AI-generated interfaces to strip out unrequested stylistic bloat and prevent internal prompt leakage.",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "gist.github.com via Hacker News",
+      "domain": "gist.github.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "A popular developer guide highlighting common LLM UI design anti-patterns.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "AI-generated software suffers from 'LLM UI smells,' which are unmotivated visual flourishes and layout choices similar to unnecessary camera moves in filmmaking.",
+          "quote": "The exact same sickness has infected AI-generated software. LLMs constantly inject the digital equivalent of unmotivated camera moves"
+        },
+        {
+          "claim": "One root cause of UI slop is Distributional Convergence, where unconstrained LLMs generate the statistical average of template pages scraped between 2019 and 2024.",
+          "quote": "LLMs generate the most probable next token. Unconstrained, an LLM's visual choices converge on the statistical average of every generic Tailwind/Dribbble/tutorial page scraped between 2019 and 2024"
+        },
+        {
+          "claim": "The RLHF 'Flamboyance' Trap causes models to favor flashy, high-effort styling because hasty reviewers tend to reward it over quiet, functional restraint.",
+          "quote": "Flashy marketing fluff, decorative badges, and whiz-bang styling score higher with hasty reviewers than quiet, functional restraint."
+        },
+        {
+          "claim": "Context leakage occurs when an LLM bleeds its internal prompt instructions, implementation details, or executive briefs into user-facing copy and headers.",
+          "quote": "When an LLM is prompted with implementation details, instructions, or goals, it frequently bleeds that internal prompt context into user-facing copy and decorative headers."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "c23e5b105743",
+      "title": "Exploring the Sub-N-Log-N Multiplication Algorithm Discovered by AI",
+      "summary": "Artificial intelligence has enabled algorithmic discoveries such as sub-n-log-n integer multiplication and matrix multiplication improvements. The new multiplication approach bypasses power-of-two widths by working over widths formed by distinct primes and performing Fast Fourier Transforms in parallel.",
+      "why_it_matters": "Understanding these AI-discovered algorithmic breakthroughs allows systems programmers to implement faster low-level arithmetic routines.",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "vitalik.eth.limo via Hacker News",
+      "domain": "vitalik.eth.limo",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Vitalik Buterin explores sub-n-log-n multiplication algorithms in AI math.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Artificial intelligence has recently achieved significant algorithmic discoveries, including sub-n-log-n integer multiplication and matrix multiplication improvements.",
+          "quote": "Recently, AI has made a significant number of algorithmic discoveries: sub-n-log-n integer multiplication, matrix multiplication in O(n9/4)"
+        },
+        {
+          "claim": "The classic algorithm for multiplying two integers relies on the Fast Fourier Transform (FFT) or number-theoretic transform (NTT).",
+          "quote": "The core ingredient is the Fast Fourier Transform (FFT) (note: sometimes you will see people saying \"number-theoretic transform\" (NTT) instead)."
+        },
+        {
+          "claim": "The improved algorithm works over a width that is a product of distinct primes instead of a power-of-two width.",
+          "quote": "Here, instead of working over a power-of-two width, we will work over a width that is a product of distinct primes."
+        },
+        {
+          "claim": "The core trick in the new approach is performing the FFTs along each dimension in parallel rather than one after the other.",
+          "quote": "Instead of doing the FFTs along each dimension (ie. each prime) one after the other, we do all of them in parallel."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
