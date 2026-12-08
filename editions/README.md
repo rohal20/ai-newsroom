@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Monday 07 December 2026](2026-12-07.md): Today's AI developments span NSA cryptography policy discussions, open-source math assistants, token consumption in developer tools, UI design flaws in generated software, and novel algorithmic discoveries in integer multiplication.
+**Latest:** [Tuesday 08 December 2026](2026-12-08.md): Recent AI developments span a human audit platform for a massive Lean proof, historical regulatory impacts on Chinese AI networking, a single-pass 512px image generation model, a learned iterative solver for cloth simulation, and a local-first agent tracing substrate.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Tue 08 Dec 2026](2026-12-08.md) | Recent AI developments span a human audit platform for a massive Lean proof, historical regulatory impacts on Chinese AI networking, a single-pass 512px image generation model, a learned iterative solver for cloth simulation, and a local-first agent tracing substrate. | 5 | 1 rewritten |
 | [Mon 07 Dec 2026](2026-12-07.md) | Today's AI developments span NSA cryptography policy discussions, open-source math assistants, token consumption in developer tools, UI design flaws in generated software, and novel algorithmic discoveries in integer multiplication. | 5 | all approved |
 | [Sun 06 Dec 2026](2026-12-06.md) | Recent AI developments include superior agent memory via SQL search, the Qwen4-35B-A3B and Molmo 3 model releases, newly discovered cryptography vulnerabilities, and Microsoft's launch of MAI Transcribe 2.5. | 5 | 2 rewritten |
 | [Sat 05 Dec 2026](2026-12-05.md) | Today's updates cover a massive US chipmaking expansion by TSMC alongside open-source releases in 3D vision, on-device multimodal models, and compressed robotics AI. | 5 | 1 rewritten |

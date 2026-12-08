@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "day": "2026-12-08",
+  "started": "2026-12-08T13:05:23Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent AI developments span a human audit platform for a massive Lean proof, historical regulatory impacts on Chinese AI networking, a single-pass 512px image generation model, a learned iterative solver for cloth simulation, and a local-first agent tracing substrate.",
+  "fetch": {
+    "fetched": 1295,
+    "unique": 1135,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 375,
+      "arXiv cs.AI": 901,
+      "Hugging Face Blog": 3,
+      "TechCrunch AI": 8,
+      "MIT News AI": 1,
+      "Hacker News": 7
+    },
+    "seconds": 63.0
+  },
+  "candidates": 35,
+  "seconds": {
+    "editor": 15.1,
+    "researcher": 74.1,
+    "writer": 15.5,
+    "critic": 13.0
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "8822ad2f64d6",
+      "title": "The Riemann Proof Atlas Organizes Distributed Human Audit of Lean Code",
+      "summary": "Anthropic researchers released a concise, 300,000-line Lean formalization rewrite of a Riemann hypothesis proof generated with Claude's help. The Riemann Proof Atlas was introduced as open infrastructure to divide this massive human review process into 802 individual source file units.",
+      "why_it_matters": "Mathematicians tackling massive formally verified codebases can utilize this open infrastructure to divide the massive human review process among many people.",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Human audit atlas released for Claude's 17.4M-line Lean 4 Riemann hypothesis proof.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Levent Alpoge announced a proof of the Riemann hypothesis generated with the help of Claude, featuring a massive Lean formalisation.",
+          "quote": "In November 2026 Levent Alp\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines."
+        },
+        {
+          "claim": "Anthropic researchers released a more concise, readable rewrite written by Claude consisting of about 300,000 lines of code.",
+          "quote": "Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was written by Claude: about 300,000 lines of code that compile against Mathlib and prove Mathlib's RiemannHypothesis using only Lean's three standard axioms."
+        },
+        {
+          "claim": "The Riemann Proof Atlas was introduced as an open infrastructure to divide the massive human review process among many mathematicians.",
+          "quote": "We describe the Riemann Proof Atlas, an open infrastructure for dividing that review among many mathematicians."
+        },
+        {
+          "claim": "The dependency graph extraction results in 802 source files that serve as individual review units.",
+          "quote": "the 802 source files it reaches, each under 1,500 lines, become review units, together with one unit that asks whether the formal statement says the classical Riemann hypothesis."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Lean 4",
+          "problem": "The facts mention Lean formalisation, but not specifically 'Lean 4'.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "9b4ea3bd6d90",
+      "title": "How Chinese Regulators' 2019 Mellanox Conditions Aided DeepSeek's Infrastructure",
+      "summary": "Chinese antitrust regulators conditioned their 2019 approval of Nvidia's Mellanox acquisition on keeping critical networking technology in China. The lab DeepSeek subsequently used this InfiniBand technology to compensate for bandwidth deficits in export-restricted H800 chips.",
+      "why_it_matters": "Hardware-level regulatory decisions can inadvertently provide domestic labs with the exact networking infrastructure needed to scale around export restrictions.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Nvidia's secret deal with Beijing regulators enabled DeepSeek's frontier LLM training.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "In 2019, Nvidia sought to acquire the Israeli networking firm Mellanox in a multi-billion dollar transaction.",
+          "quote": "moved to acquire Mellanox in a $6.9 billion deal."
+        },
+        {
+          "claim": "Chinese antitrust regulators conditioned their approval on provisions ensuring critical Mellanox technology would not be moved to the United States.",
+          "quote": "Chinese antitrust regulators wouldn’t approve the deal unless Nvidia agreed to several nonpublic provisions designed to ensure that Chinese companies could still access the tech"
+        },
+        {
+          "claim": "The Chinese AI lab DeepSeek used InfiniBand networking technology to compensate for limitations in export-restricted chips.",
+          "quote": "DeepSeek was using Nvidia H800 chips to train its model, an export-approved version of the H100 chips with slower communication links."
+        },
+        {
+          "claim": "DeepSeek researchers configured InfiniBand network systems to overcome bandwidth deficits in the H800 chips.",
+          "quote": "To compensate, each node is equipped with eight 400G InfiniBand (IB) CX7 NICs, enhancing scale-out capabilities to mitigate the bandwidth deficit"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "ea46cd47175c",
+      "title": "Jeveration Generates 512px Images in a Single Forward Pass Using a Frozen VLM",
+      "summary": "Researchers introduced Jeveration, a model built on a frozen Qwen3.5-4B backbone that generates 512x512 images in a single 78 ms forward pass. It uses a shared random state for global consistency and unifies text-to-image, image-to-image, and dense prediction in one architecture.",
+      "why_it_matters": "You can leverage a unified architecture to perform multiple image generation and prediction tasks efficiently through a frozen vision-language model backbone.",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source": "carol-lyh.github.io via Hacker News",
+      "domain": "carol-lyh.github.io",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Jeveration introduces frozen VLM processing 512px images as single-decision outputs.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers introduced Jeveration, a new model that generates 512x512 images in a single forward pass lasting 78 ms.",
+          "quote": "Jeveration generates a 512×512 image in 78 ms, up to 122× faster than existing unified models"
+        },
+        {
+          "claim": "Jeveration builds upon a frozen vision-language model, specifically utilizing a frozen Qwen3.5-4B backbone.",
+          "quote": "The backbone is a frozen Qwen3.5-4B with shared LoRA adapters."
+        },
+        {
+          "claim": "The model uses a shared random state to condition all positions and maintain global consistency during parallel predictions.",
+          "quote": "We therefore condition all positions on a shared random state to coordinate parallel predictions, so that each draw yields a different but coherent image."
+        },
+        {
+          "claim": "Jeveration unifies text-to-image generation, image-to-image generation, and dense prediction within a single architecture and checkpoint.",
+          "quote": "Beyond text-to-image generation, we further unify image-to-image generation and dense prediction within the same architecture, so that one checkpoint supports all three tasks"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "dfa41f005002",
+      "title": "Neural Deformable Optimizer Provides Learned Iterative Solver for Cloth Simulation",
+      "summary": "Researchers introduced NeDO, an unsupervised learned iterative solver for cloth simulation with 110K parameters that trains in under 2 hours on a single GPU. NeDO achieves a residual orders of magnitude lower than VBD and Newton solvers within the same wall-clock time.",
+      "why_it_matters": "Simulation pipelines can achieve significantly lower residuals within strict time budgets by replacing traditional solvers with lightweight, unsupervised learned models.",
+      "url": "https://zhoujingyu.com/nedo/",
+      "source": "zhoujingyu.com via Hacker News",
+      "domain": "zhoujingyu.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Neural Deformable Optimizer provides a learned iterative solver for cloth simulation.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers introduced Neural Deformable Optimizer (NeDO), a learned iterative solver designed for cloth simulation.",
+          "quote": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation."
+        },
+        {
+          "claim": "NeDO was trained in a fully unsupervised manner without a teacher solver or pre-existing simulation data, using the incremental potential as the training loss.",
+          "quote": "NeDO is trained fully unsupervised, without a teacher solver or simulation data: the incremental potential itself is the training loss."
+        },
+        {
+          "claim": "In performance comparisons, NeDO achieves a residual two orders of magnitude lower than VBD and four orders lower than Newton within the same wall-clock time.",
+          "quote": "NeDO reaches a residual two orders of magnitude lower than VBD and four orders lower than Newton in the same wall-clock time"
+        },
+        {
+          "claim": "The model has approximately 110K parameters and takes less than 2 hours to converge on a single commodity GPU.",
+          "quote": "With only around 110K parameters, NeDO is trained only on a small amount of single-layer garment data, and takes less than 2 hours on a single commodity GPU to converge."
+        },
+        {
+          "claim": "NeDO was released on December 6, 2026, by authors including Jingyu Zhou, Chenyang Zhou, Junjie Cao, Miles Macklin, and Anka He Chen.",
+          "quote": "Since we released NeDO on December 6, 2026, many people in the community have built exciting projects and demos with it."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "4bb387ccff0f",
+      "title": "TraceGate Introduces Cross-Runtime Trace Normalization for Local Agents",
+      "summary": "The authors present TraceGate, a local-first trace substrate and evaluation protocol evaluated on 235 local traces across heterogeneous runtimes. Graph-integrity checks achieved an F1 score of 0.968, significantly outperforming outcome-only gating.",
+      "why_it_matters": "Developers building local agents can implement structured graph-integrity checks to reliably catch execution faults that outcome-only metrics miss.",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "TraceGate introduces cross-runtime trace normalization and layered quality gates for local agents.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "The authors present TraceGate, a local-first trace substrate and evaluation protocol designed for heterogeneous agent runtimes.",
+          "quote": "We present TraceGate, a local-first trace substrate and evaluation protocol for heterogeneous agent runtimes."
+        },
+        {
+          "claim": "The study evaluates a Rust and Tauri prototype using a corpus of 235 local traces with 15,153 events across three source formats.",
+          "quote": "We study a working Rust and Tauri prototype using 235 local traces containing 15,153 events from three source formats."
+        },
+        {
+          "claim": "Graph-integrity checks achieve a recall of 93.7% and an F1 score of 0.968.",
+          "quote": "graph-integrity checks reach 93.7% and an F1 of 0.968"
+        },
+        {
+          "claim": "Outcome-only gating achieves a lower recall of 50.6%.",
+          "quote": "Outcome-only gating reaches 50.6% recall"
+        },
+        {
+          "claim": "The remaining misses in the evaluation are silent tool-output corruptions that maintain valid structure and success flags.",
+          "quote": "The remaining misses are all silent tool-output corruptions whose structure and success flags remain valid."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
