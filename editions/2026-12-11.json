@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "day": "2026-12-11",
+  "started": "2026-12-11T17:59:54Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.8-flash",
+  "one_line": "Today's updates cover Nvidia's tightened GPU export controls, Karman's $320M data center cooling funding, unified multimodal code generation with Qwen-SVG, agent tool fabrication defenses, and Google's first on-campus quantum installation at MIT.",
+  "fetch": {
+    "fetched": 597,
+    "unique": 530,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 155,
+      "arXiv cs.AI": 403,
+      "Hugging Face Blog": 12,
+      "TechCrunch AI": 13,
+      "MIT News AI": 8,
+      "Hacker News": 6
+    },
+    "seconds": 15.6
+  },
+  "candidates": 40,
+  "seconds": {
+    "editor": 78.7,
+    "researcher": 291.8,
+    "writer": 25.4,
+    "critic": 161.0
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "7c0c07d53168",
+      "title": "Nvidia Imposes End-to-End System Ownership and Monitoring to Curb Chip Diversion",
+      "summary": "Nvidia will switch to providing complete computer systems that it continues to own, requiring non-U.S. neoclouds to run its Fleet intelligence software, mandate end-user disclosures, and permit physical inspections. The changes follow suspicions that Megaspeed diverted restricted chips to a Shanghai site linked to Alice Huang, with whom CEO Jensen Huang admitted to poor judgment regarding an affair and personal device handling.",
+      "why_it_matters": "Non-U.S. cloud providers hosting Nvidia GPUs must implement Nvidia's monitoring software and submit to physical inspections and end-user disclosure rules.",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Nvidia CEO presents formal plans to Congress to prevent GPU diversion to sanctioned entities.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 6,
+      "facts": [
+        {
+          "claim": "Jensen Huang announced that Nvidia will shift to an end-to-end compliance model, supplying complete computer systems rather than individual components to cloud providers.",
+          "quote": "This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers."
+        },
+        {
+          "claim": "Nvidia will keep ownership of these systems, mandate disclosure of end users, and perform physical inspections to ensure security standards are met.",
+          "quote": "Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end users to Nvidia."
+        },
+        {
+          "claim": "All non-U.S. neocloud customers will be required to run Nvidia's Fleet intelligence software to monitor GPU activity.",
+          "quote": "the company will also now require all non-U.S. neocloud customers to use its Fleet intelligence software, which is an open source monitoring program that tracks GPU activity after deployment."
+        },
+        {
+          "claim": "The U.S. government suspects Singaporean company Megaspeed diverted restricted Nvidia chips to China, where they were installed in a Shanghai facility tied to executive Alice Huang.",
+          "quote": "Nvidia’s Blackwell semiconductors — which were not allowed to be exported to China — were installed in a Shanghai data center linked to Alice Huang."
+        },
+        {
+          "claim": "Jensen Huang admitted to poor judgment regarding an affair with alleged Chinese spy Alice Huang and the handling of his personal devices in China.",
+          "quote": "My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security. So did my handling of my devices."
+        },
+        {
+          "claim": "U.S. lawmakers intend to bring Huang back to testify again in January to address lingering questions about chip diversion.",
+          "quote": "Sen. Mark Warner (D-VA) already said he wants to call Huang back to testify in January."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "cae27a30d7f7",
+      "title": "Karman Industries Raises $320M to Build CO2-Based Data Center Cooling Systems",
+      "summary": "Karman Industries secured $320 million at a $1.6 billion post-money valuation in a round backed by Google and Microsoft to fund a Los Angeles-area factory. The startup's Heat Processing Unit uses carbon dioxide instead of water to extract heat from GPUs, moving 10 megawatts while cutting power use by 10% compared to five traditional chillers.",
+      "why_it_matters": "Data center operators can plan for waterless, higher-density GPU cooling deployments targeting commercial delivery in summer 2027.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Major $320M round for novel heat pumps to cool power-dense AI data centers.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Karman Industries raised $320 million at a $1.6 billion post-money valuation as it pivoted toward cooling data centers.",
+          "quote": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling."
+        },
+        {
+          "claim": "The funding round was led by Interlagos and Riot Ventures, with backing from tech giants such as Google and Microsoft.",
+          "quote": "The Series B round was led by Interlagos and Riot Ventures, with participation from Google, Microsoft, Jane Street, and other investors."
+        },
+        {
+          "claim": "Karman's Heat Processing Unit is designed to move 10 megawatts of heat, replacing five traditional chillers while consuming 10% less power.",
+          "quote": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+        },
+        {
+          "claim": "The cooling system uses carbon dioxide rather than water to extract heat from GPUs.",
+          "quote": "The system doesn’t use water, either, instead relying on carbon dioxide as the working fluid to move heat from GPUs out of the data center."
+        },
+        {
+          "claim": "Karman will use the new capital to construct a factory near Los Angeles, targeting summer 2027 to deliver its first commercial units.",
+          "quote": "The funding will help build the company’s Gigawerx-1 factory near Los Angeles, where it plans to produce its first commercial units in summer 2027."
+        },
+        {
+          "claim": "The startup has already seen customer demand exceeding 3 gigawatts, representing approximately 3,000 units.",
+          "quote": "Karman said it has customer demand for more than 3 gigawatts of HPUs, which would be about 3,000 units."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "2c61b796a68c",
+      "title": "Qwen-SVG Unifies Vision, Language, and Audio Generation via Executable Code",
+      "summary": "Researchers introduced Qwen-SVG to consolidate visual, linguistic, and acoustic generation into a single executable code-generation task validated across nine distinct tasks. The framework uses CodeAudio to represent speech, sound effects, and music via the modified discrete cosine transform, synthesizing audio through a JavaScript renderer.",
+      "why_it_matters": "Engineers can synthesize audio and multimodal outputs via pure code generation and JavaScript renderers without requiring separate acoustic model pipelines.",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Unifies vision, language, and audio generation via explicit code representations instead of raw tokens.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Researchers propose executable code as a unified representation to bridge the semantic gaps between text, visual, and acoustic signals.",
+          "quote": "To bridge this semantic gap in different representations, we propose executable code as a shared representation."
+        },
+        {
+          "claim": "The researchers introduced Qwen-SVG to consolidate vision, language, and audio generation into a single code generation task.",
+          "quote": "Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem."
+        },
+        {
+          "claim": "CodeAudio was developed to integrate speech, sound effects, and music into the code using the modified discrete cosine transform.",
+          "quote": "To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform."
+        },
+        {
+          "claim": "A JavaScript renderer uses the data in the code, such as quantized cosine coefficients and gains, to synthesize the audio waveform.",
+          "quote": "A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code."
+        },
+        {
+          "claim": "The unified multimodal code-generation approach was validated across nine distinct tasks.",
+          "quote": "Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "across nine benchmarks",
+          "problem": "The facts state the approach was validated across \"nine distinct tasks\", not \"benchmarks\".",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "1cb048ba5fe5",
+      "title": "In-Context Tool Registries Stop False Refusals but Require Retrieval Gates to Prevent Tool Fabrication",
+      "summary": "Experiments on a 41-tool drug-discovery agent showed that providing an in-context registry with an exhaustiveness statement stops false tool refusals but fails to prevent hallucinated tools. Supervised fine-tuning and DPO plateaued abstention on fake tools at 4% to 14%, whereas a zero-training retrieval gate eliminated fabrication across all test probes.",
+      "why_it_matters": "Developers building agentic tool pipelines need dedicated retrieval validation gates rather than relying on in-context registries or fine-tuning to stop models from calling imaginary tools.",
+      "url": "https://arxiv.org/abs/2612.15508",
+      "source": "arXiv cs.CL",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Reveals critical failure modes in LLM tool calling registries, specifically persistent fabrication.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers tested tool validation on a deployed drug-discovery agent operating with an authoritative 41-tool registry.",
+          "quote": "We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry."
+        },
+        {
+          "claim": "Providing the full registry in-context with an exhaustiveness statement largely resolves false denials of real tools.",
+          "quote": "Putting the complete registry in the context window, together with an explicit statement that it is exhaustive, removes false denial of real tools"
+        },
+        {
+          "claim": "Even when the complete registry is provided, the model fails to utilize it to prevent the fabrication of nonexistent tools.",
+          "quote": "The information is present, legible and declared complete, and the model does not use it for the one operation that requires it."
+        },
+        {
+          "claim": "Supervised fine-tuning and DPO training fail to solve the issue, as abstention on plausible fakes plateaus between 4% and 14%.",
+          "quote": "Across four rounds of contrastive SFT and one DPO round, abstention on plausible fakes plateaus at 4-14% against 43% [33,52] for the un-specialized base model"
+        },
+        {
+          "claim": "A zero-training retrieval gate successfully prevented fabrication on all tested probes without causing false refusals.",
+          "quote": "A zero-training retrieval gate that resolves the referenced entity against the registry before the model answers abstains on every probe, with no false refusals on the held-out real entities we measured."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "aa34c30b27d2",
+      "title": "MIT to Host Google's First On-Premises University Quantum Computer in 2028",
+      "summary": "MIT and Google reached an agreement to install a Google quantum computing system directly inside MIT's new Quantum Systems Laboratory in renovated Building 39. Expected to become operational in 2028, the installation will be Google's first quantum computer located in a university research facility.",
+      "why_it_matters": "Researchers at MIT will gain direct, on-premises access to Google's quantum hardware for experimental workloads starting in 2028.",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "source": "MIT News AI",
+      "domain": "news.mit.edu",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Google deploys an on-premises quantum computer at MIT's new Quantum Systems Laboratory.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "MIT's Quantum Systems Laboratory will become the first on-premises site for a Google quantum computing system.",
+          "quote": "MIT’s Quantum Systems Laboratory will be the first on-premises site for a state-of-the-art Google quantum computing system"
+        },
+        {
+          "claim": "This agreement marks the first time MIT has brought an outside provider's quantum computer directly onto its campus.",
+          "quote": "It is the first time MIT has engaged an outside provider to site a quantum computer on-premises."
+        },
+        {
+          "claim": "The arrival of the machine will also represent the first time Google installs one of its quantum computers within a university research lab.",
+          "quote": "The arrival of this quantum computer to MIT will be the first time the company installs one of its quantum machines in a university research lab"
+        },
+        {
+          "claim": "The quantum computer is projected to be available for use in 2028 when the Quantum Systems Laboratory officially opens.",
+          "quote": "The quantum computer is expected to be available for use in 2028, when MIT’s new Quantum Systems Laboratory (QSL) opens."
+        },
+        {
+          "claim": "The Quantum Systems Laboratory is being developed through the renovation of Building 39 on the MIT campus.",
+          "quote": "The renovation of Building 39 to create the QSL is made possible by the Commonwealth of Massachusetts, MIT’s own financial commitment, and generous support from philanthropists"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
