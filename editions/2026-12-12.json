@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "day": "2026-12-12",
+  "started": "2026-12-12T16:48:30Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Today's updates highlight OpenAI's GPT-6.3 Astra release, multimodal generation via pure code with Qwen-SVG, Ai2's TPU-trained Olmo MoE model, open data milestones for Nemotron, and VeriTune's synthesis-driven alignment for RTL generation.",
+  "fetch": {
+    "fetched": 426,
+    "unique": 426,
+    "feeds_ok": 5,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 403,
+      "Hugging Face Blog": 11,
+      "TechCrunch AI": 6,
+      "MIT News AI": 3,
+      "Hacker News": 3
+    },
+    "seconds": 2.0
+  },
+  "candidates": 28,
+  "seconds": {
+    "editor": 84.9,
+    "researcher": 185.4,
+    "writer": 190.1,
+    "critic": 198.3
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "622c21d527f9",
+      "title": "OpenAI Introduces GPT-6.3 Astra with Direct Multimodal Tokenization",
+      "summary": "OpenAI has launched GPT-6.3 Astra, a flagship model that directly processes sound and motion as tokens without external tools. The model beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost, while setting an 89.6% record on the Vals AI Code Migration benchmark.",
+      "why_it_matters": "Engineers get 25% faster API serving speeds and tripled usage limits across ChatGPT Plus, Pro, and Business tiers for high-demand coding and multimodal workloads.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "openai.com via Hacker News",
+      "domain": "openai.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Massive community attention on OpenAI's latest flagship model release details.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "OpenAI introduced GPT-6.3 Astra, a new flagship model designed for demanding tasks in coding, visual design, and professional work.",
+          "quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator."
+        },
+        {
+          "claim": "On the Terminal-Bench 4.1 benchmark, GPT-6.3 Astra outperformed both Gemini 4 Neon and Claude Fable 5.2 while costing one-tenth of Fable's cost per task.",
+          "quote": "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task."
+        },
+        {
+          "claim": "Usage limits for GPT-6.3 Astra are being tripled for ChatGPT Plus, Pro, and Business users compared to the previous version.",
+          "quote": "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach"
+        },
+        {
+          "claim": "API serving speeds have been increased by 25 percent for standard and fast modes, making it the company's fastest frontier model to date.",
+          "quote": "And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date."
+        },
+        {
+          "claim": "The model directly processes sound and motion as tokens without relying on external transcription or frame-extraction tools.",
+          "quote": "GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone"
+        },
+        {
+          "claim": "GPT-6.3 Astra reached a record score of 89.6% on the Vals AI Code Migration benchmark for translating programs between languages.",
+          "quote": "GPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration(opens in a new window) benchmark, which measures how well models can rewrite programs"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "2c61b796a68c",
+      "title": "Qwen-SVG Unifies Vision, Language, and Audio Generation via Code",
+      "summary": "Researchers introduced Qwen-SVG, a framework that unifies multimodal generation across nine tasks by treating text, image, motion, and audio as executable code. It uses representations like CodeLanguage, CodeImage, CodeVideo, and CodeAudio, which encodes sound via the modified discrete cosine transform for synthesis via a JavaScript renderer.",
+      "why_it_matters": "Engineers can bridge cross-modal semantic gaps by treating diverse generation targets as a single, unified code generation task.",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Proposes unified vision-language-audio multimodal generation entirely via pure code representation.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers have proposed using executable code as a shared representation across modalities to bridge semantic gaps.",
+          "quote": "To bridge this semantic gap in different representations, we propose executable code as a shared representation."
+        },
+        {
+          "claim": "Qwen-SVG unifies the generation of vision, language, and audio into a single code generation problem.",
+          "quote": "we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem."
+        },
+        {
+          "claim": "The framework utilizes CodeLanguage for multilingual text, CodeImage for objects, and CodeVideo for motion.",
+          "quote": "CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move."
+        },
+        {
+          "claim": "CodeAudio incorporates audio into code using the modified discrete cosine transform, allowing a JavaScript renderer to synthesize the waveform.",
+          "quote": "A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code."
+        },
+        {
+          "claim": "The unified multimodal generation framework was demonstrated across nine different tasks.",
+          "quote": "Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "cf110853a2fa",
+      "title": "Ai2 Trains Upcoming 72.6B Olmo MoE Model on Google Cloud TPUs",
+      "summary": "Ai2 partnered with Google Cloud to train the next open-source Olmo model, a mixture-of-experts architecture with 72.6 billion total parameters and 4.1 billion active parameters per token. Pretrained on 14 trillion tokens across 3,072 Cloud TPU v4 chips in 17.8 days, it matches or exceeds Olmo 3 32B performance while using roughly 70% less training compute.",
+      "why_it_matters": "Researchers gain an open MoE model architecture that matches previous 32B-class performance at a fraction of the compute cost.",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Details training infrastructure for open-weight OLMo foundation models using Google Cloud TPUs.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Ai2 collaborated with Google Cloud to develop the next version of the open-source Olmo model using Cloud TPUs.",
+          "quote": "As we look ahead to the next version of Olmo, we’re excited to work with Google Cloud as a hardware provider for our latest pretraining run."
+        },
+        {
+          "claim": "The upcoming Olmo model is a mixture-of-experts model containing 72.6 billion total parameters, with 4.1 billion active parameters per token.",
+          "quote": "the next version of Olmo, a mixture-of-experts model with 72.6 billion total parameters and 4.1 billion active per token."
+        },
+        {
+          "claim": "Pretraining was completed on a slice of 3,072 Cloud TPU v4 chips, processing 14 trillion tokens over 17.8 days.",
+          "quote": "Using a single slice of 3,072 Cloud TPU v4 chips, we pretrained the model on 14 trillion tokens in 17.8 days."
+        },
+        {
+          "claim": "Early evaluations show the new model performs as well as or better than Olmo 3 32B while requiring roughly 70% less compute to train.",
+          "quote": "In preliminary evaluations, it performed on par with or better than Olmo 3 32B while using roughly 70% less training compute."
+        },
+        {
+          "claim": "Ai2 managed the architecture design, data, and training recipe, whereas Google Cloud provided TPU infrastructure and optimized the training software stack.",
+          "quote": "Ai2 designed the model architecture, built the Dolma training data, and developed the training recipe and evaluations. Google Cloud provided the TPU capacity"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "d144f5d457de",
+      "title": "Nemotron Models Release 72 Datasets Under Open Data Initiative",
+      "summary": "Nemotron models scored 83 out of 100 on the Artificial Analysis Openness Index, standing out in a Mozilla review as the only model family among 16 releases to provide access to its training data. Backed by a planned $26 billion, five-year open model investment, 72 training datasets across seven Nemotron 3 and 3.5 models have been published on Hugging Face.",
+      "why_it_matters": "Teams studying data-centric model performance can inspect and reuse the actual pretraining data from models trained on up to 25 trillion tokens.",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Explores the underlying open dataset pipelines behind NVIDIA's Nemotron models.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Multiple Nemotron models scored 83 out of 100 on the Artificial Analysis Openness Index.",
+          "quote": "Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index"
+        },
+        {
+          "claim": "A Mozilla review recognized Nemotron as the sole model family providing access to any of its training data among 16 releases.",
+          "quote": "Mozilla reviewed 16 notable open model releases and identified Nemotron as the only model family making any training data available."
+        },
+        {
+          "claim": "A $26 billion investment over five years is planned, primarily focused on open model development.",
+          "quote": "We plan to invest $26 billion over five years, the majority of which will support open model development."
+        },
+        {
+          "claim": "Across seven Nemotron 3 and 3.5 models, 72 training datasets have been published on Hugging Face.",
+          "quote": "Across the seven Nemotron 3 and 3.5 models covered in this post, 72 Hugging Face datasets used in training are publicly available."
+        },
+        {
+          "claim": "Nemotron 3 Nano and 3 Super were trained on approximately 25 trillion tokens, while 3 Ultra was trained on roughly 20 trillion tokens.",
+          "quote": "Nemotron 3 Nano and 3 Super trained on about 25 trillion tokens and 3 Ultra on about 20 trillion."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "8fc781fed1fc",
+      "title": "VeriTune Uses Synthesis Feedback to Improve LLM-Generated RTL Code",
+      "summary": "VeriTune is a new synthesis-driven framework designed to align LLMs for RTL code generation and resolve common synthesizability failures. By combining binary pass-or-fail feedback from a synthesis engine with cross-model knowledge transfer, it achieved synthesis pass rates up to 96.0% on a large-scale benchmark and 98.7% on VerilogEval.",
+      "why_it_matters": "Chip designers can deploy open-source models like Qwen-2.5 and Llama-3.1 to generate Verilog code that directly passes hardware synthesis checks.",
+      "url": "https://arxiv.org/abs/2612.15841",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Introduces synthesis-driven preference alignment to generate synthesizable hardware RTL code.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Current LLM-generated Register-Transfer Level (RTL) designs are frequently not synthesizable, rendering them unusable for chip design flows.",
+          "quote": "However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows."
+        },
+        {
+          "claim": "Researchers introduced VeriTune, the first synthesis-driven framework designed to align LLMs for RTL code generation.",
+          "quote": "this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration."
+        },
+        {
+          "claim": "VeriTune uses a synthesis engine to provide binary pass-or-fail feedback and integrates cross-model knowledge transfer from other open-source models.",
+          "quote": "VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability"
+        },
+        {
+          "claim": "The framework was tested across three different open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B.",
+          "quote": "We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B."
+        },
+        {
+          "claim": "VeriTune significantly outperformed existing approaches, reaching synthesis pass rates of up to 96.0% on a large-scale benchmark and 98.7% on VerilogEval.",
+          "quote": "VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "preference alignment",
+          "problem": "The facts describe it as a synthesis-driven framework designed to align LLMs, not specifically a 'preference alignment' framework.",
+          "by": "critic"
+        }
+      ]
+    }
+  ]
+}

@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Friday 11 December 2026](2026-12-11.md): Today's updates cover Nvidia's tightened GPU export controls, Karman's $320M data center cooling funding, unified multimodal code generation with Qwen-SVG, agent tool fabrication defenses, and Google's first on-campus quantum installation at MIT.
+**Latest:** [Saturday 12 December 2026](2026-12-12.md): Today's updates highlight OpenAI's GPT-6.3 Astra release, multimodal generation via pure code with Qwen-SVG, Ai2's TPU-trained Olmo MoE model, open data milestones for Nemotron, and VeriTune's synthesis-driven alignment for RTL generation.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Sat 12 Dec 2026](2026-12-12.md) | Today's updates highlight OpenAI's GPT-6.3 Astra release, multimodal generation via pure code with Qwen-SVG, Ai2's TPU-trained Olmo MoE model, open data milestones for Nemotron, and VeriTune's synthesis-driven alignment for RTL generation. | 5 | 1 rewritten |
 | [Fri 11 Dec 2026](2026-12-11.md) | Today's updates cover Nvidia's tightened GPU export controls, Karman's $320M data center cooling funding, unified multimodal code generation with Qwen-SVG, agent tool fabrication defenses, and Google's first on-campus quantum installation at MIT. | 5 | 1 rewritten |
 | [Wed 09 Dec 2026](2026-12-09.md) | Recent developments include Google's Nano Banana 3 model launch, a massive shift toward autonomous agents and open-weight models, new security restrictions by Anthropic, Microsoft's calls for AI regulation, and MIT's findings on data center pollution. | 5 | 1 rewritten |
 | [Tue 08 Dec 2026](2026-12-08.md) | Recent AI developments span a human audit platform for a massive Lean proof, historical regulatory impacts on Chinese AI networking, a single-pass 512px image generation model, a learned iterative solver for cloth simulation, and a local-first agent tracing substrate. | 5 | 1 rewritten |
