@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "day": "2026-12-13",
+  "started": "2026-12-13T15:53:27Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.8-flash",
+  "one_line": "AI labs are pushing compute-efficient architectures and open data while facing mounting safety regulation, revenue slowdowns, and EU risk evaluations.",
+  "fetch": {
+    "fetched": 14,
+    "unique": 14,
+    "feeds_ok": 2,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 10,
+      "TechCrunch AI": 4,
+      "MIT News AI": 0,
+      "Hacker News": 0
+    },
+    "seconds": 5.0
+  },
+  "candidates": 12,
+  "seconds": {
+    "editor": 66.0,
+    "researcher": 333.7,
+    "writer": 32.8,
+    "critic": 66.1
+  },
+  "critic_rounds": 1,
+  "stories": [
+    {
+      "id": "cf110853a2fa",
+      "title": "Ai2 and Google Cloud Pretrain Next Olmo MoE Model on Cloud TPUs",
+      "summary": "Ai2 and Google Cloud collaborated to pretrain the next open Olmo model, a mixture-of-experts architecture with 72.6 billion total parameters and 4.1 billion active parameters per token. The model processed 14 trillion tokens in 17.8 days on 3,072 Cloud TPU v4 chips, matching or exceeding Olmo 3 32B while using about 70% less training compute.",
+      "why_it_matters": "Engineers can train high-performing open models with a fraction of the compute by pairing mixture-of-experts designs with hardware-aware optimization.",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Details on training the next open-source OLMo model using Google Cloud TPUs.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Ai2 and Google Cloud are collaborating to develop and pretrain the next version of the open Olmo model using Cloud TPUs.",
+          "quote": "we’re excited to work with Google Cloud as a hardware provider for our latest pretraining run."
+        },
+        {
+          "claim": "The upcoming Olmo model is a mixture-of-experts model featuring 72.6 billion total parameters, with 4.1 billion active parameters per token.",
+          "quote": "the next version of Olmo, a mixture-of-experts model with 72.6 billion total parameters and 4.1 billion active per token."
+        },
+        {
+          "claim": "The model was pretrained on 14 trillion tokens in 17.8 days using a single slice of 3,072 Cloud TPU v4 chips.",
+          "quote": "Using a single slice of 3,072 Cloud TPU v4 chips, we pretrained the model on 14 trillion tokens in 17.8 days."
+        },
+        {
+          "claim": "Early evaluations show the new model matches or exceeds Olmo 3 32B while requiring roughly 70% less compute to train.",
+          "quote": "In preliminary evaluations, it performed on par with or better than Olmo 3 32B while using roughly 70% less training compute."
+        },
+        {
+          "claim": "Ai2 was responsible for the architecture, data, and training recipe, while Google Cloud supplied hardware and assisted with hardware-aware co-design and stack optimization.",
+          "quote": "Ai2 designed the model architecture, built the Dolma training data, and developed the training recipe and evaluations. Google Cloud provided the TPU capacity and collaborated with us on hardware-aware architecture co-design"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "d144f5d457de",
+      "title": "Nemotron Models Release 72 Public Datasets Amid $26B Investment",
+      "summary": "Nemotron 3 and 3.5 scored 83 out of 100 on the Artificial Analysis Openness Index, standing out as the only model family among 16 evaluated by Mozilla to offer access to its training data. Backed by a planned $26 billion five-year open development investment, 72 training datasets across the model family have been published to Hugging Face.",
+      "why_it_matters": "Researchers can directly inspect and train on 72 openly released datasets used to build production-scale models trained on up to 25 trillion tokens.",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Insights into the open datasets powering NVIDIA's Nemotron model series.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Nemotron 3 and 3.5 models scored 83 out of 100 on the Artificial Analysis Openness Index for model availability and training transparency.",
+          "quote": "Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index"
+        },
+        {
+          "claim": "A Mozilla report evaluated 16 major open model releases and found Nemotron was the sole model family providing access to training data.",
+          "quote": "Mozilla reviewed 16 notable open model releases and identified Nemotron as the only model family making any training data available."
+        },
+        {
+          "claim": "A planned $26 billion investment will be made over five years, largely dedicated to open model development.",
+          "quote": "We plan to invest $26 billion over five years, the majority of which will support open model development."
+        },
+        {
+          "claim": "Across seven Nemotron 3 and 3.5 models, a total of 72 training datasets have been released to the public on Hugging Face.",
+          "quote": "Across the seven Nemotron 3 and 3.5 models covered in this post, 72 Hugging Face datasets used in training are publicly available."
+        },
+        {
+          "claim": "Nemotron 3 Nano and 3 Super were trained on approximately 25 trillion tokens, while 3 Ultra was trained on roughly 20 trillion tokens.",
+          "quote": "Nemotron 3 Nano and 3 Super trained on about 25 trillion tokens and 3 Ultra on about 20 trillion."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "2f46df91b6db",
+      "title": "Former OpenAI and Anthropic Safety Staff Back California AI Legislation",
+      "summary": "Former safety staff from Anthropic and OpenAI have joined nonprofit Encode to support California bills SB 27, which would allow the state to force development pauses, and Assembly Bill 1, which would mandate state-appointed safety evaluators. OpenAI disputed claims of neglected safety, noting it has previously paused frontier training twice and postponed a model release.",
+      "why_it_matters": "Frontier AI developers may soon need to accommodate state-appointed safety auditors and prepare for potential state-mandated pauses in development.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Former safety staff push lawmakers for frontier AI development regulations.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Former safety employees from Anthropic and OpenAI have joined the nonprofit Encode to pursue legislative solutions for AI safety.",
+          "quote": "two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena."
+        },
+        {
+          "claim": "Gavin Weinberg and Jasmine Wang joined Encode to provide technical advice on AI policymaking after leaving their respective companies.",
+          "quote": "Gavin Weinberg, formerly at Anthropic, announced his week resignation that he has resigned to join Encode, a nonprofit that advocates for responsible AI development. Jasmine Wang, a former OpenAI safety employee who was recently fired under what she called “suspicious circumstances,” has also joined Encode."
+        },
+        {
+          "claim": "Encode is co-sponsoring California bill SB 27, which seeks to give the state authority to force developers to slow down AI development.",
+          "quote": "Now it is co-sponsoring California bill SB 27, dubbed the Keeping Human Control of AI Act, which would give the state escalating ways to force a slowdown."
+        },
+        {
+          "claim": "According to Weinberg, Anthropic's AI model Claude increased its share of leading internal research and development from 1% to roughly 26% within six months.",
+          "quote": "When he joined Anthropic in February, he said, the company’s AI model Claude was leading about 1% of its research and development. By August, that figure had grown to about 26%."
+        },
+        {
+          "claim": "OpenAI disputed claims that safety is deprioritized, citing leadership decisions to halt frontier training twice and delay a model's release.",
+          "quote": "OpenAI pushed back on that characterization, pointing to leadership’s decisions to pause frontier model training on two occasions and delay releasing GPT-6.1 Astra because it didn’t meet the company’s safety standards."
+        },
+        {
+          "claim": "California's proposed Assembly Bill 1 would require frontier AI developers to accommodate state-appointed independent safety evaluators.",
+          "quote": "It would require large developers of frontier AI to host independent, state-assigned safety evaluators who would oversee their work"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "77edadc1211c",
+      "title": "OpenAI Faces Growth Plateau as Enterprise Revenue Misses Target by 42%",
+      "summary": "OpenAI missed most November revenue targets as annualized revenue stalled around $50 billion, driven by price cuts, client spending drops from major customers like GitHub, and dissatisfaction with GPT 6.2. Enterprise product sales finished 42% below target, leading the company to depend on its newly released 6.3 Astra model for recovery.",
+      "why_it_matters": "Enterprise dissatisfaction with recent model updates shows that frontier labs risk rapid spending pullbacks when product updates fail to meet developer expectations.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Reports indicate OpenAI experienced a notable revenue growth slowdown in November.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "OpenAI missed most of its revenue targets in November amid a significant growth slowdown.",
+          "quote": "OpenAI missed most of its revenue targets in November, and growth has slowed significantly from the summer and early fall"
+        },
+        {
+          "claim": "Sales for OpenAI's enterprise product were 42% below the internal revenue target.",
+          "quote": "sales of OpenAI’s enterprise product missed the company’s revenue target by 42%."
+        },
+        {
+          "claim": "Spending from major clients including GitHub, OpenRouter, and Jane Street dropped substantially.",
+          "quote": "spending among key OpenAI customers like GitHub, Jane Street, and OpenRouter has fallen sharply."
+        },
+        {
+          "claim": "OpenAI's annualized revenue reached approximately $50 billion at November's close, indicating stalled growth.",
+          "quote": "OpenAI’s annualized revenue hovered at around $50 billion at the end of November — suggesting that growth had stalled"
+        },
+        {
+          "claim": "CEO Sam Altman admitted that users were dissatisfied with the GPT 6.2 launch, which contributed to the slowdown alongside price cuts.",
+          "quote": "prompting CEO Sam Altman to acknowledge, “Clearly, there was stuff people didn’t like about 6.2.”"
+        },
+        {
+          "claim": "OpenAI is relying on the newly released 6.3 Astra model to reverse the slowdown.",
+          "quote": "Now the company is apparently to be hoping that the just-launched 6.3 Astra can turn things around."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "3b535143f8aa",
+      "title": "EU AI Office Releases Standardized Manipulation Evaluations on Hugging Face",
+      "summary": "The European Commission published an evaluation report analyzing harmful manipulation risks across nineteen benchmarks covering ten harm scenarios. Sixteen initial evaluations of models including GPT-6 Luna, Claude Sonnet 5.5, and Gemini 3.8 Flash are hosted on Evaluation Cards, with full execution traces available on Hugging Face Hub.",
+      "why_it_matters": "Teams evaluating commercial APIs can independently inspect and verify standardized manipulation risk traces on the Hugging Face Hub under the Every Eval Ever schema.",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Standardized evaluation reporting framework for EU AI Act compliance regarding manipulation.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "The European Commission published an evaluation report assessing harmful manipulation risks in AI models, commissioned by the European AI Office.",
+          "quote": "On December 9th, 2026, the European Commission published Evaluating AI Models for Harmful Manipulation, with evaluators at CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI, and Princeton University, commissioned by the European AI Office."
+        },
+        {
+          "claim": "The report evaluates manipulation risks across nineteen benchmarks divided into ten specific harm scenarios.",
+          "quote": "This report assesses manipulation risk through nineteen benchmarks covering ten scenarios: - Acute mental health harms - Emotional dependency on AI systems - Unwarranted trust in harmful advice"
+        },
+        {
+          "claim": "Results and details for sixteen initial evaluations are being publicly shared on Evaluation Cards using the Every Eval Ever schema.",
+          "quote": "The results and run details for an initial sixteen of the report's evaluations are now shared in the Every Eval Ever (EEE) schema and accessible on Evaluation Cards"
+        },
+        {
+          "claim": "The initial evaluations primarily tested GPT-6 Luna, Claude Sonnet 5.5, and Gemini 3.8 Flash using developer APIs.",
+          "quote": "The authors primarily tested GPT-6 Luna, Claude Sonnet 5.5, and Gemini 3.8 Flash through developer APIs with generation settings matched to free-tier defaults"
+        },
+        {
+          "claim": "Evaluation partners are releasing full run traces on the Hugging Face Hub to enable independent verification of model scores.",
+          "quote": "Its evaluation partners are sharing the run traces on the Hub so independent researchers can check how individual model responses and actions contributed to a reported score."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}

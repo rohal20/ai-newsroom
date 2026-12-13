@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Saturday 12 December 2026](2026-12-12.md): Today's updates highlight OpenAI's GPT-6.3 Astra release, multimodal generation via pure code with Qwen-SVG, Ai2's TPU-trained Olmo MoE model, open data milestones for Nemotron, and VeriTune's synthesis-driven alignment for RTL generation.
+**Latest:** [Sunday 13 December 2026](2026-12-13.md): AI labs are pushing compute-efficient architectures and open data while facing mounting safety regulation, revenue slowdowns, and EU risk evaluations.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Sun 13 Dec 2026](2026-12-13.md) | AI labs are pushing compute-efficient architectures and open data while facing mounting safety regulation, revenue slowdowns, and EU risk evaluations. | 5 | all approved |
 | [Sat 12 Dec 2026](2026-12-12.md) | Today's updates highlight OpenAI's GPT-6.3 Astra release, multimodal generation via pure code with Qwen-SVG, Ai2's TPU-trained Olmo MoE model, open data milestones for Nemotron, and VeriTune's synthesis-driven alignment for RTL generation. | 5 | 1 rewritten |
 | [Fri 11 Dec 2026](2026-12-11.md) | Today's updates cover Nvidia's tightened GPU export controls, Karman's $320M data center cooling funding, unified multimodal code generation with Qwen-SVG, agent tool fabrication defenses, and Google's first on-campus quantum installation at MIT. | 5 | 1 rewritten |
 | [Wed 09 Dec 2026](2026-12-09.md) | Recent developments include Google's Nano Banana 3 model launch, a massive shift toward autonomous agents and open-weight models, new security restrictions by Anthropic, Microsoft's calls for AI regulation, and MIT's findings on data center pollution. | 5 | 1 rewritten |
