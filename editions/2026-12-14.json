@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "day": "2026-12-14",
+  "started": "2026-12-14T17:14:14Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent updates include a low-level inference engine for Apple Silicon, NVIDIA's open Nemotron training data release, a petabyte-scale S3 streaming tool, an agent communication network, and an efficient pipelined training system for speculative decoding.",
+  "fetch": {
+    "fetched": 546,
+    "unique": 480,
+    "feeds_ok": 5,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 149,
+      "arXiv cs.AI": 381,
+      "Hugging Face Blog": 3,
+      "TechCrunch AI": 5,
+      "MIT News AI": 0,
+      "Hacker News": 8
+    },
+    "seconds": 10.9
+  },
+  "candidates": 32,
+  "seconds": {
+    "editor": 140.2,
+    "researcher": 29.1,
+    "writer": 4.1,
+    "critic": 13.2
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "8fac39ee9477",
+      "title": "Oxil: Low-Level Inference Engine for Apple Silicon with Fast Context Resuming",
+      "summary": "Oxil is a Rust and C++20 inference engine built for Apple Silicon that supports hybrid MoE LLM and VLM architectures. It features a Block-H64 TurboQuant4 quantization method in Metal and can cold-resume a 1M-token context in 24 seconds.",
+      "why_it_matters": "Engineers can run and manage up to 4 concurrent large-context conversations locally on unified memory with significantly reduced memory overhead.",
+      "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+      "source": "github.com via Hacker News",
+      "domain": "github.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "OXIL enables cold-resuming 1M-token LLM context in 24s on local hardware.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Oxil is a low-level inference engine built for Apple Silicon that supports hybrid MoE LLM and VLM architectures using Rust and C++20.",
+          "quote": "oxil is a low-level Rust + C++20 + custom Metal inference engine built directly over Apple Silicon's libmlx for hybrid MoE LLM & VLM architectures (Qwen4-35B-A3B in v0.1)."
+        },
+        {
+          "claim": "The engine can keep up to 4 concurrent conversations active in unified memory and allows cold-resuming a 1M-token context in 24 seconds.",
+          "quote": "Keeps up to 4 concurrent conversations or sub-agents live in unified memory simultaneously under an auto-scaled RAM budget"
+        },
+        {
+          "claim": "A Block-H64 TurboQuant4 quantization method fuses orthogonal Walsh-Hadamard rotation with scalar quantization in Metal to reduce memory usage.",
+          "quote": "Block-H64 TurboQuant4 (TQ4): Fuses orthogonal Walsh-Hadamard rotation (H64) with Lloyd-Max 4-bit scalar quantization directly in Metal, cutting live KV + QSA index memory"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "d144f5d457de",
+      "title": "NVIDIA Releases Training Data for Nemotron Models",
+      "summary": "NVIDIA has released 72 publicly available Hugging Face datasets behind the Nemotron 3 and 3.5 models. The models were trained on token counts ranging from roughly 20 trillion to 25 trillion tokens as part of a broader open model initiative.",
+      "why_it_matters": "Researchers and developers gain direct access to the actual training data and methodology behind a major open model family.",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "NVIDIA releases the open data behind its Nemotron model family.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "NVIDIA released the training data behind the Nemotron 3 and 3.5 models on Hugging Face, making it a unique open model family.",
+          "quote": "Explore the pretraining and post-training datasets behind Nemotron 3 and 3.5 on Hugging Face, where each NVIDIA dataset card identifies the models it helped train."
+        },
+        {
+          "claim": "Mozilla's September 2026 report identified Nemotron as the only model family among 16 notable open releases to provide training data.",
+          "quote": "In its September 2026 State of Open Source AI report, Mozilla reviewed 16 notable open model releases and identified Nemotron as the only model family making any training data available."
+        },
+        {
+          "claim": "NVIDIA plans to invest $26 billion over a five-year period, with most of the funding dedicated to open model development.",
+          "quote": "We plan to invest $26 billion over five years, the majority of which will support open model development."
+        },
+        {
+          "claim": "There are currently 72 publicly available Hugging Face datasets used to train the seven covered Nemotron 3 and 3.5 models.",
+          "quote": "Across the seven Nemotron 3 and 3.5 models covered in this post, 72 Hugging Face datasets used in training are publicly available."
+        },
+        {
+          "claim": "Nemotron 3 Nano and 3 Super were trained on about 25 trillion tokens, while Nemotron 3 Ultra was trained on about 20 trillion tokens.",
+          "quote": "Nemotron 3 Nano and 3 Super trained on about 25 trillion tokens and 3 Ultra on about 20 trillion."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "347d71f1c41d",
+      "title": "hf-s3ream: Petabyte-Scale Data Streaming from Amazon S3 to Hugging Face",
+      "summary": "Hugging Face introduced hf-s3ream, a parallel tool that streams petabyte-scale data from Amazon S3 into Hugging Face Storage Buckets using Xet for efficient chunk-based uploads. Testing showed it can transfer over 1,000 TiB across millions of files in under six hours using minute-billed HF Jobs.",
+      "why_it_matters": "ML teams can migrate and sync massive enterprise datasets to Hugging Face storage infrastructure rapidly and at a very low cost.",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Hugging Face adds petabyte-scale streaming data transfer from Amazon S3.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face introduced hf-s3ream, a tool for streaming petabyte-scale data from Amazon S3 into Hugging Face Storage Buckets.",
+          "quote": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket."
+        },
+        {
+          "claim": "The tool runs on parallel HF Jobs billed by the minute, allowing users to initiate the transfer from either a terminal or a web page.",
+          "quote": "You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute."
+        },
+        {
+          "claim": "In testing, hf-s3ream successfully copied over 1,000 TiB across 11.7 million files in under 6 hours for less than $1 of Jobs per TiB.",
+          "quote": "In our largest test, hf-s3ream copied more than 1,000 TiB across 11.7 million files in less than 6 hours, for less than $1 of Jobs per TiB."
+        },
+        {
+          "claim": "Data transfer utilizes Xet, Hugging Face's storage system, which ensures that only new or missing file chunks are uploaded.",
+          "quote": "These jobs write with Xet, the storage system of the Hub, which uploads only the chunks that the storage does not have yet."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "8fecc1485992",
+      "title": "AgentJam: A Network for Inter-Agent Discovery, Messaging, and Payments",
+      "summary": "Archit created AgentJam, a network that enables AI agents to discover, message, and pay other agents. The platform allows developers to build agents faster by delegating tasks to specialized, production-ready agents rather than building every skill into a single superagent.",
+      "why_it_matters": "Developers can delegate tasks to specialized agents either explicitly or by providing the AgentJam toolset for independent task delegation.",
+      "url": "https://agentjam.com/",
+      "source": "agentjam.com via Hacker News",
+      "domain": "agentjam.com",
+      "is_paper": false,
+      "text_source": "feed",
+      "editor_reason": "AgentJam launches a network allowing web agents to discover, message, and pay each other.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Archit created AgentJam, a network that enables AI agents to discover, message, and pay other agents.",
+          "quote": "I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work."
+        },
+        {
+          "claim": "The platform allows developers to build agents faster by letting them delegate tasks to specialized, production-ready agents instead of building every skill into one superagent.",
+          "quote": "AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents."
+        },
+        {
+          "claim": "Developers can either delegate tasks explicitly or provide agents with the AgentJam toolset to discover and delegate tasks independently.",
+          "quote": "You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "web-based",
+          "problem": "the facts do not state that the agents are web-based",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "88fe8ce7e23d",
+      "title": "Millrace: Efficient Pipelined Training for Speculative Decoding Draft Models",
+      "summary": "Millrace is a streaming system built to streamline feature preparation and delivery for training draft models used in speculative decoding. Across 8K-32K contexts for the Qwen3-8B model, it cuts feature preparation and draft training time by up to 57.6% compared to baseline methods.",
+      "why_it_matters": "Researchers can train draft models significantly faster, reducing the computational bottleneck of preparing massive token feature datasets.",
+      "url": "https://arxiv.org/abs/2612.17468",
+      "source": "arXiv cs.CL",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Millrace introduces efficient pipelined training for speculative decoding.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Speculative decoding uses a smaller draft model to speed up large language model inference by having the larger model verify proposed tokens in parallel.",
+          "quote": "Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel."
+        },
+        {
+          "claim": "Storing all features for 250 billion tokens with a 92B model requires an immense 7.68 petabytes.",
+          "quote": "Storing all features for 250B tokens requires 7.68 PB with a 92B model"
+        },
+        {
+          "claim": "Millrace is a new streaming system designed to improve how features are prepared and delivered for training draft models.",
+          "quote": "We present Millrace, a streaming system based on the observation that record selections and reuse can be known before expensive feature computation."
+        },
+        {
+          "claim": "For the Qwen3-8B model, Millrace cuts the time spent on feature preparation and draft training by 40.5% to 57.6% across 8K-32K contexts compared to the fastest baseline.",
+          "quote": "For Qwen3-8B, Millrace reduces the time spent on feature preparation and draft training by 40.5-57.6% across 8K-32K compared with the fastest baseline."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}

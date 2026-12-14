@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Sunday 13 December 2026](2026-12-13.md): AI labs are pushing compute-efficient architectures and open data while facing mounting safety regulation, revenue slowdowns, and EU risk evaluations.
+**Latest:** [Monday 14 December 2026](2026-12-14.md): Recent updates include a low-level inference engine for Apple Silicon, NVIDIA's open Nemotron training data release, a petabyte-scale S3 streaming tool, an agent communication network, and an efficient pipelined training system for speculative decoding.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Mon 14 Dec 2026](2026-12-14.md) | Recent updates include a low-level inference engine for Apple Silicon, NVIDIA's open Nemotron training data release, a petabyte-scale S3 streaming tool, an agent communication network, and an efficient pipelined training system for speculative decoding. | 5 | 1 rewritten |
 | [Sun 13 Dec 2026](2026-12-13.md) | AI labs are pushing compute-efficient architectures and open data while facing mounting safety regulation, revenue slowdowns, and EU risk evaluations. | 5 | all approved |
 | [Sat 12 Dec 2026](2026-12-12.md) | Today's updates highlight OpenAI's GPT-6.3 Astra release, multimodal generation via pure code with Qwen-SVG, Ai2's TPU-trained Olmo MoE model, open data milestones for Nemotron, and VeriTune's synthesis-driven alignment for RTL generation. | 5 | 1 rewritten |
 | [Fri 11 Dec 2026](2026-12-11.md) | Today's updates cover Nvidia's tightened GPU export controls, Karman's $320M data center cooling funding, unified multimodal code generation with Qwen-SVG, agent tool fabrication defenses, and Google's first on-campus quantum installation at MIT. | 5 | 1 rewritten |
