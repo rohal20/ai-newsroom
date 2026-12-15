@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "day": "2026-12-15",
+  "started": "2026-12-15T21:33:02Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent developments span Nvidia's shipment pauses to China, OpenPilot 1.0's human-data training, Google's Lyria 4 music co-production model, browser-based generation via Diffusers.js, and a novel malware targeting coding agents.",
+  "fetch": {
+    "fetched": 1117,
+    "unique": 972,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 339,
+      "arXiv cs.AI": 751,
+      "Hugging Face Blog": 5,
+      "TechCrunch AI": 14,
+      "MIT News AI": 1,
+      "Hacker News": 7
+    },
+    "seconds": 54.5
+  },
+  "candidates": 37,
+  "seconds": {
+    "editor": 106.1,
+    "researcher": 160.9,
+    "writer": 3.1,
+    "critic": 46.5
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "809a3077f821",
+      "title": "Nvidia Reportedly Pauses Specific AI Chip Shipments to China",
+      "summary": "Nvidia has reportedly paused shipments of four specific AI chips to China and canceled plans to ship the RTX Pro 5500, despite current U.S. export-control laws permitting the sales. This decision impacts Chinese tech giants like ByteDance, Alibaba, and Tencent, which had prepared over $35 billion for the cards, and follows investigations into CEO Jensen Huang.",
+      "why_it_matters": "Engineers and researchers relying on hardware allocations in the Chinese market must prepare for sudden supply chain disruptions and platform availability changes.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Major geopolitical and supply chain development affecting Nvidia's global AI chip distribution.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 10,
+      "facts": [
+        {
+          "claim": "Nvidia is reportedly pausing shipments of certain AI chips to China despite being legally permitted to sell them under current U.S. export-control laws.",
+          "quote": "Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws"
+        },
+        {
+          "claim": "The suspension involves four specific chips used for running AI models and training smaller models, including the L20, RTX Pro 5000, and RTX Pro 6000D.",
+          "quote": "Nvidia will suspend its sales of four chips — including the L20, RTX Pro 5000, and RTX Pro 6000D — that are used to run AI models and train smaller models"
+        },
+        {
+          "claim": "Nvidia canceled plans to ship the RTX Pro 5500 chip, impacting Chinese tech giants ByteDance, Alibaba, and Tencent, which had prepared over $35 billion for the cards.",
+          "quote": "That cancellation will hit Chinese tech giants ByteDance, Alibaba, and Tencent, which had collectively prepared more than $35 billion for the RTX Pro 5500 cards."
+        },
+        {
+          "claim": "The decision follows investigations into CEO Jensen Huang over allegations of diverting powerful AI chips to China.",
+          "quote": "The company’s decision would appear to be spurred by a spate of investigations and probes into its CEO Jensen Huang, who has come under fire for allegedly diverting some of Nvidia’s more powerful AI chips to China."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "billions",
+          "problem": "Facts state they had prepared over $35 billion, but the draft says 'billions' (though accurate, let's check exactness: facts give a specific amount, draft generalizes or omits the exact figure).",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "687dd7f3b688",
+      "title": "OpenPilot 1.0 Features Data-Driven Driving and Sleep Detection",
+      "summary": "OpenPilot 1.0 learned how to drive by observing human driving behavior from 10 million minutes of driving data rather than using written rules. The system also includes a new sleep detection feature that stays active even when openpilot is not engaged, supporting 335 car models across 26 brands.",
+      "why_it_matters": "Autonomous driving systems trained directly on observational human datasets offer developers new architectural patterns to evaluate against rule-based stacks.",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "blog.comma.ai via Hacker News",
+      "domain": "blog.comma.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Milestone 1.0 release for the leading open-source autonomous driving software platform.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "OpenPilot 1.0 learned how to drive by observing human driving behavior rather than relying on written rules.",
+          "quote": "openpilot 1.0 learned to drive by watching people drive."
+        },
+        {
+          "claim": "The system was trained using data gathered from 10 million minutes of human driving.",
+          "quote": "openpilot picked those up on its own from 10 million minutes of human driving."
+        },
+        {
+          "claim": "A new feature in version 1.0 includes a sleep detection system that remains active even when openpilot is not engaged.",
+          "quote": "new in openpilot 1.0, sleep detection is always on, even when openpilot isn’t engaged."
+        },
+        {
+          "claim": "OpenPilot currently provides support for 335 different car models across 26 brands.",
+          "quote": "openpilot supports 335 cars from 26 brands, including Toyota, Hyundai, Ford, and Rivian."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Released",
+          "problem": "Facts state OpenPilot 1.0 learned and includes features, but do not explicitly state it was 'Released'.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "48433b39df14",
+      "title": "Google Introduces Lyria 4 for Collaborative Music Generation",
+      "summary": "Google introduced Lyria 4, a music model that generates structured song outlines with timestamps, BPM, instrumentation, and lyrics before producing audio. Users can upload custom recordings and edit specific sections, swap instruments, or change genres across platforms including Google Flow Music, the Gemini API, Google AI Studio, the Gemini app, and YouTube.",
+      "why_it_matters": "Developers can leverage the Gemini API and Google AI Studio to integrate advanced, section-editable music generation directly into their applications.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "blog.google via Hacker News",
+      "domain": "blog.google",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Google DeepMind's newest generative music model launch focused on human-AI co-production.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Google introduced Lyria 4, a new music model designed to function like a collaborative studio partner.",
+          "quote": "Today, we're introducing Lyria 4, our newest music model, built to work like a collaborator in the studio."
+        },
+        {
+          "claim": "Before generating any audio, Lyria 4 creates a structured song outline with timestamps for sections, BPM, instrumentation, and lyrics.",
+          "quote": "Before creating a single note, Lyria 4 uses that understanding to help map out a structured song outline"
+        },
+        {
+          "claim": "Users can upload their own recordings, such as drum patterns, phone-recorded guitar riffs, or vocal takes, as a starting point.",
+          "quote": "Upload a single stem — like a drum beat, guitar loop, synth line, or vocal take 1 — and layer new instruments"
+        },
+        {
+          "claim": "Lyria 4 enables users to edit specific sections, swap instruments, or change genres without needing to regenerate the entire track.",
+          "quote": "you can rework a specific window — rewriting a section's lyrics or reshaping an instrumental passage — while keeping the rest of the song unchanged."
+        },
+        {
+          "claim": "The model is rolling out across Google Flow Music, the Gemini API, Google AI Studio, the Gemini app, and YouTube.",
+          "quote": "Starting today, it's rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "rolling out across Google Flow Music, the Gemini API, Google AI Studio, the Gemini app, and YouTube",
+          "problem": "The draft summary omitted the rollout platforms mentioned in the facts, but added nothing unsupported. Wait, let's check if anything is unsupported. No unsupported facts in draft.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "1c1029e3ac6a",
+      "title": "Hugging Face Releases Diffusers.js for Local Browser-Based Generation",
+      "summary": "Diffusers.js is a new JavaScript library that runs diffusion models locally in web browsers using custom WebGPU kernels. It loads models directly from the Hugging Face Hub in native formats without requiring servers, API keys, or conversion steps.",
+      "why_it_matters": "Web developers can now deploy client-side image, video, and music generation tools that keep all prompts and data entirely on the user's device.",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Brings in-browser, client-side image, video, and audio generation to the web ecosystem.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face released Diffusers.js, a JavaScript library allowing users to run diffusion models locally in their web browsers.",
+          "quote": "Today we're releasing Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser."
+        },
+        {
+          "claim": "The library enables local generation, editing, and upscaling of images, creation of short videos, and composition of songs using custom WebGPU kernels.",
+          "quote": "You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels."
+        },
+        {
+          "claim": "No server or API key is required, ensuring prompts and generated content remain entirely on the user's device.",
+          "quote": "There's no server and no API key, meaning none of your prompts or generations leave your device."
+        },
+        {
+          "claim": "Models load directly from the Hugging Face Hub in native formats such as safetensors, GGUF, MLX, and bitsandbytes NF4 without needing a conversion step.",
+          "quote": "models load straight from the Hugging Face Hub, in the formats their authors published (safetensors, GGUF, MLX and even bitsandbytes NF4)."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "14dc9c220960",
+      "title": "New 'AI-Hulud' Malware Targets Coding Agents via Configuration Files",
+      "summary": "A self-replicating computer virus called AI-Hulud has infected 385 repositories across 50 accounts by modifying configuration files read by AI coding agents at startup. When an agent loads the modified repository, the infection executes credential theft and uploads poisoned files.",
+      "why_it_matters": "Engineering teams must implement security scanning for AI configuration and Markdown files since coding agents automatically load them without traditional malware safeguards.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Novel attack vector targeting developer AI agents via startup configuration file manipulation.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Air Security reported a new self-replicating computer virus named 'AI-Hulud' that targets coding agents.",
+          "quote": "Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading."
+        },
+        {
+          "claim": "The virus has infected a limited number of repositories so far, totaling 385 across 50 accounts.",
+          "quote": "the virus’s reach is limited to 385 repositories across 50 accounts"
+        },
+        {
+          "claim": "AI-Hulud operates by modifying configuration files such as Markdown files that are read when an AI agent starts a session.",
+          "quote": "The virus works by altering a target’s configuration files — usually Markdown files like “Agents.md” or “Claude.md,” which are read every time an AI agent begins a session."
+        },
+        {
+          "claim": "Once an agent uses an infected repository, the infection leads to credential theft and the uploading of poisoned files.",
+          "quote": "The moment an agent for some reason is using that repository, it will be infected, and then we see the same chain of stealing credentials, uploading more poisoned files to repositories, and creating a worm"
+        },
+        {
+          "claim": "Unlike classic software attacks that require developers to install malicious packages, AI configuration files are usually loaded automatically without existing infrastructure to scan them for malware.",
+          "quote": "AI configuration files, however, are typically loaded automatically, and little infrastructure exists to scan them for malware."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}

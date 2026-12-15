@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Monday 14 December 2026](2026-12-14.md): Recent updates include a low-level inference engine for Apple Silicon, NVIDIA's open Nemotron training data release, a petabyte-scale S3 streaming tool, an agent communication network, and an efficient pipelined training system for speculative decoding.
+**Latest:** [Tuesday 15 December 2026](2026-12-15.md): Recent developments span Nvidia's shipment pauses to China, OpenPilot 1.0's human-data training, Google's Lyria 4 music co-production model, browser-based generation via Diffusers.js, and a novel malware targeting coding agents.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Tue 15 Dec 2026](2026-12-15.md) | Recent developments span Nvidia's shipment pauses to China, OpenPilot 1.0's human-data training, Google's Lyria 4 music co-production model, browser-based generation via Diffusers.js, and a novel malware targeting coding agents. | 5 | 3 rewritten |
 | [Mon 14 Dec 2026](2026-12-14.md) | Recent updates include a low-level inference engine for Apple Silicon, NVIDIA's open Nemotron training data release, a petabyte-scale S3 streaming tool, an agent communication network, and an efficient pipelined training system for speculative decoding. | 5 | 1 rewritten |
 | [Sun 13 Dec 2026](2026-12-13.md) | AI labs are pushing compute-efficient architectures and open data while facing mounting safety regulation, revenue slowdowns, and EU risk evaluations. | 5 | all approved |
 | [Sat 12 Dec 2026](2026-12-12.md) | Today's updates highlight OpenAI's GPT-6.3 Astra release, multimodal generation via pure code with Qwen-SVG, Ai2's TPU-trained Olmo MoE model, open data milestones for Nemotron, and VeriTune's synthesis-driven alignment for RTL generation. | 5 | 1 rewritten |
