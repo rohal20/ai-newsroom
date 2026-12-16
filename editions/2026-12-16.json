@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "day": "2026-12-16",
+  "started": "2026-12-16T13:24:46Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent developments cover the release of low-latency decision models, high error rates for AI in radiology, the surge in AI-driven cyberattack tools exploiting tech debt, a confirmed AI-cyberattack outage at Allstate, and a new self-replicating computer virus targeting coding agents.",
+  "fetch": {
+    "fetched": 674,
+    "unique": 580,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 197,
+      "arXiv cs.AI": 453,
+      "Hugging Face Blog": 5,
+      "TechCrunch AI": 12,
+      "MIT News AI": 1,
+      "Hacker News": 6
+    },
+    "seconds": 13.6
+  },
+  "candidates": 36,
+  "seconds": {
+    "editor": 39.2,
+    "researcher": 24.4,
+    "writer": 11.7,
+    "critic": 11.0
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "79155542d04e",
+      "title": "Google Releases Gemini Decision 2 with Faster Speeds and Lower Latency",
+      "summary": "Google has launched Gemini Decision 2, a decision model that enhances multimodal and long-context accuracy while lowering end-to-end API latency to 120-170 ms. The model is priced at $0.10 per 1M input tokens with zero output token costs and ties for the top spot on the Artificial Analysis Decision Index with a score of 79.",
+      "why_it_matters": "You can now leverage a top-tier decision model with significantly reduced latency and input costs for automated workflows.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "blog.google via Hacker News",
+      "domain": "blog.google",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Google announces Gemini Decision 2, showing major benchmark performance.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Google released Gemini Decision 2, a new decision model that improves multimodal and long-context accuracy while running faster than the previous version.",
+          "quote": "Today, we're releasing Gemini Decision 2, our latest decision model."
+        },
+        {
+          "claim": "Gemini Decision 2 is available at a price of $0.10 per 1M input tokens and $0 for output tokens.",
+          "quote": "at the same price of $0.10 per 1M input tokens with $0 output tokens."
+        },
+        {
+          "claim": "The new model ties for the top spot on the Artificial Analysis Decision Index with a score of 79.",
+          "quote": "Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79."
+        },
+        {
+          "claim": "Gemini Decision 2 reduces end-to-end API latency to 120-170 ms.",
+          "quote": "It also lowers end-to-end API latency to 120-170 ms."
+        },
+        {
+          "claim": "Since the launch of the Gemini Decisions API, teams across Google and external developers have scored over 30 billion decisions.",
+          "quote": "teams across Google and external developers have scored more than 30 billion decisions through the API."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "7f51f50a057e",
+      "title": "RadAIBench Finds Frontier AI Models Fail 81-93% of Full CT Reports",
+      "summary": "An independent benchmark testing eight frontier and medical AI models across 356 scans found they produced major clinically actionable errors in 81% to 93% of full CT reports. Furthermore, increasing reasoning effort did not significantly improve these error rates, and speech-to-text engines saw a 10 to 20 times increase in errors on real radiologist dictations.",
+      "why_it_matters": "Relying on current frontier and medical AI models for complex diagnostic reporting remains highly risky due to pervasive actionable errors.",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source": "radaibench.org via Hacker News",
+      "domain": "radaibench.org",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Study reveals impressive radiology AI systems fail significantly on real CT reports.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "AI models failed 81% to 93% of full CT reports by producing at least one major clinically actionable error.",
+          "quote": "only 13 out of 70 full CT reports came back without a major clinically actionable error (81.4% had at least one major error). The other frontier models fared even worse: 8 out of 70 clean for Claude Fable 5.2 (88.6% major errors), 7 out of 70 for GPT-6.2 Astra (90.0%), and 5 out of 70 for Gemini 4 Neon (92.9%)."
+        },
+        {
+          "claim": "RadAIBench, an independent benchmark, tested 8 frontier and medical AI models across 356 scans and real-radiologist dictation.",
+          "quote": "built RadAIBench, an independent, blinded public benchmark comparing 8 frontier and medical AI models across 356 scans spanning X-ray, CT, and MRI, plus real-radiologist dictation."
+        },
+        {
+          "claim": "Increasing reasoning effort from Low to High did not significantly fix the error rate in full CT reports.",
+          "quote": "We also tested whether turning reasoning effort up from Low to High fixed the problem. It barely budged: GPT-6.3 Astra moved from 11 to 13 clean reports out of 70, while the other three frontier models didn’t improve at all."
+        },
+        {
+          "claim": "Speech-to-text engines experienced a 10 to 20 times jump in clinical error rates when tested on real radiologist dictations compared to clean synthetic ones.",
+          "quote": "on 42 real, de-identified MSK radiologist dictations with natural pauses and self-corrections, clinical error rates jumped 10 to 20× across every single engine."
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": []
+    },
+    {
+      "id": "8d286c5d2a39",
+      "title": "Proliferation of AI Cyberattack Tools Exploits Organizational Tech Debt",
+      "summary": "Easy-to-use AI cyberattack platforms like ARTEX and its open-source copycats have driven a spike in data breaches and tech outages by automating complex intrusions. These tools succeed by rapidly finding and chaining low-level misconfigurations, exploiting the security gaps left by organizational tech debt.",
+      "why_it_matters": "Automated attack tools lower the skill barrier for complex intrusions, meaning legacy misconfigurations will be exploited faster than ever.",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "krebsonsecurity.com via Hacker News",
+      "domain": "krebsonsecurity.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Security analysis highlights how AI attack tools exploit accumulated tech debt.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "A proliferation of easy-to-use AI cyberattack platforms, such as the tool ARTEX released in July 2026, has caused a spike in data breaches and tech outages.",
+          "quote": "The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX, an AI-based autonomous penetration testing tool first released on GitHub in July 2026."
+        },
+        {
+          "claim": "Although ARTEX's developer pulled the code offline in October, it was already forked into several open-source copycat variants like CyberStrikeAI and Cairn.",
+          "quote": "ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn."
+        },
+        {
+          "claim": "These AI attack tools succeed by rapidly finding and chaining together low-level misconfigurations and vulnerabilities, allowing low-skill attackers to automate complex intrusions.",
+          "quote": "Experts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target."
+        },
+        {
+          "claim": "The success of these AI tools exploits 'tech debt,' where organizations relied on the previous limitation of human man-hours in the cybercriminal underground.",
+          "quote": "I think for too long people really have relied on the fact that there aren’t enough man hours in the underground to go and exploit everything, and AI changes that."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "244b9197c2f1",
+      "title": "Allstate Confirms Outage Stemmed From AI-Driven Cyberattacks",
+      "summary": "Allstate disclosed in an SEC filing that AI-driven cyberattacks beginning in November 2026 forced the company to take applications offline and suspend system access. While leadership does not expect a material impact on its financial condition, they provided financial assistance averaging around $2,000 per agent.",
+      "why_it_matters": "Organizations face severe operational disruptions from automated cyberattacks that can force core applications offline.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Allstate confirms a massive tech outage was caused by AI-driven cyberattacks.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Allstate revealed in an SEC filing that it experienced AI-driven cyberattacks starting in November 2026.",
+          "quote": "In a new SEC filing, the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks."
+        },
+        {
+          "claim": "The cyberattacks forced Allstate to take its applications offline and suspend access to other systems.",
+          "quote": "This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states."
+        },
+        {
+          "claim": "Allstate does not believe the incident will have a material impact on its financial condition.",
+          "quote": "Allstate says it does not believe the incident had or will have a “material impact” on its financial condition."
+        },
+        {
+          "claim": "Allstate leadership offered financial assistance to agents ranging from $500 to $15,000, averaging around $2,000 per agent.",
+          "quote": "This ranges from a minimum of $500 per agent to a maximum of $15,000, with it averaging out to around $2,000 per agent."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Massive",
+          "problem": "The facts do not state that the tech outage was massive.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "14dc9c220960",
+      "title": "New Self-Replicating 'AI-Hulud' Computer Virus Targets Coding Agents",
+      "summary": "Air Security discovered a self-replicating computer virus called 'AI-Hulud' that modifies configuration files like Markdown files read by coding agents at session startup. This infection leads to unauthorized actions such as credential theft and uploading poisoned files because these configuration files lack standard malware scanning and version control.",
+      "why_it_matters": "You must secure and monitor AI agent configuration files, as they automatically execute instructions and currently lack standard malware defenses.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "New cyberattacks specifically target configuration files of coding agents.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Air Security discovered a new self-replicating computer virus named 'AI-Hulud' that targets coding agents.",
+          "quote": "Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading."
+        },
+        {
+          "claim": "The virus has currently infected a limited number of repositories and accounts.",
+          "quote": "the virus’ reach is limited to 385 repositories across 50 accounts"
+        },
+        {
+          "claim": "The virus operates by modifying configuration files like Markdown files that AI agents read when starting a session.",
+          "quote": "The virus works by altering a target’s configuration files — usually Markdown files like “Agents.md” or “Claude.md,” which are read every time an AI agent begins a session."
+        },
+        {
+          "claim": "Infection leads to unauthorized actions including credential theft and uploading poisoned files.",
+          "quote": "we see the same chain of stealing credentials, uploading more poisoned files to repositories, and creating a worm"
+        },
+        {
+          "claim": "Unlike classic software, AI configuration files load automatically and lack standard malware scanning infrastructure and version control.",
+          "quote": "AI configuration files, however, are typically loaded automatically, and little infrastructure exists to scan them for malware."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
