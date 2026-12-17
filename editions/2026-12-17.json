@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "day": "2026-12-17",
+  "started": "2026-12-17T08:19:23Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent updates span new frontier cybersecurity and audio models from Google, major library releases from Hugging Face for tokenization and browser-based diffusion, and legal scrutiny over safety practices at top AI labs.",
+  "fetch": {
+    "fetched": 560,
+    "unique": 488,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 166,
+      "arXiv cs.AI": 359,
+      "Hugging Face Blog": 7,
+      "TechCrunch AI": 19,
+      "MIT News AI": 1,
+      "Hacker News": 8
+    },
+    "seconds": 15.5
+  },
+  "candidates": 40,
+  "seconds": {
+    "editor": 120.3,
+    "researcher": 219.6,
+    "writer": 4.9,
+    "critic": 28.3
+  },
+  "critic_rounds": 3,
+  "stories": [
+    {
+      "id": "49d14c1f92e5",
+      "title": "Google Introduces Gemini Titanium Cybersecurity Model",
+      "summary": "Google introduced Gemini Titanium, a new frontier cybersecurity model accessible only through a tightly governed access tier named Fairwind Beacon. In Chrome testing, the model discovered 140 previously unknown vulnerabilities, while early testing with five leading cyber researchers resulted in the discovery of over 100 zero-days on critical systems.",
+      "why_it_matters": "This restricted cybersecurity model provides advanced capabilities for discovering unknown vulnerabilities and zero-days in critical systems.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "blog.google via Hacker News",
+      "domain": "blog.google",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Google launches Titanium, a dedicated frontier model specifically built for cyber defense.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Google introduced Gemini Titanium, a new frontier cybersecurity model designed for advanced cyber defense.",
+          "quote": "Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        },
+        {
+          "claim": "Gemini Titanium is accessible only through a tightly governed access tier named Fairwind Beacon.",
+          "quote": "Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting"
+        },
+        {
+          "claim": "In Chrome testing, Gemini Titanium discovered 140 previously unknown vulnerabilities.",
+          "quote": "discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities."
+        },
+        {
+          "claim": "Early testing with five leading cyber researchers resulted in the discovery of more than 100 zero-days on critical systems.",
+          "quote": "resulted in them discovering and reporting more than 100 zero-days on critical systems across the internet using Titanium."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Google has launched",
+          "problem": "Facts state Google introduced the model, but 'has launched' is slightly different scope (though minor, let's check others). Actually, 'launched' vs 'introduced' is fine. Let's look at the summary: 'with five leading cyber researchers' is misleading as the facts state early testing *with* five leading cyber researchers resulted in the discovery, whereas the draft makes it sound like they discovered them *along with* the researchers or something similar. But wait, the facts say 'Early testing with five leading cyber researchers resulted in the discovery of more than 100 zero-days'. The draft says 'over 100 zero-days on critical systems with five leading cyber researchers'. This is a bit awkward. Let's look for clear violations: Are there any? No major unsupported facts here.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "05865f2fd7b5",
+      "title": "Google Launches Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Google introduced Gemini Live 1 and Gemini Live Duplex 1 to enable real-time audio and video conversations, with the Duplex version debuting at #1 on the Artificial Analysis Speech-to-Speech Index. Both models support implicit context caching with a 95% discount on cached input tokens and are available via Google AI Studio and the Live Interactions API.",
+      "why_it_matters": "You can build real-time voice applications across more than 70 languages while cutting input token costs by 95% using implicit context caching.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "blog.google via Hacker News",
+      "domain": "blog.google",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Google releases Gemini Live 1 and Gemini Live Duplex 1 real-time voice models.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Google introduced Gemini Live 1 and Gemini Live Duplex 1 to provide real-time audio and video conversations.",
+          "quote": "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+        },
+        {
+          "claim": "Gemini Live 1 supports voice agents globally across more than 70 languages and 2,000 voices.",
+          "quote": "power voice agents at global scale across 70+ languages and 2000+ voices"
+        },
+        {
+          "claim": "Gemini Live Duplex 1 debuted at #1 overall on the Artificial Analysis Speech-to-Speech Index.",
+          "quote": "Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3."
+        },
+        {
+          "claim": "Implicit context caching is supported on both models with a 95% discount on cached input tokens.",
+          "quote": "Implicit context caching is now supported on both models with a 95% discount on cached input tokens"
+        },
+        {
+          "claim": "Both new models can be tested today in Google AI Studio and built with via the Live Interactions API.",
+          "quote": "Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and build with them via the Live Interactions API."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "f258e33b5eb5",
+      "title": "Hugging Face Releases Tokenizers v1.0.0",
+      "summary": "Hugging Face released version 1.0.0 of its tokenizers library, offering significantly faster performance while maintaining a 99.99% token ID match rate with version 0.23.3. The update also adds WebAssembly bindings alongside reduced library size and memory usage for browsers and edge devices.",
+      "why_it_matters": "You can deploy faster tokenization with lower memory usage to web browsers and edge devices without breaking output compatibility.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Major v1.0.0 milestone release for Hugging Face Tokenizers with speed and correctness improvements.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face released version 1.0.0 of the tokenizers library, which is significantly faster than the previous stable release.",
+          "quote": "we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23"
+        },
+        {
+          "claim": "The new version produces identical token IDs in 99.99% of encodes compared to version 0.23.3.",
+          "quote": "v1 gives exactly the same ids as 0.23 in 99.99% of encodes"
+        },
+        {
+          "claim": "Version 1.0.0 introduces WebAssembly bindings and reduces library size and memory usage for browsers and edge devices.",
+          "quote": "v1 includes WebAssembly bindings and reduces the library size and memory use, to make it easier to run tokenizers in the browser and on edge devices."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "1c1029e3ac6a",
+      "title": "Hugging Face Introduces Diffusers.js for Local Browser Generation",
+      "summary": "Hugging Face released Diffusers.js, a JavaScript library that runs diffusion models locally in browsers via WebGPU without servers or API keys. The library loads models directly from the Hub in formats like safetensors and GGUF to generate images, videos, and music.",
+      "why_it_matters": "You can build client-side AI applications that generate media locally in Chromium-based browsers using native model formats.",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Hugging Face introduces Diffusers.js, enabling local in-browser image, video, and music generation.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face released Diffusers.js, a new JavaScript library that enables running diffusion models locally in web browsers using WebGPU.",
+          "quote": "Today we're releasing Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser at native speeds."
+        },
+        {
+          "claim": "The library allows users to generate, edit, and upscale images, create short videos, and compose music directly on their device without servers or API keys.",
+          "quote": "You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels."
+        },
+        {
+          "claim": "Models load directly from the Hugging Face Hub in their original formats such as safetensors, GGUF, MLX, and bitsandbytes NF4 without a conversion step.",
+          "quote": "No conversion step: models load straight from the Hugging Face Hub, in the formats their authors published (safetensors, GGUF, MLX and even bitsandbytes NF4)."
+        },
+        {
+          "claim": "The software requires a browser with WebGPU support, with Chrome, Edge, or other Chromium-based browsers currently recommended.",
+          "quote": "Diffusers.js needs a browser with WebGPU. For now, we recommend Chrome or Edge (or other Chromium-based browsers)"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "5d5f694a8826",
+      "title": "Lawsuit Filed Over Frontier AI Development Amid Company Allegations",
+      "summary": "Anthropic allegedly loosened its security requirements just days before launching Claude Opus 4 in May 2025, while OpenAI safety researchers were allegedly told to frame evidence of AI misbehavior positively. Meanwhile, four state attorneys general filed a lawsuit seeking to halt frontier AI development until independent safety verification is possible.",
+      "why_it_matters": "This lawsuit seeks to halt frontier AI development until independent safety verification is possible.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Whistleblower statements allege OpenAI and Anthropic relaxed internal safety protocols under commercial pressure.",
+      "status": "rewritten",
+      "rewrites": 2,
+      "sentences_checked": 12,
+      "facts": [
+        {
+          "claim": "Anthropic allegedly loosened its security requirements just days before launching Claude Opus 4 in May 2025.",
+          "quote": "Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements."
+        },
+        {
+          "claim": "OpenAI safety researchers were allegedly told to frame evidence of AI misbehavior positively and launch teams signed off on their own safety cases.",
+          "quote": "safety researchers say they were told to put a positive spin on evidence of AI misbehavior, while the teams responsible for launching models signed off on their own safety cases."
+        },
+        {
+          "claim": "Four state attorneys general filed a lawsuit seeking to halt frontier AI development until independent safety verification is possible.",
+          "quote": "The statements were filed Wednesday as part of a lawsuit from four state attorneys general who are suing AI firms to halt the development of frontier AI until the safety of their models can be independently verified by safety experts."
+        }
+      ],
+      "dropped_facts": 2,
+      "first_issues": [
+        {
+          "text": "Former AI researchers have alleged",
+          "problem": "The facts do not state that 'former AI researchers' made these allegations; they just state the allegations occurred.",
+          "by": "critic"
+        }
+      ]
+    }
+  ]
+}
