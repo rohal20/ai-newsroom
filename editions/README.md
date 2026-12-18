@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Thursday 17 December 2026](2026-12-17.md): Recent updates span new frontier cybersecurity and audio models from Google, major library releases from Hugging Face for tokenization and browser-based diffusion, and legal scrutiny over safety practices at top AI labs.
+**Latest:** [Friday 18 December 2026](2026-12-18.md): Recent updates span new open models from Mistral, real-time multimodal releases, AI-driven biological discovery grants, faster tokenizer infrastructure, and vision-language expansions in vLLM.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Fri 18 Dec 2026](2026-12-18.md) | Recent updates span new open models from Mistral, real-time multimodal releases, AI-driven biological discovery grants, faster tokenizer infrastructure, and vision-language expansions in vLLM. | 5 | 1 rewritten, 1 facts only |
 | [Thu 17 Dec 2026](2026-12-17.md) | Recent updates span new frontier cybersecurity and audio models from Google, major library releases from Hugging Face for tokenization and browser-based diffusion, and legal scrutiny over safety practices at top AI labs. | 5 | 2 rewritten |
 | [Wed 16 Dec 2026](2026-12-16.md) | Recent developments cover the release of low-latency decision models, high error rates for AI in radiology, the surge in AI-driven cyberattack tools exploiting tech debt, a confirmed AI-cyberattack outage at Allstate, and a new self-replicating computer virus targeting coding agents. | 5 | 1 rewritten |
 | [Tue 15 Dec 2026](2026-12-15.md) | Recent developments span Nvidia's shipment pauses to China, OpenPilot 1.0's human-data training, Google's Lyria 4 music co-production model, browser-based generation via Diffusers.js, and a novel malware targeting coding agents. | 5 | 3 rewritten |

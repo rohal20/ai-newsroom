@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "day": "2026-12-18",
+  "started": "2026-12-18T08:03:25Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent updates span new open models from Mistral, real-time multimodal releases, AI-driven biological discovery grants, faster tokenizer infrastructure, and vision-language expansions in vLLM.",
+  "fetch": {
+    "fetched": 709,
+    "unique": 619,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 192,
+      "arXiv cs.AI": 480,
+      "Hugging Face Blog": 11,
+      "TechCrunch AI": 20,
+      "MIT News AI": 1,
+      "Hacker News": 5
+    },
+    "seconds": 19.2
+  },
+  "candidates": 38,
+  "seconds": {
+    "editor": 244.1,
+    "researcher": 25.4,
+    "writer": 6.0,
+    "critic": 23.6
+  },
+  "critic_rounds": 3,
+  "stories": [
+    {
+      "id": "ec20de4376ee",
+      "title": "Mistral 5 Nano and Flash",
+      "summary": "Mistral AI unveiled two new open models, Mistral 5 Nano and Flash, developed in partnership with NVIDIA. Mistral 5 Nano has 95B parameters (7B active) and can run on a single NVIDIA Hopper GPU.",
+      "why_it_matters": "",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "mistral.ai via Hacker News",
+      "domain": "mistral.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Mistral releases Mistral 5 Nano and Flash open models.",
+      "status": "facts-only",
+      "rewrites": 2,
+      "sentences_checked": 12,
+      "facts": [
+        {
+          "claim": "Mistral AI unveiled two new open models, Mistral 5 Nano and Flash, developed in partnership with NVIDIA.",
+          "quote": "Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models"
+        },
+        {
+          "claim": "Mistral 5 Nano has 95B parameters (7B active) and can run on a single NVIDIA Hopper GPU.",
+          "quote": "at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU"
+        },
+        {
+          "claim": "The models are available in preview under a flexible open-weight license starting today.",
+          "quote": "previews available today under a flexible open-weight license."
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": [
+        {
+          "text": "95",
+          "problem": "number not found in the verified facts",
+          "by": "numbers"
+        }
+      ]
+    },
+    {
+      "id": "1fd9096066a5",
+      "title": "Thinking Machines Launches Limited Preview of Real-Time Multimodal Model Inkling Interaction",
+      "summary": "Thinking Machines Lab has launched a limited public preview of Inkling Interaction, a real-time voice, video, and screen-sharing model. In company benchmarks, the model scores 86.9 on a speech-to-speech index, narrowly surpassing Google's Gemini 4 Live.",
+      "why_it_matters": "You can test a new real-time multimodal model that matches leading speech-to-speech performance benchmarks.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Thinking Machines launches its real-time AI model in limited preview.",
+      "status": "rewritten",
+      "rewrites": 2,
+      "sentences_checked": 12,
+      "facts": [
+        {
+          "claim": "Thinking Machines Lab released a limited public preview of its real-time AI model called Inkling Interaction.",
+          "quote": "releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with its free web demo."
+        },
+        {
+          "claim": "The new voice, video, and screen-sharing model has grown to about 410 billion parameters.",
+          "quote": "the new model is bigger, at about 410 billion parameters, up from 276 billion in May."
+        },
+        {
+          "claim": "Thinking Machines is reportedly raising money at a valuation of about $40 billion.",
+          "quote": "the company is raising money at a valuation of about $40 billion, less than the $50 billion it was reportedly targeting earlier"
+        },
+        {
+          "claim": "In company benchmarks, the model narrowly beats Google's Gemini 4 Live on a speech-to-speech index with a score of 86.9 to 86.6.",
+          "quote": "it narrowly beats Google’s Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "410",
+          "problem": "number not found in the verified facts",
+          "by": "numbers"
+        }
+      ]
+    },
+    {
+      "id": "98485e87b11c",
+      "title": "Anthropic Shares AI-Generated Biological Discoveries and Launches $100 Million Grant Program",
+      "summary": "Anthropic scientists used teams of Claude AI agents to comb public scientific data, generating tens of thousands of candidate biological discoveries. The company is now sharing a curated catalog of hundreds of these candidates, called Claude Conjectures, alongside a $100 million grant program for experimental validation.",
+      "why_it_matters": "You can access a curated open catalog of AI-generated biological discoveries and apply for funding to test them experimentally.",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "anthropic.com via Hacker News",
+      "domain": "anthropic.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Anthropic releases Claude Conjectures exploring frontier model capabilities.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Anthropic's scientists worked with teams of Claude AI agents to search public scientific data, producing tens of thousands of candidate biological discoveries.",
+          "quote": "Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries."
+        },
+        {
+          "claim": "Anthropic is sharing a curated open catalog of several hundred of these candidates, known as Claude Conjectures, for researchers to examine.",
+          "quote": "We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog"
+        },
+        {
+          "claim": "Anthropic is launching a grant program providing up to $100 million in funding to help scientists pursue these conjectures through experiments.",
+          "quote": "providing up to $100 million in funding for scientists to pursue these conjectures."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "f258e33b5eb5",
+      "title": "Hugging Face Releases Tokenizers v1.0.0 with Major Performance and Edge Improvements",
+      "summary": "Hugging Face has launched version 1.0.0 of its tokenizers library, offering speeds up to 50 times faster than version 0.23 while maintaining 99.99% token ID consistency. The update also adds WebAssembly bindings and reduces memory footprints to support browsers and edge devices.",
+      "why_it_matters": "You can integrate a substantially faster tokenizer with WebAssembly support into browsers and edge deployments without breaking output compatibility.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Hugging Face releases tokenizers v1.0.0 with performance improvements.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face released version 1.0.0 of the tokenizers library, which is up to 50 times faster than version 0.23.",
+          "quote": "we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23"
+        },
+        {
+          "claim": "Version 1.0.0 produces the exact same token IDs in 99.99% of encodes compared to version 0.23.",
+          "quote": "with the same token ids in 99.99% of encodes."
+        },
+        {
+          "claim": "The new release introduces WebAssembly bindings and reduces library size and memory usage to support browsers and edge devices.",
+          "quote": "v1 includes WebAssembly bindings and reduces the library size and memory use, to make it easier to run tokenizers in the browser and on edge devices."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "826ff95d406e",
+      "title": "Molmo 3 Vision-Language Model Ported to vLLM with New Grounding and Segmentation Capabilities",
+      "summary": "Molmo 3 brings support for 3D and grounding tasks to vision-language workflows via attention-based pointing and segmentation heads. The model has been ported into vLLM using specialized hacks and relies on newly introduced pointing and mask vocabulary tokens.",
+      "why_it_matters": "You can now run vision-language models featuring advanced segmentation and pointing tasks natively inside the vLLM inference engine.",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "vLLM adds segmentation and text-free pointing support for Molmo 3.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Molmo 3 is an updated vision-language model that introduces support for new 3D and grounding tasks using attention-based pointing and segmentation heads.",
+          "quote": "A few weeks ago we released Molmo 3, an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks."
+        },
+        {
+          "claim": "The author ported Molmo 3 into vLLM, an optimized inference codebase for LLMs and VLMs, which required various hacks to accommodate the model's new components.",
+          "quote": "Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference."
+        },
+        {
+          "claim": "Molmo 3 adds specific grounding tokens to its vocabulary, including three pointing tokens and one mask token for segmentation.",
+          "quote": "Grounding tokens are added to the vocabulary. Three for pointing: <|PATCH|>, <|SUBPATCH|>, <|LOCATION|> and one for segmentation: <|MASK|>."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
