@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "day": "2026-12-19",
+  "started": "2026-12-19T07:46:18Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.8-flash",
+  "one_line": "Today's updates feature new multimodal models and APIs from Google, OpenAI, and Meta alongside Hugging Face's revamped tokenizers library and new research safeguards from Anthropic.",
+  "fetch": {
+    "fetched": 25,
+    "unique": 25,
+    "feeds_ok": 4,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 10,
+      "TechCrunch AI": 10,
+      "MIT News AI": 2,
+      "Hacker News": 3
+    },
+    "seconds": 3.4
+  },
+  "candidates": 21,
+  "seconds": {
+    "editor": 188.2,
+    "researcher": 255.3,
+    "writer": 107.9,
+    "critic": 104.8
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "30be574f6391",
+      "title": "Google launches Gemini Helium for high-volume workloads",
+      "summary": "Google has introduced Gemini Helium, a 1-million-token context model priced at $1.50 per million input tokens and $7.50 per million output tokens. The model matches Gemini Hydrogen's intelligence score while using over 40% fewer output tokens under default settings, and now serves as the default engine for the Gemini agent.",
+      "why_it_matters": "Teams running high-volume tasks can cut token-related costs and latency while retaining Hydrogen-level intelligence across the Gemini API and Google AI Studio.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "blog.google via Hacker News",
+      "domain": "blog.google",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Google introduces Gemini Helium, a major new model release.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Google has introduced Gemini Helium, a new AI model designed to provide speed, efficiency, and intelligence for high-volume workloads and complex tasks.",
+          "quote": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
+        },
+        {
+          "claim": "Gemini Helium matches Gemini Hydrogen's intelligence score while consuming more than 40% fewer output tokens at its default thinking setting.",
+          "quote": "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens."
+        },
+        {
+          "claim": "Gemini Helium features a 1 million-token context window and is priced at $1.50 per million input tokens and $7.50 per million output tokens.",
+          "quote": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window."
+        },
+        {
+          "claim": "The model is rolling out across multiple Google platforms, including the Gemini API, Google AI Studio, Gemini for business, and the Gemini app.",
+          "quote": "It is rolling out today in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app"
+        },
+        {
+          "claim": "Gemini Helium has been designated as the default model powering the newly launched Gemini agent.",
+          "quote": "That’s why we’re also making Helium the default model for the new Gemini agent, which launched earlier this week"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "2eef5e54d0f9",
+      "title": "OpenAI releases GPT-Live-1.2 with real-time video processing",
+      "summary": "OpenAI has introduced GPT-Live-1.2, a full-duplex model capable of processing live camera feeds and phone screen shares in real time. The model is available to developers via API, powers visual-assistant testing with Be My Eyes, and includes 15 new multilingual voices.",
+      "why_it_matters": "Developers can now build applications that directly ingest and respond to live camera and screen feeds via API.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "OpenAI rolls out live multimodal video camera capabilities to ChatGPT users.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "OpenAI introduced a new full-duplex model named GPT-Live-1.2 that can process live video feeds.",
+          "quote": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video."
+        },
+        {
+          "claim": "The update enables users to share their camera view or phone screen directly with ChatGPT to receive real-time answers.",
+          "quote": "This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing."
+        },
+        {
+          "claim": "GPT-Live-1.2 has been made the default voice model for paid ChatGPT users, while free tiers will default to the Quip version.",
+          "quote": "GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen."
+        },
+        {
+          "claim": "OpenAI is releasing 15 new voices spanning multiple languages and regional dialects.",
+          "quote": "The company is also launching 15 new voices in English (U.K., India, Australia, Ireland), Egyptian Arabic, Mandarin, Spanish (Spain), and Turkish."
+        },
+        {
+          "claim": "The new model is accessible to developers via an API and is currently being trialed by visual-assistant app Be My Eyes.",
+          "quote": "The new model is available to developers through an API and is being tested by organizations like Be My Eyes, a visual-assistant app."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "0767f447e2de",
+      "title": "Muse Video 2 enables video generation with audio and consistent characters",
+      "summary": "Muse Video 2 generates and transforms 720p video clips with sound lasting from 4 to 30 seconds across six aspect ratios. By combining the model with Muse Image 2 character sheets, users can create up to 30-second stories while maintaining visual consistency across characters, products, and styles.",
+      "why_it_matters": "Creators can produce customizable 30-second video clips that maintain consistent characters and styles while controlling motion and sound.",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "source": "dev.meta.ai via Hacker News",
+      "domain": "dev.meta.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Meta releases Muse Video 2, advancing open generative video architectures.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Muse Video 2 is a new model designed to generate and transform footage with control over motion, sound, and style.",
+          "quote": "Muse Video 2 is our latest model for generating and transforming footage, built to turn your ideas into finished scenes with precise control over motion, sound and style."
+        },
+        {
+          "claim": "The tool can produce 720p video clips with sound ranging from 4 to 30 seconds across six different aspect ratios.",
+          "quote": "Muse Video 2 makes video with sound from text and reference images, video and audio: clips of 4 to 30 seconds at 720p, in six aspect ratios from 21:9 to 9:16."
+        },
+        {
+          "claim": "The model allows users to maintain consistency across characters, products, and styles, as well as edit existing video elements.",
+          "quote": "It keeps characters, products and style consistent with your references, continues a clip you provide, brings a character back with a reference, and edits existing video"
+        },
+        {
+          "claim": "Subscription plans for Muse Code range from an Everyday Usage plan at $5.00 per month to a Maximum Usage plan at $200.00 per month.",
+          "quote": "Get started with our Muse Code subscription plans.\nEveryday Usage\nBest for shipping your first projects\n$5.00/month"
+        },
+        {
+          "claim": "Users can create up to 30-second stories with consistent characters by combining character sheets from Muse Image 2 with Muse Video 2.",
+          "quote": "Make a character sheet for each character with Muse Image 2, then use the sheets to keep them on-model across a 30-second Muse Video 2 story."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Meta",
+          "problem": "The verified facts do not state that Meta introduced Muse Video 2.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "1e81f7a864f1",
+      "title": "Anthropic introduces safeguards against LLM pretraining research",
+      "summary": "Anthropic will restrict its upcoming Opus models from assisting with LLM pretraining tasks, including architectures, tokenizers, optimizers, scaling, and pretraining data. These safeguards only apply to LLM development, leaving coding and machine learning for other model architectures unaffected.",
+      "why_it_matters": "Researchers relying on Claude for LLM pretraining experiments will be blocked on future Opus models and directed to older releases instead.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "anthropic.com via Hacker News",
+      "domain": "anthropic.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Anthropic expands its safety framework and internal safeguards for advanced AI research.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Anthropic is introducing new restrictions starting with its next Opus model to block research on LLM pretraining.",
+          "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)."
+        },
+        {
+          "claim": "Anthropic has altered training for publicly released models to prevent them from significantly exceeding the LLM research capabilities of Claude Opus 5.5.",
+          "quote": "Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area."
+        },
+        {
+          "claim": "The restrictions specifically target LLM development and do not prohibit coding or machine learning for other types of models.",
+          "quote": "Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted."
+        },
+        {
+          "claim": "When requests are flagged and blocked, the system will inform users and allow them to switch to an earlier Claude model.",
+          "quote": "Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model."
+        },
+        {
+          "claim": "Starting with the next Opus model, blocks will specifically cover pretraining data, tokenizers, architectures, optimizers, and scaling across all model sizes.",
+          "quote": "Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "f258e33b5eb5",
+      "title": "Hugging Face releases tokenizers v1.0.0 with WebAssembly support",
+      "summary": "Hugging Face has released tokenizers v1.0.0, delivering speeds up to 50 times faster and reducing the Llama 3 tokenizer memory footprint from 27.1 MiB to 9.8 MiB. The release also adds WebAssembly bindings for edge runtimes, though Transformers currently stays on version 0.23 due to missing features like windowing.",
+      "why_it_matters": "Developers can now run Hugging Face tokenizers directly in web browsers and edge environments with substantially lower memory usage.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Milestone release of Hugging Face Tokenizers v1.0, critical core NLP infrastructure.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face has released version 1.0.0 of its tokenizers library, offering speeds up to 50 times faster than the previous release.",
+          "quote": "we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23"
+        },
+        {
+          "claim": "A parity survey showed that version 1.0.0 matches the token IDs of version 0.23 in 99.99% of encodes across millions of documents.",
+          "quote": "v1 gives exactly the same ids as 0.23 in 99.99% of encodes (one encode is one document through one tokenizer), on FineWeb and on the conversations alike."
+        },
+        {
+          "claim": "The release introduces new WebAssembly bindings to allow tokenizers to run inside web browsers and on edge runtimes.",
+          "quote": "new: WebAssembly bindings (tokenizers-wasm on npm) for browsers and edge runtimes, under 2 MB unpacked."
+        },
+        {
+          "claim": "The update decreases the library's memory footprint, reducing the memory required by the Llama 3 tokenizer from 27.1 MiB to 9.8 MiB.",
+          "quote": "2.7× less memory in the Rust API: Llama 3's tokenizer keeps 9.8 MiB, down from 27.1 MiB in 0.23."
+        },
+        {
+          "claim": "The Transformers library currently remains on version 0.23 because version 1.0.0 is missing certain features like windowing and token byte offsets.",
+          "quote": "🤗 transformers still uses 0.23, because it relies on some of those missing features."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
