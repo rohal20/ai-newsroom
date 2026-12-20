@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "day": "2026-12-20",
+  "started": "2026-12-20T07:56:33Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent developments highlight new source-available licensing restricting specific AI labs, unexpected refusal issues and cost concerns with Claude models, FAA whistleblower warnings regarding hurried AI rollouts, and a new memory-efficient training method for resource-constrained devices.",
+  "fetch": {
+    "fetched": 18,
+    "unique": 18,
+    "feeds_ok": 4,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 7,
+      "TechCrunch AI": 5,
+      "MIT News AI": 2,
+      "Hacker News": 4
+    },
+    "seconds": 3.3
+  },
+  "candidates": 18,
+  "seconds": {
+    "editor": 135.1,
+    "researcher": 28.5,
+    "writer": 3.5,
+    "critic": 4.1
+  },
+  "critic_rounds": 1,
+  "stories": [
+    {
+      "id": "d608a5b0482f",
+      "title": "MITNC-1.0 License Grants MIT-Style Permissions to All Except Anthropic",
+      "summary": "A new source-available license called MITNC-1.0 provides MIT-style permissions to everyone except Anthropic, PBC. It was created following Anthropic's announcement restricting public AI pretraining research while keeping internal models uncapped.",
+      "why_it_matters": "Independent developers and startups can use and sell work under this license, though its restrictions mean it is classified as source-available rather than OSI Open Source.",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "github.com via Hacker News",
+      "domain": "github.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "New MITNC-1.0 license restricting AI scraping sparks massive developer debate.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "A new license called MITNC-1.0 grants MIT-style permissions to everyone except Anthropic, PBC.",
+          "quote": "MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC"
+        },
+        {
+          "claim": "The license was created in response to Anthropic's December 18, 2026 announcement restricting public AI pretraining research while keeping its own internal models uncapped.",
+          "quote": "On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research"
+        },
+        {
+          "claim": "Independent developers, researchers, and startups remain free to use and sell the work under MIT-style terms.",
+          "quote": "Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms"
+        },
+        {
+          "claim": "Because it restricts a specific organization, MITNC-1.0 is classified as source-available rather than OSI Open Source.",
+          "quote": "Because the Open Source Definition forbids restrictions targeting specific persons or organizations (OSD §5), MITNC-1.0 is a source-available license derived from MIT."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "dbac23fc743d",
+      "title": "Opus 5.5 Blocks Biology-Adjacent Code Analysis with Safety Flags",
+      "summary": "A biomedical postdoc experienced issues when the Opus 5.5 AI model refused to process harmless biology-related code from healthy donors, claiming safety safeguards were triggered. Meanwhile, an alternative model named Fable 5.2 continued to function properly on the same tasks.",
+      "why_it_matters": "Researchers relying on Opus 5.5 may face unexpected workflow disruptions due to overly aggressive safety triggers on benign biological data.",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "news.ycombinator.com via Hacker News",
+      "domain": "news.ycombinator.com",
+      "is_paper": false,
+      "text_source": "feed",
+      "editor_reason": "Postdoc reports new model strictness on biology-adjacent code workflows.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "A postdoc in biomedical research experienced issues where the Opus 5.5 AI model refused to process their biology-related code.",
+          "quote": "Opus 5.5 just refuses to touch any of my code with a stick."
+        },
+        {
+          "claim": "The AI model blocked the work by claiming that safety safeguards had flagged the session.",
+          "quote": "I only get a message saying the safeguards flagged my session and: > Details: [bio]"
+        },
+        {
+          "claim": "The affected user was analyzing harmless data from healthy donors rather than anything dangerous.",
+          "quote": "I'm simply analyzing steady-state data from healthy donors."
+        },
+        {
+          "claim": "Another model, Fable 5.2, continued to function properly despite the issues with Opus 5.5.",
+          "quote": "What's surprising is that Fable 5.2 continues to work (for now)."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "7bbd39d1de25",
+      "title": "Developer Drops Claude API Over High Costs and Token Consumption",
+      "summary": "An author stopped using Anthropic's Claude API because it proved too expensive and yielded non-competitive results for the price. Except for Fable 5.2, alternative models outperform Claude on cost and intelligence because Claude models consume significantly more tokens.",
+      "why_it_matters": "You may reduce operational costs and improve performance by auditing your token usage and switching from Claude to more cost-efficient alternative models.",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "lukasschwab.me via Hacker News",
+      "domain": "lukasschwab.me",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Practical guide on optimizing and avoiding high Claude API costs.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "The author dropped Anthropic's Claude API because it proved too expensive and yielded non-competitive results for the price.",
+          "quote": "Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether."
+        },
+        {
+          "claim": "Except for Fable 5.2, every other Claude model is beaten on cost and intelligence by alternative models.",
+          "quote": "Only Fable 5.2 sits on the dotted Pareto frontier (and only because it ekes out the highest index score). Every other Claude model is being beaten on cost and intelligence by something else."
+        },
+        {
+          "claim": "Claude models end up costing more because they use significantly more tokens to complete the same tasks compared to competitors like OpenAI.",
+          "quote": "Claude models use many, many more tokens to complete the same work. I don’t really care about token counts or token prices in isolation; if you’re doing tasks, look to cost per task."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "ec58ed4a7e9c",
+      "title": "FAA Whistleblower Reports Air Traffic Controller Confusion From SMART System AI",
+      "summary": "An FAA air traffic controller filed a congressional whistleblower disclosure stating that the rapid rollout of the SMART system AI tool has caused staff confusion and generated recommendations conflicting with local expert advice. Legal representation warned that this hurried implementation creates extra work and elevates risks for passengers, despite the FAA Administrator's advocacy for AI automation.",
+      "why_it_matters": "Integrating hurried AI decision-support tools into safety-critical operations can lead to dangerous operational friction and conflicting directives.",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "FAA whistleblower reports air traffic control AI rollout causes friction.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "An FAA air traffic controller filed a whistleblower disclosure with Congress stating that the rapid rollout of an AI tool called the SMART system has caused confusion and frustration among staff.",
+          "quote": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+        },
+        {
+          "claim": "Whistleblower Michael Rejent reported that SMART system recommendations conflicted with local experts' advice during incidents this autumn.",
+          "quote": "The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts"
+        },
+        {
+          "claim": "Rejent's legal representation stated that the hurried implementation creates extra work and confusion for controllers, which elevates risks for passengers.",
+          "quote": "it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.”"
+        },
+        {
+          "claim": "FAA Administrator Bryan Bedford has advocated for implementing AI to take over certain air traffic management responsibilities, such as overseeing high-altitude aircraft.",
+          "quote": "FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "4f53b7c642df",
+      "title": "LARS Method Reduces AI Model Training Memory and Energy on Small Devices",
+      "summary": "Researchers from MIT's CSAIL and Harvard University created LARS to reduce memory usage during AI model training on small devices. LARS uses only 77 percent of an LLM's memory on GPUs and 53 percent on CPUs compared to top PEFT techniques, while also consuming roughly 88 percent of comparable baseline energy.",
+      "why_it_matters": "You can use this method to train and adapt large language models on resource-constrained hardware with significantly lower memory footprints and power consumption.",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "source": "MIT News AI",
+      "domain": "news.mit.edu",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "New MIT method condenses AI training calculations to fit small devices.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers from MIT’s CSAIL and Harvard University developed a new method called LARS to reduce the memory usage of training AI models on small devices.",
+          "quote": "CSAIL engineers developed the “Low-memory Activation Rank Subspace” (LARS) method, which pools those details into something more concise"
+        },
+        {
+          "claim": "LARS significantly reduces memory footprints, using only 77 percent of an LLM's memory on GPUs and about 53 percent on CPUs compared to top PEFT techniques.",
+          "quote": "The approach uses only 77 percent of an LLMs’ memory footprint on GPUs, and about 53 percent on CPUs, compared to top PEFT techniques."
+        },
+        {
+          "claim": "The memory efficiency of LARS also results in lower energy consumption, using roughly 88 percent of the power and energy of comparable baselines.",
+          "quote": "observed that their method used roughly 88 percent the amount of power and energy of comparable baselines."
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": []
+    }
+  ]
+}
