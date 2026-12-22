@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "day": "2026-12-22",
+  "started": "2026-12-22T08:44:56Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent AI updates include new models from Anthropic and OpenAI, high-speed mobile deployment drafters, a new Kimi flash model, and an open-source agentic OS.",
+  "fetch": {
+    "fetched": 24,
+    "unique": 24,
+    "feeds_ok": 3,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 2,
+      "TechCrunch AI": 14,
+      "MIT News AI": 0,
+      "Hacker News": 8
+    },
+    "seconds": 1.1
+  },
+  "candidates": 18,
+  "seconds": {
+    "editor": 250.7,
+    "researcher": 47.8,
+    "writer": 11.5,
+    "critic": 38.7
+  },
+  "critic_rounds": 3,
+  "stories": [
+    {
+      "id": "945597f48594",
+      "title": "Anthropic Launches Opus 5.6 and Sonnet 5.6 Models with Enhanced Safety and Limits",
+      "summary": "Anthropic is launching Opus 5.6 and Sonnet 5.6 to provide higher intelligence for coding, analysis, and design, while making Sonnet 5.6 the new default on the Free plan. The release includes new safety safeguards against misuse in high-risk domains and temporary 2x usage limit increases for eligible paid plans over the holidays.",
+      "why_it_matters": "You can leverage improved coding intelligence and higher holiday usage limits while adapting to stricter safety filters in sensitive technical domains.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "anthropic.com via Hacker News",
+      "domain": "anthropic.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Anthropic releases new Opus 5.6 and Sonnet 5.6 models.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Anthropic is launching two new models, Opus 5.6 and Sonnet 5.6, which offer significantly higher intelligence for coding, analysis, and design.",
+          "quote": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design"
+        },
+        {
+          "claim": "Claude Sonnet 5.6 has been made the new default model on the Free plan on claude.ai.",
+          "quote": "We’ve made it the new default model on our Free plan on claude.ai, bringing near-frontier intelligence to all Claude accounts."
+        },
+        {
+          "claim": "Anthropic is increasing usage limits up to 2x for eligible paid plan customers between December 21 and January 3 for the holidays.",
+          "quote": "we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3."
+        },
+        {
+          "claim": "New safety safeguards have been implemented for Opus 5.6 and Sonnet 5.6 to prevent misuse in high-risk areas like biology, cybersecurity, cryptography, and narrow AI research.",
+          "quote": "These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "3dba3987313e",
+      "title": "OpenAI Expands Security Access and Unveils GPT-6.2 Cyber and GPT-6.3 Astra",
+      "summary": "OpenAI is loosening restrictions for security professionals and launching the Daybreak for Cryptography pilot program alongside its Daybreak Blue partnership expansion. Its GPT-6.2 Cyber and GPT-6.3 Astra models uncovered over $1 million in estimated Windows kernel bounties, with GPT-6.2 Cyber outperforming competitors on the ExploitBench Plus evaluation.",
+      "why_it_matters": "Security researchers gain access to more capable models and fewer restrictions for vulnerability discovery.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "OpenAI loosens restrictions for cybersecurity professionals with new model.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "On the ExploitBench Plus evaluation, GPT-6.2 Cyber scored higher than Google's Gemini Titanium and Anthropic's Claude Mythos 5.2.",
+          "quote": "the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus"
+        },
+        {
+          "claim": "GPT-6.2 Cyber and GPT-6.3 Astra uncovered Windows kernel vulnerabilities valued at over $1 million in estimated bounties.",
+          "quote": "GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.”"
+        },
+        {
+          "claim": "OpenAI plans to expand its Daybreak Blue security partnership program and ease restrictions that previously hindered security experts.",
+          "quote": "OpenAI also said it plans to add more organizations to Daybreak Blue, its lower-tier security partnership program, and is loosening restrictions that have prevented security experts"
+        },
+        {
+          "claim": "OpenAI is launching a pilot program named Daybreak for Cryptography to provide hand-picked researchers access to advanced models.",
+          "quote": "OpenAI also said it would launch a pilot program, Daybreak for Cryptography, to give hand-picked researchers access to advanced models."
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": []
+    },
+    {
+      "id": "05b5b6349a62",
+      "title": "Kimi K3.2 Flash",
+      "summary": "Kimi introduced K3.2 Flash as its first smaller model focused on speed, cost efficiency, and everyday work. Kimi K3.2 Flash features a 1M context window and supports image and video inputs.",
+      "why_it_matters": "",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "kimi.ai via Hacker News",
+      "domain": "kimi.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Kimi launches Kimi K3.2 Flash model.",
+      "status": "facts-only",
+      "rewrites": 2,
+      "sentences_checked": 12,
+      "facts": [
+        {
+          "claim": "Kimi introduced K3.2 Flash as its first smaller model focused on speed, cost efficiency, and everyday work.",
+          "quote": "Today, we're introducing Kimi K3.2 Flash, our first attempt to build a smaller model with a focus on speed and cost efficiency."
+        },
+        {
+          "claim": "Kimi K3.2 Flash features a 1M context window and supports image and video inputs.",
+          "quote": "With 1M context window and native support for image and video inputs, Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks."
+        },
+        {
+          "claim": "The model is priced through the API at $0.30 per million input tokens and $1.20 per million output tokens.",
+          "quote": "Kimi K3.2 Flash will be available through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens."
+        },
+        {
+          "claim": "Kimi K3.2 Flash is available immediately across platforms like Kimi.ai, Kimi Work, Kimi Code, and the Kimi app.",
+          "quote": "Kimi K3.2 Flash is available today in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app"
+        },
+        {
+          "claim": "API access and open model weights are scheduled to be rolled out in the coming weeks.",
+          "quote": "We'll roll out API access and open the model weights in the coming weeks."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "The model is available immediately across Kimi platforms at $0.30 per million input tokens and $1.20 per million output tokens, with API access and open weights coming soon.",
+          "problem": "Facts state that API access and open model weights are scheduled to be rolled out in the coming weeks, but the draft states the model is available immediately at specific pricing while API access is coming soon (confusing platform availability with API pricing/access timelines).",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "24f7cebdd11c",
+      "title": "Earendil Releases Open-Source Pi Roam Platform and Announces Seed Funding",
+      "summary": "Vienna-based startup Earendil released Pi Roam, an open-source platform allowing multiple users to build, share, and run AI agents, and announced a $25 million seed round led by USV, Accel, and Balderton. The company is also introducing a paid infrastructure service called Radius alongside its free open-source software.",
+      "why_it_matters": "You can use an open-source platform to build and run multi-user AI agents with the option of a paid infrastructure service.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Earendil launches open-source agentic OS Pi Roam after $25M funding.",
+      "status": "rewritten",
+      "rewrites": 2,
+      "sentences_checked": 12,
+      "facts": [
+        {
+          "claim": "Earendil released Pi Roam, an open-source platform allowing multiple users to build, share, and run AI agents.",
+          "quote": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share, and run AI agents."
+        },
+        {
+          "claim": "The Vienna-based startup announced a $25 million seed round led by USV, Accel, and Balderton.",
+          "quote": "Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton."
+        },
+        {
+          "claim": "A previous version of the software, Pi Durable, is currently downloaded 2.4 million times a week.",
+          "quote": "In October, the company released Pi Durable, a version of the software designed to support long-running agents, which CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week."
+        },
+        {
+          "claim": "Earendil is introducing a paid infrastructure service called Radius alongside its free open-source software.",
+          "quote": "And while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Pi Roam Agentic Operating System",
+          "problem": "Facts state Pi Roam is an 'open-source platform allowing multiple users to build, share, and run AI agents', not an 'Agentic Operating System'.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "a1a890e0b687",
+      "title": "Hugging Face Releases LFM3-DFlash2 Speculative-Decoding Drafters for Laptops and Phones",
+      "summary": "Hugging Face released the LFM3-DFlash2 speculative-decoding draft models to accelerate text generation on edge devices like laptops and phones. Featuring 338.8 million parameters, the drafters enable speeds up to 3.4x faster on an Apple M5 Max and 4.5x faster on a Samsung Galaxy S26 Ultra.",
+      "why_it_matters": "You can achieve multi-fold inference speedups for local models on consumer hardware using lightweight speculative decoding drafters.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Hugging Face releases DFlash2 drafters for faster LFM3 execution.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face released the LFM3-DFlash2 family of speculative-decoding draft models, consisting of LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2.",
+          "quote": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B."
+        },
+        {
+          "claim": "On an Apple M5 Max, LFM3-1.7B generates 1,353 tokens per second, which is 3.4 times faster than without a drafter.",
+          "quote": "On an Apple M5 Max, LFM3-1.7B generates 1,353 tokens per second with the recommended sampling, 3.4x faster than without a drafter."
+        },
+        {
+          "claim": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, achieving a 4.5x speedup compared to running without a drafter.",
+          "quote": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, 4.5x faster than without a drafter."
+        },
+        {
+          "claim": "Each new drafter model contains 338.8 million parameters and is designed to draft the next 15 tokens in a single pass.",
+          "quote": "Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass (block size 16)."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
