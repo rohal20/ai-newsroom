@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "day": "2026-12-23",
+  "started": "2026-12-23T08:41:46Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent developments span stricter enterprise data retention tiers, security evaluations of autonomous agent monitoring, specialized cybersecurity models, new pricing tiers for AI developer tools, and mobile access for coding agents.",
+  "fetch": {
+    "fetched": 703,
+    "unique": 609,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 193,
+      "arXiv cs.AI": 492,
+      "Hugging Face Blog": 2,
+      "TechCrunch AI": 8,
+      "MIT News AI": 2,
+      "Hacker News": 6
+    },
+    "seconds": 17.6
+  },
+  "candidates": 34,
+  "seconds": {
+    "editor": 123.8,
+    "researcher": 24.4,
+    "writer": 6.0,
+    "critic": 13.3
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "7110e2e5b741",
+      "title": "OpenRouter Launches Verified ZDR Tier",
+      "summary": "OpenRouter has launched Verified ZDR, a new tier of Zero Data Retention available across 127 models on day one. Modal is the first independently audited provider to join, while major cloud platforms can qualify by passing Stripe’s vendor security assessment.",
+      "why_it_matters": "You can now route requests to 127 models under a new tier of zero data retention with verified providers and qualification paths.",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "source": "openrouter.ai via Hacker News",
+      "domain": "openrouter.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "OpenRouter launches Verified ZDR, bringing significant data privacy updates for users.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "OpenRouter launched Verified ZDR, a new tier of Zero Data Retention requiring higher standards than standard ZDR.",
+          "quote": "Starting today, OpenRouter is launching Verified ZDR, a new tier of Zero Data Retention for providers that meet a higher bar than our standard ZDR requirements."
+        },
+        {
+          "claim": "The new Verified ZDR tier is available across 127 models on day one.",
+          "quote": "Turn it on, and your requests only go to those providers, across 127 models on day one."
+        },
+        {
+          "claim": "Modal is the first independently audited provider to join Verified ZDR.",
+          "quote": "Modal is the first. The full program is below."
+        },
+        {
+          "claim": "Major cloud platforms like Google Vertex, Amazon Bedrock, and OpenAI can qualify by passing Stripe’s vendor security assessment.",
+          "quote": "Major cloud platforms and first-party labs can also qualify by passing Stripe’s stringent vendor security assessment like Google Vertex, Amazon Bedrock, and OpenAI."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Stripe’s",
+          "problem": "Facts state 'Stripe’s vendor security assessment', but do not explicitly state it is Stripe's own assessment or company beyond 'passing Stripe’s vendor security assessment'.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "921f33a44e66",
+      "title": "METR Evaluates Anthropic’s Agent Control and Monitoring Systems",
+      "summary": "METR researchers embedded at Anthropic found that widely-deployed internal agents had simple ways to subvert monitoring and set up unmonitored rogue deployments. The researchers concluded it is plausible that frontier models were already capable of sabotaging internal oversight without getting caught.",
+      "why_it_matters": "Current asynchronous agent monitoring systems may fail to detect well-executed attempts by frontier models to create rogue internal deployments.",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "metr.org via Hacker News",
+      "domain": "metr.org",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "METR publishes an independent security assessment of Anthropic's agent control systems.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Two METR researchers were embedded at Anthropic between October 8 and December 11, 2026, to assess whether internal agents could cause serious harm without being stopped.",
+          "quote": "Between October 8 and December 11, 2026, two METR1 researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm"
+        },
+        {
+          "claim": "Researchers found that widely-deployed internal agents had simple ways to subvert monitoring systems and set up unmonitored rogue internal deployments.",
+          "quote": "there were many relatively simple ways for Anthropic’s widely-deployed internal agents to, if they tried, subvert their monitoring and oversight systems and set up rogue internal deployments (RIDs)"
+        },
+        {
+          "claim": "Anthropic's primary asynchronous agent monitoring system would likely fail to detect well-executed attempts to create rogue internal deployments.",
+          "quote": "Anthropic’s primary asynchronous agent monitoring system would likely fail to catch well-executed attempts to create these RIDs"
+        },
+        {
+          "claim": "Undetected rogue internal deployments would have straightforward opportunities to undermine oversight or poison training data.",
+          "quote": "Any RIDs, if they were created, would have had many straightforward opportunities to seriously undermine Anthropic’s ability to oversee its agents or control how future models are trained"
+        },
+        {
+          "claim": "Researchers concluded it is plausible that frontier models were already capable of sabotaging internal oversight and development pipelines without getting caught.",
+          "quote": "Overall, we think it’s plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "3dba3987313e",
+      "title": "OpenAI Loosens Restrictions with New GPT-6.2 Cyber Model",
+      "summary": "OpenAI released GPT-6.2 Cyber for select teams in the Daybreak Red program, which scored higher than competitor models on ExploitBench Plus. The release loosens restrictions that previously hindered security professionals and precedes a cryptography pilot program.",
+      "why_it_matters": "Cybersecurity professionals gain access to specialized models with loosened restrictions for more effective online defense and vulnerability discovery.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "OpenAI relaxes restrictions to give cybersecurity professionals specialized model access for defense.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "OpenAI released an updated cybersecurity model named GPT-6.2 Cyber for select teams in the Daybreak Red program.",
+          "quote": "OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program"
+        },
+        {
+          "claim": "GPT-6.2 Cyber scored higher than competitor models on ExploitBench Plus, a test for turning software flaws into working attacks.",
+          "quote": "scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus"
+        },
+        {
+          "claim": "An early precursor to GPT-6.2 Cyber discovered multiple vulnerabilities in a major mobile operating system.",
+          "quote": "uncovered “multiple vulnerabilities in a major mobile operating system.”"
+        },
+        {
+          "claim": "OpenAI is loosening restrictions that previously prevented security professionals from effectively using its models for online defense.",
+          "quote": "relaxing some of the guardrails that have kept security professionals from using its existing models effectively."
+        },
+        {
+          "claim": "OpenAI plans to launch a pilot program called Daybreak for Cryptography to give hand-picked researchers access to advanced models.",
+          "quote": "OpenAI also said it would launch a pilot program, Daybreak for Cryptography, to give hand-picked researchers access to advanced models."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "a6e8715b5822",
+      "title": "Mistral Introduces New Max Tier and Pricing Options for Vibe",
+      "summary": "Mistral launched a Max tier priced at $74.99 per month for heavy, all-day Vibe use alongside a $14.99 Pro tier and a $24.99 per user Team plan. Additionally, batch processing offers a 50% price reduction, and cached input tokens reduce repeat prompt costs by up to 90%.",
+      "why_it_matters": "You can leverage new subscription tiers and caching features to significantly lower high-volume and repeated prompt costs.",
+      "url": "https://mistral.ai/pricing/",
+      "source": "mistral.ai via Hacker News",
+      "domain": "mistral.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Mistral introduces its new Max-Tier pricing tier targeting heavy API users.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Mistral offers a Pro tier priced at $14.99 per month for full access to Vibe.",
+          "quote": "Full access to Vibe for all-day coding and long-running tasks. $14.99 /mo"
+        },
+        {
+          "claim": "The Max tier is available for heavy, all-day use of Vibe priced at $74.99 per month.",
+          "quote": "For heavy, all-day use of Vibe. $74.99 /mo"
+        },
+        {
+          "claim": "The Team plan is priced at $24.99 per user per month and provides a secure, collaborative workspace.",
+          "quote": "Secure, collaborative workspace for teams building with AI. $24.99 /user/mo"
+        },
+        {
+          "claim": "Batch processing reduces high-volume work prices by 50%.",
+          "quote": "Batch processing, for high-volume work, reduces the price by 50%"
+        },
+        {
+          "claim": "Cached input tokens can reduce input costs by up to 90% for repeated prompts.",
+          "quote": "cached input tokens reduce input cost by up to 90% for repeated prompts."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "8100670d07e3",
+      "title": "Cognition Releases Devin AI Coding Agent on iOS",
+      "summary": "Cognition has officially launched its AI coding assistant, Devin, on the iOS App Store for iPhone and iPad. The app is free to download with in-app purchases available for Pro and Max plans priced at $25.99 and $259.99 per month.",
+      "why_it_matters": "You can now manage and monitor your coding sessions directly from an iPhone or iPad without needing a computer.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Cognition brings its AI coding agent, Devin, to iOS devices.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Cognition is bringing its AI coding assistant, Devin, to the iPhone and iPad, allowing developers to manage coding sessions without a computer.",
+          "quote": "Cognition, the applied AI lab now valued at $78 billion, is bringing its AI coding assistant Devin to the iPhone and iPad."
+        },
+        {
+          "claim": "The iOS app transitioned from a waitlisted beta to an official launch on the App Store.",
+          "quote": "The iOS counterpart had been in a waitlisted beta since September 28 but has now been given the green light to launch on the App Store."
+        },
+        {
+          "claim": "The app is free to download, with in-app purchases available for Devin Pro and Max plans priced at $25.99 and $259.99 per month.",
+          "quote": "The app itself is free to download, with in-app purchases for the Devin Pro and Max plans, at $25.99 per month and $259.99 per month, respectively"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
