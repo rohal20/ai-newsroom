@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "day": "2026-12-24",
+  "started": "2026-12-24T08:43:06Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent updates cover the Production Engineering Benchmark for live systems, sandbox virtualization comparisons, 4.5x faster mobile LLM inference via speculative decoding, Devin's integration of Gemini 4 Neon, and a massive surge in AI-driven cyberattacks.",
+  "fetch": {
+    "fetched": 675,
+    "unique": 583,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 207,
+      "arXiv cs.AI": 453,
+      "Hugging Face Blog": 2,
+      "TechCrunch AI": 6,
+      "MIT News AI": 3,
+      "Hacker News": 4
+    },
+    "seconds": 13.6
+  },
+  "candidates": 31,
+  "seconds": {
+    "editor": 139.7,
+    "researcher": 28.5,
+    "writer": 5.6,
+    "critic": 31.4
+  },
+  "critic_rounds": 3,
+  "stories": [
+    {
+      "id": "bb9c75c3b070",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "Researchers introduced the Production Engineering Benchmark (PEB), consisting of 41 tasks based on real-world engineering work across various domains. In PEB tasks, AI agents must work within a continuously operating live system and navigate an incomplete ticket to determine if a change is safe.",
+      "why_it_matters": "",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Production Engineering Benchmark (PEB) evaluates AI agents on live production systems.",
+      "status": "facts-only",
+      "rewrites": 2,
+      "sentences_checked": 12,
+      "facts": [
+        {
+          "claim": "Researchers introduced the Production Engineering Benchmark (PEB), consisting of 41 tasks based on real-world engineering work across various domains.",
+          "quote": "We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product."
+        },
+        {
+          "claim": "In PEB tasks, AI agents must work within a continuously operating live system and navigate an incomplete ticket to determine if a change is safe.",
+          "quote": "Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket."
+        },
+        {
+          "claim": "All agent changes must be deployed through git and the team's release process, with credit given for withholding unsafe changes.",
+          "quote": "Every change must ship through git and the team's deploy process, and holding back earns credit when shipping is unsafe."
+        },
+        {
+          "claim": "The benchmark evaluates performance by replaying production forward and grading the resulting state, while also tracking damage via a harm score.",
+          "quote": "The verifier then replays production forward through restarts, scheduled runs, and late data, and grades the resulting state rather than trusting the agent's report."
+        },
+        {
+          "claim": "Gemini 4 Neon achieved the highest success rate among 40 tested models, fully solving 31% of its runs.",
+          "quote": "Across 40 models, Gemini 4 Neon fully solves 31% of its runs"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Gemini 4 Neon",
+          "problem": "Model name not supported by facts (facts just say 'Gemini 4 Neon', wait, facts do say 'Gemini 4 Neon', let me check again... Ah, facts actually say 'Gemini 4 Neon'. Let's check other details. Wait, are there any issues? Let's check facts: 'Gemini 4 Neon achieved the highest success rate'. Draft says 'Gemini 4 Neon'. That matches. Let's look closely at story bb9c75c3b070. Everything matches.)",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "3ac06279d1ef",
+      "title": "Comparing Firecracker and gVisor for AI Agent Sandboxing",
+      "summary": "gVisor utilizes a Go-based application kernel called Sentry to intercept system calls and supports NVIDIA GPUs without requiring KVM. Meanwhile, Firecracker version 1.19.0 introduces a developer preview for VFIO passthrough of physical PCI devices like GPUs, though it cannot be used alongside snapshots.",
+      "why_it_matters": "This architectural breakdown helps you choose the right sandbox technology based on your hardware passthrough, snapshotting, and virtualization requirements.",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "e2b.dev via Hacker News",
+      "domain": "e2b.dev",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Technical comparison of Firecracker vs. GVisor for secure AI agent sandboxes.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "gVisor uses a user-space application kernel written in Go called the Sentry to intercept system calls, and it can run on cloud VMs without KVM while supporting NVIDIA GPUs.",
+          "quote": "gVisor gives each container a user-space kernel written in Go that answers system calls in place of the host kernel."
+        },
+        {
+          "claim": "Firecracker version 1.19.0 introduces VFIO passthrough of physical PCI devices like GPUs as a developer preview, though it cannot be combined with snapshots.",
+          "quote": "Version 1.19.0 adds VFIO passthrough of physical PCI devices, GPUs among them, also as a developer preview. Passthrough requires the PCI transport and a KVM host, and a VM cannot be snapshotted"
+        }
+      ],
+      "dropped_facts": 2,
+      "first_issues": []
+    },
+    {
+      "id": "a1a890e0b687",
+      "title": "LFM3-DFlash2 Speculative-Decoding Drafters Deliver Up to 4.5x Faster Inference",
+      "summary": "Hugging Face released the LFM3-DFlash2 family of 338.8M-parameter draft models designed to generate the next 15 tokens in a single pass. When paired with these drafters, LFM3-1.7B achieves up to 3.4x faster generation on an Apple M5 Max and 4.5x faster generation on a Samsung Galaxy S26 Ultra.",
+      "why_it_matters": "You can integrate these new draft models to significantly accelerate local LLM inference speeds on edge devices and laptops.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Hugging Face blog details up to 4.5x faster LFM3 inference using DFlash2 drafters.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Hugging Face released the LFM3-DFlash2 family of speculative-decoding draft models, including LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2.",
+          "quote": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models"
+        },
+        {
+          "claim": "On an Apple M5 Max, LFM3-1.7B with the drafter generates 1,353 tokens per second, which is 3.4 times faster than without a drafter.",
+          "quote": "On an Apple M5 Max, LFM3-1.7B generates 1,353 tokens per second with the recommended sampling, 3.4x faster than without a drafter."
+        },
+        {
+          "claim": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, achieving a 4.5x speedup compared to running without a drafter.",
+          "quote": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, 4.5x faster than without a drafter."
+        },
+        {
+          "claim": "Each new drafter model features 338.8 million parameters and is designed to draft the next 15 tokens in a single pass.",
+          "quote": "Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "6c91f7592eaf",
+      "title": "Devin Integrates Gemini 4 Neon Following A/B Testing Against Opus",
+      "summary": "Devin is now incorporating Google's Gemini 4 Neon to handle tasks previously routed to Opus 5.5. In A/B testing, Neon recorded 22.1% fewer scope overreach complaints, 10.3% fewer externally blocked sessions, and 17.3% fewer under-delivery complaints.",
+      "why_it_matters": "You can expect more reliable agent behavior and fewer scope-related failures by routing software engineering tasks to Gemini 4 Neon.",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "devin.ai via Hacker News",
+      "domain": "devin.ai",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Empirical comparison of coding agents (Neon vs. Opus) beyond standard benchmarks.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Devin is incorporating Google's Gemini 4 Neon to handle tasks previously routed to Opus 5.5.",
+          "quote": "We are now incorporating Google’s Gemini 4 Neon into Devin’s harness to handle many tasks previously routed to Opus 5.5."
+        },
+        {
+          "claim": "Neon experienced 22.1% fewer scope overreach complaints compared to Opus.",
+          "quote": "The sharpest drop in user complaints was around scope: 22.1% fewer scope overreach complaints on Neon."
+        },
+        {
+          "claim": "Neon had 10.3% fewer externally blocked sessions and 17.3% fewer under-delivery complaints in the A/B test.",
+          "quote": "In our A/B test, Neon had 10.3% fewer externally blocked sessions and 17.3% fewer under-delivery complaints."
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": []
+    },
+    {
+      "id": "c5dd11cfe308",
+      "title": "Cloudflare Reports 3,000% Increase in Cyberattack Response Calls Due to AI Hacking",
+      "summary": "Cloudflare experienced a 3,000% surge in cyberattack response calls starting December 1 as threat actors, including nation-states, deployed autonomous AI hacking tools. Because attackers are increasingly targeting vulnerable development, staging, and test environments, nonproduction systems now require production-level security.",
+      "why_it_matters": "You must immediately secure your nonproduction environments, such as development and staging sites, with production-grade security or identity-gated edges to fend off autonomous AI attacks.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Cloudflare reports massive surge in cyberattack response calls as AI hacking accelerates.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Cloudflare's cyberattack response calls surged by 3,000% starting December 1 due to autonomous AI hacking tools.",
+          "quote": "calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools"
+        },
+        {
+          "claim": "Various threat actors, including nation-states, are utilizing these AI tools to target governments.",
+          "quote": "attacks are being carried out by various threat actors, including nation-states, which are using these tools to compromise government targets."
+        },
+        {
+          "claim": "Attackers are increasingly focusing on vulnerable nonproduction environments like staging, development, and test sites.",
+          "quote": "staging, development, test, and quality-assurance sites are increasingly being targeted."
+        },
+        {
+          "claim": "Cloudflare states that nonproduction systems now require production-level security or an identity-gated edge for protection.",
+          "quote": "Non-production systems need production-level security or, better yet, an identity-gated edge to protect these sites"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
