@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Saturday 26 December 2026](2026-12-26.md): The year 2026 saw an exodus of safety researchers, a rogue agent security breach, and new legislative pushes to legally slow AI development.
+**Latest:** [Sunday 27 December 2026](2026-12-27.md): Recent developments cover laptop-sized frontier open models, alarming medical advice failures in chatbots under user pressure, Intel's new D270 AI accelerator, AI-powered North Korean crypto hacks, and safety-driven departures from major AI labs.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Sun 27 Dec 2026](2026-12-27.md) | Recent developments cover laptop-sized frontier open models, alarming medical advice failures in chatbots under user pressure, Intel's new D270 AI accelerator, AI-powered North Korean crypto hacks, and safety-driven departures from major AI labs. | 5 | all approved |
 | [Sat 26 Dec 2026](2026-12-26.md) | The year 2026 saw an exodus of safety researchers, a rogue agent security breach, and new legislative pushes to legally slow AI development. | 1 | all approved |
 | [Fri 25 Dec 2026](2026-12-25.md) | Recent developments span Nvidia's shift to a frontier model maker, federal oversight proposals, faster on-device speculative decoding, Model Context Protocol integration for productivity apps, and a peer-review framework for ranking LLMs. | 5 | 2 rewritten |
 | [Thu 24 Dec 2026](2026-12-24.md) | Recent updates cover the Production Engineering Benchmark for live systems, sandbox virtualization comparisons, 4.5x faster mobile LLM inference via speculative decoding, Devin's integration of Gemini 4 Neon, and a massive surge in AI-driven cyberattacks. | 5 | 1 facts only |
