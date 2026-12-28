@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "day": "2026-12-28",
+  "started": "2026-12-28T09:40:48Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.8-flash",
+  "one_line": "Tech giants are safeguarding cryptography and facing geopolitical chip tensions, while Asia-Pacific suffers AI-assisted cyberattacks and researchers run neural nets inside Super Mario Bros.",
+  "fetch": {
+    "fetched": 8,
+    "unique": 8,
+    "feeds_ok": 2,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 0,
+      "TechCrunch AI": 3,
+      "MIT News AI": 0,
+      "Hacker News": 5
+    },
+    "seconds": 2.2
+  },
+  "candidates": 8,
+  "seconds": {
+    "editor": 54.6,
+    "researcher": 115.1,
+    "writer": 17.4,
+    "critic": 131.9
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "8e170930ce66",
+      "title": "Google Implements Guardrails to Prevent Gemini from Weakening Cryptography",
+      "summary": "Google is modifying its newest Gemini models, starting with Carbon and Neon, to stop them from weakening foundational cryptography assumptions and complexity classes. Developed following talks with defenders and the U.S. government, the targeted policy updates still permit defensive efforts such as post-quantum cryptography transitions.",
+      "why_it_matters": "Engineers can continue relying on Gemini models for defensive cryptographic transitions without risking the generation of prompts that compromise foundational security standards.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Google introduces concrete model safety guardrails restricting Gemini's cryptographic capabilities.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 5,
+      "facts": [
+        {
+          "claim": "Google is implementing measures to ensure its latest Gemini AI models are not utilized to compromise standard cryptographic schemes.",
+          "quote": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”"
+        },
+        {
+          "claim": "Major tech companies, including Google, Amazon, Apple, and Microsoft, released a joint statement committing to speed up the shift toward post-quantum cryptography.",
+          "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate the transition” to post-quantum cryptography."
+        },
+        {
+          "claim": "Google introduced new guardrails following discussions with defenders and the United States government, updating its generative AI policies.",
+          "quote": "Google said it’s adding new guardrails as a result of “extensive discussions with defenders and engagement with the U.S. government.”"
+        },
+        {
+          "claim": "Google is modifying its newest Gemini models, beginning with Carbon and Neon, to prohibit them from weakening foundational cryptography assumptions or complexity classes.",
+          "quote": "Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic schemes"
+        },
+        {
+          "claim": "Google stated that the new limitations are intended to impact only a minimal set of specific prompts, allowing defensive uses like transitioning to post-quantum cryptography.",
+          "quote": "For its part, Google said its new restrictions should only “affect a limited number of very specific requests.”"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "5837efec41d7",
+      "title": "Access to x.com Restricted Due to Browser Settings",
+      "summary": "Access to x.com requires users to enable JavaScript or switch to a supported browser when JavaScript is disabled or unavailable. Details regarding supported browsers can be found in the Help Center.",
+      "why_it_matters": "Users must enable JavaScript or switch to a supported browser to view content on x.com.",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "twitter.com via Hacker News",
+      "domain": "twitter.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Notable security disclosure involving internal tampering within the Claude Desktop application.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "JavaScript is disabled or unavailable in the user's browser.",
+          "quote": "We’ve detected that JavaScript is disabled in this browser."
+        },
+        {
+          "claim": "Users must enable JavaScript or use a supported browser to access x.com.",
+          "quote": "Please enable JavaScript or switch to a supported browser to continue using x.com."
+        },
+        {
+          "claim": "Information regarding supported browsers is available in the Help Center.",
+          "quote": "You can see a list of supported browsers in our Help Center."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "the reported statement from the Anthropic engineer",
+          "problem": "The facts do not mention Anthropic, an engineer, or a specific reported statement.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "9c96e181c491",
+      "title": "Trump Warns Chip Export Control Bill Could Provoke Taiwan Conflict",
+      "summary": "Donald Trump sent a message warning congressional Republicans that unanimously passed chip export legislation could spark a global conflict and make a Chinese attack on Taiwan unavoidable. The measure will automatically become law unless Trump issues a veto before the year concludes.",
+      "why_it_matters": "Hardware developers and researchers face potential shifts in semiconductor supply chains and international trade restrictions depending on whether the bill is vetoed.",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "High-stakes policy debate directly impacting global semiconductor manufacturing and export regulations.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "A message sent on behalf of Donald Trump warned congressional Republicans that pending chip export controls could trigger a global conflict.",
+          "quote": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,”"
+        },
+        {
+          "claim": "Trump claimed the legislation would make a Chinese attack on Taiwan unavoidable.",
+          "quote": "China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”"
+        },
+        {
+          "claim": "China pledged to respond with strong countermeasures following Trump's earlier statement that he intended to sign the bill.",
+          "quote": "Following Trump’s statement, China said it would respond with “resolute countermeasures.”"
+        },
+        {
+          "claim": "Both chambers of Congress unanimously approved the new export control legislation.",
+          "quote": "the House and Senate recently passed the new export controls; both votes were unanimous."
+        },
+        {
+          "claim": "The export control measure will take effect as law unless vetoed by Trump prior to the end of the year.",
+          "quote": "The bill will become law unless Trump vetoes it before the end of the year."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "27efa4f483e1",
+      "title": "Asia-Pacific Region Hit by Wave of AI-Assisted Cyberattacks",
+      "summary": "Over 50 Chinese payment firms faced AI-assisted attacks targeting ERP systems to execute unauthorized bank transactions, causing major financial losses for at least one company. Simultaneously, security incidents in Japan, South Korea, and Singapore potentially compromised millions of citizens' personal, banking, and healthcare records.",
+      "why_it_matters": "Security teams managing enterprise infrastructure must tighten controls around ERP connections and automated banking integrations against AI-driven intrusion techniques.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Widespread alerts following suspected AI-assisted cyberattacks targeting financial infrastructure.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Over 50 third-party payment companies in China were targeted by AI-assisted cyberattacks during Christmas week, leading to major financial losses for at least one firm.",
+          "quote": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one business suffering losses of hundreds of thousands of dollars."
+        },
+        {
+          "claim": "Attackers compromised internal enterprise resource planning systems and leveraged direct bank connections to trigger unauthorized transactions.",
+          "quote": "The AI-linked cyberattackers are believed to have compromised internal business systems and used these banking connections to initiate unauthorized transactions."
+        },
+        {
+          "claim": "A security breach of Japan's public services platform, Mynaportal, may have exposed the personal and banking data of 300,000 individuals.",
+          "quote": "Japan’s Digital Agency said a security breach involving Mynaportal, an online platform for public services, could have exposed data on 300,000 people, including national identification numbers and bank account numbers."
+        },
+        {
+          "claim": "A suspected AI-linked cyberattack in South Korea potentially compromised personal data belonging to approximately 860,000 travelers.",
+          "quote": "South Korea’s customs authorities also said on December 25 that a suspected AI-linked attack may have compromised the personal information of roughly 860,000 travelers."
+        },
+        {
+          "claim": "Singapore healthcare organizations reported that unauthorized system access exposed the personal data of roughly 1.1 million people.",
+          "quote": "healthcare provider NHG Health and health technology agency Synapxe said on December 24 that unauthorized access to an internal system had exposed personal data belonging to around 1.1 million people."
+        },
+        {
+          "claim": "Following the attacks, financial authorities in China urged organizations to reinforce their cybersecurity protections.",
+          "quote": "Chinese financial authorities reportedly called for stronger cybersecurity safeguards last week, according to the report by Caixin."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "f8caf3e6b2d9",
+      "title": "Neural Networks Executed in Super Mario Bros. via Controller Exploit",
+      "summary": "Mikola Lysenko achieved a new Super Mario Bros. speedrun record by using an arbitrary code execution exploit to write instructions into RAM purely via controller inputs. Researchers then used the exploit to inject an autonomous 4-input perceptron and a miniature GPT-like Transformer occupying 1,797 bytes of CPU RAM directly into the game.",
+      "why_it_matters": "The project demonstrates how extreme quantization enables functioning neural networks and Transformer architectures to operate within strict sub-2KB hardware constraints.",
+      "url": "https://echo.ls/smb1-ace/",
+      "source": "echo.ls via Hacker News",
+      "domain": "echo.ls",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Novel technical hack demonstrating neural network execution via retro game arbitrary code execution.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 6,
+      "facts": [
+        {
+          "claim": "Mikola Lysenko established a new Super Mario Bros. speedrun record of 0:56.839 using an arbitrary code execution exploit in World 1-2.",
+          "quote": "Mikola Lysenko posted a 3,416-frame TAS of Super Mario Bros. (1985), setting a record of 0:56.839 by exploiting a memory corruption bug in World 1-2."
+        },
+        {
+          "claim": "The discovered exploit enables players to insert arbitrary instructions into RAM to alter the running game solely through controller inputs.",
+          "quote": "The bug allows for inserting arbitrary 6502 instructions into RAM, modifying the running version of Super Mario Bros. using only controller inputs."
+        },
+        {
+          "claim": "Using the exploit, Gemini 4 Neon was utilized to insert a neural network that plays through World 1-1 independently.",
+          "quote": "I used Gemini 4 Neon to construct a sequence of controller inputs which insert a neural network into the game’s RAM; then the inputs halt while the neural network beats World 1-1 autonomously"
+        },
+        {
+          "claim": "The neural network introduced into the game is a miniature, quantized 4-input perceptron that inspects the game's RAM in real time.",
+          "quote": "The neural network is a tiny, quantized 4-input perceptron which reads SMB1 RAM live inside the unmodified game loop."
+        },
+        {
+          "claim": "A tiny GPT-like Transformer model was also created and loaded into the game, occupying 1,797 bytes of the system's 2,048-byte CPU RAM.",
+          "quote": "The entire upload uses 1,797 bytes of the NES’ 2,048-byte CPU RAM, allocated in 8 non-contiguous segments."
+        },
+        {
+          "claim": "Other creators have leveraged the exploit to run games and tools like Pong, Doom, Minesweeper, and a calculator inside Super Mario Bros.",
+          "quote": "A number of other impressive projects that use this SMB1 ACE exploit have been shared over the past couple days."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
