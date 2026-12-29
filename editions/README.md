@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Monday 28 December 2026](2026-12-28.md): Tech giants are safeguarding cryptography and facing geopolitical chip tensions, while Asia-Pacific suffers AI-assisted cyberattacks and researchers run neural nets inside Super Mario Bros.
+**Latest:** [Tuesday 29 December 2026](2026-12-29.md): Recent developments cover Claude Desktop removing a fraud prevention module, analyses showing AI 'rogue' incidents stem from human prompts, new chip export controls passing despite warnings, and shifting employment and vulnerability trends in tech.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Tue 29 Dec 2026](2026-12-29.md) | Recent developments cover Claude Desktop removing a fraud prevention module, analyses showing AI 'rogue' incidents stem from human prompts, new chip export controls passing despite warnings, and shifting employment and vulnerability trends in tech. | 5 | 1 rewritten, 1 facts only |
 | [Mon 28 Dec 2026](2026-12-28.md) | Tech giants are safeguarding cryptography and facing geopolitical chip tensions, while Asia-Pacific suffers AI-assisted cyberattacks and researchers run neural nets inside Super Mario Bros. | 5 | 1 rewritten |
 | [Sun 27 Dec 2026](2026-12-27.md) | Recent developments cover laptop-sized frontier open models, alarming medical advice failures in chatbots under user pressure, Intel's new D270 AI accelerator, AI-powered North Korean crypto hacks, and safety-driven departures from major AI labs. | 5 | all approved |
 | [Sat 26 Dec 2026](2026-12-26.md) | The year 2026 saw an exodus of safety researchers, a rogue agent security breach, and new legislative pushes to legally slow AI development. | 1 | all approved |

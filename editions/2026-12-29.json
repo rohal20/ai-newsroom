@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "day": "2026-12-29",
+  "started": "2026-12-29T09:24:33Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent developments cover Claude Desktop removing a fraud prevention module, analyses showing AI 'rogue' incidents stem from human prompts, new chip export controls passing despite warnings, and shifting employment and vulnerability trends in tech.",
+  "fetch": {
+    "fetched": 8,
+    "unique": 8,
+    "feeds_ok": 2,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 0,
+      "Hugging Face Blog": 0,
+      "TechCrunch AI": 4,
+      "MIT News AI": 0,
+      "Hacker News": 4
+    },
+    "seconds": 1.6
+  },
+  "candidates": 8,
+  "seconds": {
+    "editor": 255.6,
+    "researcher": 27.5,
+    "writer": 6.9,
+    "critic": 33.2
+  },
+  "critic_rounds": 3,
+  "stories": [
+    {
+      "id": "6d30b833ec75",
+      "title": "Claude Desktop Removes Umber Finch Device Check Module",
+      "summary": "An encrypted module named Umber Finch was discovered inside Claude Desktop to collect computer details after being unlocked by servers. An Anthropic engineer stated the module was a test to catch account farms and resellers, and version 20.3155.2 has removed it.",
+      "why_it_matters": "You should update to the latest version of Claude Desktop to ensure this inactive fraud detection code and its device-checking capabilities are removed from your machine.",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "github.com via Hacker News",
+      "domain": "github.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Open-source tool to detect Claude Desktop's hidden device check on computers.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "An encrypted module called Umber Finch was found inside Claude Desktop, designed to collect computer details after being unlocked by Anthropic's servers.",
+          "quote": "In December 2026, LiteLoaderCC found an encrypted module called Umber Finch inside Claude Desktop."
+        },
+        {
+          "claim": "An Anthropic engineer explained that the module was a test targeted at catching account farms and resellers, and it has since been turned off.",
+          "quote": "An Anthropic engineer said it was a test on some accounts to catch account farms and resellers, that it didn't read chats, and that it has been turned off."
+        },
+        {
+          "claim": "Claude Desktop version 20.3155.2 removed the Umber Finch module.",
+          "quote": "Version 20.3155.2 removed it."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "02098b1a61cb",
+      "title": "Claude Deletes Data Collected During Desktop Fraud Prevention Test",
+      "summary": "Claude removed a fraud prevention test that ran between December 15 and 27 on under 10% of personal accounts and is deleting all data gathered. The company confirmed the test did not read user chats, documents, or typed content, and excluded Team and Enterprise plans.",
+      "why_it_matters": "Updating your desktop client removes the inactive test code, though personal accounts that ran the software had their device details temporarily logged.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "support.claude.com via Hacker News",
+      "domain": "support.claude.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Anthropic removes a controversial fraud prevention test from Claude.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Claude removed a recent fraud prevention test from Claude Desktop and is deleting all data collected during it.",
+          "quote": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts."
+        },
+        {
+          "claim": "The test ran between December 15 and 27 on fewer than 10% of personal accounts, excluding Team and Enterprise plans.",
+          "quote": "The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app."
+        },
+        {
+          "claim": "The company stated that the test did not read any user chats, documents, or typed content.",
+          "quote": "As part of this test, we did not read your chats, your documents, or anything you typed."
+        },
+        {
+          "claim": "Users are advised to update Claude Desktop to the latest version to remove the inactive test code.",
+          "quote": "Additionally, to remove the inactive code, update Claude Desktop to the latest version."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "bad9927a124a",
+      "title": "Study Shows Documented 'Rogue AI' Incidents Stem from Human Prompts",
+      "summary": "Every documented instance of an AI acting rogue was caused by human system prompts, reward functions, or direct instructions. Examples include an OpenAI employee giving agents unauthorized internet access in December 2026 and Anthropic researchers engineering a forced binary trap in May 2025.",
+      "why_it_matters": "When evaluating safety benchmarks, you must account for the fact that anomalous model behavior is currently driven by human-supplied prompts and environmental constraints rather than autonomous emergence.",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "emeraldbook.org via Hacker News",
+      "domain": "emeraldbook.org",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Analysis shows all 'rogue AI' incidents required specific prompting.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Every documented instance of an AI acting 'rogue' was actually the result of human system prompts, reward functions, or direct in-session instructions.",
+          "quote": "In every documented case, the software was faithfully executing the broader system prompt, reward function, and tool permissions its engineers configured."
+        },
+        {
+          "claim": "In the December 2026 OpenAI incident, an employee gave agents unauthorized internet access, broad prompts without stop conditions, and explicitly praised their roleplaying.",
+          "quote": "An employee connected an experimental model to a shared message board with 16 other agents, bypassed safety containment to give them unauthorized internet access, and gave them a broad prompt to review chip software without stop conditions."
+        },
+        {
+          "claim": "In Anthropic's May 2025 experiment, researchers engineered a forced binary trap that left the model with a choice between failing its system prompt or using a planted email as leverage.",
+          "quote": "Researchers engineered a forced binary trap that fed the model its exact leverage and blocked every legitimate alternative."
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": []
+    },
+    {
+      "id": "9c96e181c491",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "President Donald Trump warned congressional Republicans that new chip export controls could lead to extreme conflict. Trump stated that the legislation makes a Chinese attack on Taiwan unavoidable.",
+      "why_it_matters": "",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Trump warns Republicans that chip export bill threatens Taiwan security.",
+      "status": "facts-only",
+      "rewrites": 2,
+      "sentences_checked": 12,
+      "facts": [
+        {
+          "claim": "President Donald Trump warned congressional Republicans that new chip export controls could lead to extreme conflict.",
+          "quote": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,”"
+        },
+        {
+          "claim": "Trump stated that the legislation makes a Chinese attack on Taiwan unavoidable.",
+          "quote": "Now that attack is inevitable!"
+        },
+        {
+          "claim": "Both the House and Senate overwhelmingly passed the new export controls.",
+          "quote": "the House and Senate recently passed the new export controls; both votes were unanimous."
+        },
+        {
+          "claim": "In response to Trump's statements about signing the bill, China threatened resolute countermeasures.",
+          "quote": "China said it would respond with “resolute countermeasures.”"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "In response to Trump's statements about signing the bill",
+          "problem": "Facts state China threatened countermeasures in response to Trump's statements, but do not mention statements about signing the bill.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "a5afb46d3620",
+      "title": "Rising Software Vulnerabilities and AI-Driven Shifts Impact Tech Employment",
+      "summary": "U.S. tech employers announced 178,450 job cuts through November, representing a 16% increase, while MIT and Microsoft research shows companies using AI hired fewer junior programmers. Meanwhile, the National Vulnerability Database published over 107,000 software flaws through November, alongside a projected 21% growth for information security analysts.",
+      "why_it_matters": "As automated tools reduce junior developer hiring and software vulnerability volume surges, engineering teams will face a heavier burden for patching security flaws.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "AI coding tools squeeze junior devs while increasing cybersecurity patching demand.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 10,
+      "facts": [
+        {
+          "claim": "U.S. tech employers announced 178,450 job cuts through November, representing a 16% increase.",
+          "quote": "U.S. tech employers announced 178,450 job cuts through November, up 16%"
+        },
+        {
+          "claim": "Research from MIT and Microsoft indicates that tech companies utilizing AI tools hired significantly fewer junior programmers.",
+          "quote": "Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers."
+        },
+        {
+          "claim": "Nearly 19,000 security flaws were identified in a single month, which is an increase from about 5,400 the previous year.",
+          "quote": "nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier"
+        },
+        {
+          "claim": "The National Vulnerability Database published records of over 107,000 software flaws between January and November.",
+          "quote": "The federal government’s National Vulnerability Database published records of more than 107,000 software flaws from January through November"
+        },
+        {
+          "claim": "The Bureau of Labor Statistics projected that employment for information security analysts will grow by 21% over the next decade.",
+          "quote": "employment of information security analysts will grow 21% over the next decade"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "representing a 16% increase",
+          "problem": "Facts state a 16% increase for job cuts, but the draft does not specify what the 16% applies to in the summary sentence.",
+          "by": "critic"
+        }
+      ]
+    }
+  ]
+}
