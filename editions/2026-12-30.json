@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "day": "2026-12-30",
+  "started": "2026-12-30T09:13:35Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent AI research addresses critical engineering challenges including flaky agent testing, large-scale multi-agent routing, KV-cache compression risk control, and verifiable LLM inference, alongside industry discussions on AI economic impact.",
+  "fetch": {
+    "fetched": 561,
+    "unique": 483,
+    "feeds_ok": 4,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 194,
+      "arXiv cs.AI": 358,
+      "Hugging Face Blog": 0,
+      "TechCrunch AI": 7,
+      "MIT News AI": 0,
+      "Hacker News": 2
+    },
+    "seconds": 14.4
+  },
+  "candidates": 25,
+  "seconds": {
+    "editor": 27.7,
+    "researcher": 146.4,
+    "writer": 255.4,
+    "critic": 11.7
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "97d5e319b99c",
+      "title": "Single-Run Testing Unreliably Evaluates LLM Agent Performance Changes",
+      "summary": "Researchers analyzed 28,500 graded conversations and found that single before-and-after comparisons incorrectly identified 52% to 73% of unchanged systems as having performance changes. The authors published their testbed, code, and per-task results publicly to help address these evaluation flaws.",
+      "why_it_matters": "Engineers must adopt sequential gate testing rather than relying on total scores to accurately catch performance regressions in LLM agents.",
+      "url": "https://arxiv.org/abs/2612.45641",
+      "source": "arXiv cs.CL",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Quantifies high error rates when using single-run evals to test LLM agent updates.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Researchers conducted a study analyzing 28,500 graded conversations across two models to evaluate the reliability of single-run testing for LLM agents.",
+          "quote": "we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all."
+        },
+        {
+          "claim": "Using a 2-point threshold, single before-and-after comparisons incorrectly identified 52% to 73% of unchanged systems as having gained or lost performance.",
+          "quote": "With a 2-point threshold, a single before/after comparison called 52-73% of do-nothing changes a gain or a loss."
+        },
+        {
+          "claim": "Testing only total scores fails to detect performance regressions restricted to specific task types, even when run counts are increased.",
+          "quote": "Comparing totals also misses regressions confined to one task type, and more runs do not help."
+        },
+        {
+          "claim": "A sequential gate testing each task type caught large regressions in larger categories 96% to 100% of the time, with detection depending heavily on task count per type.",
+          "quote": "In the larger types it caught large planted regressions 96-100% of the time, and its detection limit depends more on the number of tasks per type than on the number of runs."
+        },
+        {
+          "claim": "The authors made their conversations, per-task results, effect estimates, and code publicly available as a testbed.",
+          "quote": "We release all conversations, per-task results, estimated effects, and code as a testbed for change-testing methods."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "6a3fab2c66f2",
+      "title": "Scaling Multi-Agent Routing with a Three-Stage Training-Free Framework",
+      "summary": "Testing on a dataset of over 1,200 AWS Support sub-agents showed that a three-stage method combining semantic search, a reranker, and LLM selection avoids the scaling limits of listing sub-agents in prompts. This approach elevated Haiku 4.5's routing capabilities to match Opus 4.8 at one-tenth of the cost.",
+      "why_it_matters": "You can route across thousands of sub-agents efficiently without fine-tuning by decoupling semantic retrieval from final model selection.",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Analyzes scaling limits, accuracy, latency, and costs in production multi-agent routing systems.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Listing every sub-agent in prompts or native function-calling interfaces fails at scale because of restricted context length, degradation of attention, and high latency and cost.",
+          "quote": "Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost."
+        },
+        {
+          "claim": "The researchers utilized a three-stage, training-free method combining off-the-shelf semantic search, a cross-encoder reranker, and LLM selection.",
+          "quote": "The current work employs a three-staged, training-free approach that combines semantic search, cross-encoder reranker and LLM selection, all using the off-the-shelf models."
+        },
+        {
+          "claim": "The routing approach was tested using a real-world enterprise dataset containing over 1,200 sub-agents derived from AWS Support production traffic.",
+          "quote": "The approach is validated on an internal, real-world enterprise routing dataset (1.2K+ sub-agents) curated from the production traffic at AWS Support."
+        },
+        {
+          "claim": "The three-stage method raised the routing capabilities of Haiku 4.5 to the level of Opus 4.8 while incurring only a tenth of the Opus model's cost.",
+          "quote": "elevating the routing performance of the smaller Haiku 4.5 model to Opus 4.8 level with only 10% of the Opus model cost."
+        },
+        {
+          "claim": "When tested on a public benchmark of more than 9,700 sub-agents, the training-free approach performed comparably to a fine-tuned model.",
+          "quote": "On a public benchmark (9.7K+ sub-agents), our training-free approach reaches performance comparable to the fine-tuned model."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "fe00794231f4",
+      "title": "Private Remarks From Meta's Chief AI Officer Reveal Divergent Views on AI Economics",
+      "summary": "Private statements from Meta's chief AI officer warned that AI would surpass humans in building businesses and could hollow out the economy. Wang also explained that he joined Meta to avoid being left behind as AI giants drain the rest of the economy, and he later apologized for offensive language used during the event.",
+      "why_it_matters": "Understanding these internal perspectives reveals the competitive pressures and economic anxieties driving leaders to join major AI firms.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Reveals internal Meta AI leadership views diverging from their public narrative.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Private remarks made by Meta's chief AI officer contradicted the company's public stance on AI.",
+          "quote": "Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying."
+        },
+        {
+          "claim": "Wang stated that AI would surpass humans at building businesses and warned that major tech companies could hollow out the economy.",
+          "quote": "Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy."
+        },
+        {
+          "claim": "Wang explained that he chose to join Meta to avoid being left behind as AI giants drain the rest of the economy.",
+          "quote": "Wang explained that he had joined Meta partly out of a fear that a few AI giants would drain the rest of the economy, and that he preferred being part of that shift to being left behind by it."
+        },
+        {
+          "claim": "Wang apologized publicly for using offensive language during the event to describe humans.",
+          "quote": "Wang later apologized on X for his language, which included referring to humans as “stupid” and “retards.” Wrote Wang, “It was totally dumb and wrong and that’s on me.”"
+        },
+        {
+          "claim": "Greenoaks founder Neil Mehta defended Wang, stating he had prompted him to take a provocative stance.",
+          "quote": "“I deliberately challenged him to be provocative and explore uncomfortable scenarios about the future of AI,” Mehta said through the X account of his communications team"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "could hollow out the tech economy.",
+          "problem": "Facts state he warned that major tech companies could hollow out the economy, not specifically the 'tech' economy.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "c6ac5f0c05d8",
+      "title": "BRACE-KV Provides Risk-Controlled Budget Selection for KV-Cache Compression",
+      "summary": "BRACE-KV is a new framework that assigns individual cache budgets per request while bounding the likelihood of KV-cache underallocation using calibrated decision thresholds. On LongBench, BRACE-KV achieved the lowest budget usage among calibrated policies, requiring only 38.86% of the FullKV budget.",
+      "why_it_matters": "This framework allows you to safely compress KV-caches while mathematically bounding underallocation risk below user-defined thresholds.",
+      "url": "https://arxiv.org/abs/2612.45573",
+      "source": "arXiv cs.CL",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Introduces risk-controlled adaptive KV-cache budget selection to optimize long-context LLM serving efficiency.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "BRACE-KV is a new framework designed to select an individual cache budget for each request while bounding the likelihood of KV-cache underallocation.",
+          "quote": "We present BRACE-KV, a framework that selects a cache budget for each request while controlling the probability of KV-cache underallocation."
+        },
+        {
+          "claim": "BRACE-KV establishes a stable budget requirement based on the minimal cache budget where all higher evaluated budgets stay within a set tolerance of the uncompressed FullKV score.",
+          "quote": "BRACE-KV defines the stable budget requirement as the smallest cache budget from which all higher tested budgets remain within a predefined performance tolerance of the FullKV score"
+        },
+        {
+          "claim": "Decision thresholds can be calibrated on held-out data to mathematically ensure that future underallocation risk stays below a user-defined threshold.",
+          "quote": "enabling calibration of the decision threshold on held-out data with a high-probability guarantee over the calibration sample that the future underallocation risk does not exceed a user-specified target."
+        },
+        {
+          "claim": "On LongBench across four 8B model-backend settings, BRACE-KV required only 38.86% of the FullKV budget under the target risk limit, the lowest of any calibrated policy.",
+          "quote": "BRACE-KV with critical-score calibration uses the lowest mean selected budget of any calibrated policy, 38.86% of FullKV under the prescribed underallocation risk limit."
+        },
+        {
+          "claim": "A calibrated fixed budget policy subject to the identical risk target requires 2.32 times the budget of BRACE-KV.",
+          "quote": "A calibrated fixed policy subject to the same limit uses 2.32x as much budget."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "603570613a62",
+      "title": "Aevum Verifies LLM Inference Integrity via Deterministic Replay",
+      "summary": "Aevum is a new framework that uses deterministic replay and a single prefill pass to verify LLM inference integrity and detect secret provider deviations. The system achieves a 10x throughput speedup compared to standard recomputation-based verification approaches.",
+      "why_it_matters": "Cloud consumers can now efficiently verify that inference providers are adhering to agreed-upon model settings without incurring massive recomputation overhead.",
+      "url": "https://arxiv.org/abs/2612.45611",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Proposes deterministic replay to verify cloud LLM inference settings and integrity at scale.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Cloud service providers may secretly deviate from agreed-upon client settings when running large language model inference.",
+          "quote": "service providers may deviate from client-specified settings during inference while still generating seemingly correct results."
+        },
+        {
+          "claim": "Aevum is a new framework designed to provide accurate and scalable verification of LLM inference integrity using deterministic replay.",
+          "quote": "We present Aevum, a framework for accurate and scalable verification of LLM inference integrity through deterministic replay."
+        },
+        {
+          "claim": "Aevum cuts down recomputation costs by using a single prefill pass instead of re-executing token-by-token and selectively replaying required computation regions.",
+          "quote": "Aevum reduces recomputation costs by replacing token-by-token model re-execution with a single prefill pass and selectively replaying computation regions from their required boundary states."
+        },
+        {
+          "claim": "The framework minimizes overhead for providers by sharing evidence collection and utilizing asynchronous state transfer to maintain static CUDA Graph execution.",
+          "quote": "reducing provider overhead through shared evidence collection and asynchronous state transfer that preserve static CUDA Graph execution."
+        },
+        {
+          "claim": "Full verification with Aevum achieves approximately a 10x throughput speedup compared to current recomputation-based verification approaches.",
+          "quote": "its full verification can achieve about $10\\times$ speed-up regarding verification throughput against existing recomputation-based verification."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}
