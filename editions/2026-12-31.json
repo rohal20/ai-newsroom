@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "day": "2026-12-31",
+  "started": "2026-12-31T09:17:37Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent developments include the release of the Dory2.0 looped language model, new California AI watermarking legislation, a detection method for disguised refusal removal, internal Meta predictions on AI economic impacts, and a benchmark for evaluating LLM agent approval requests.",
+  "fetch": {
+    "fetched": 558,
+    "unique": 478,
+    "feeds_ok": 4,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 220,
+      "arXiv cs.AI": 333,
+      "Hugging Face Blog": 0,
+      "TechCrunch AI": 3,
+      "MIT News AI": 0,
+      "Hacker News": 2
+    },
+    "seconds": 10.4
+  },
+  "candidates": 21,
+  "seconds": {
+    "editor": 4.7,
+    "researcher": 172.2,
+    "writer": 6.1,
+    "critic": 10.6
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "c45e795b8936",
+      "title": "Dory2.0 4B: A Looped Language Model With Adaptive Compute",
+      "summary": "Dory2.0 is a 4-billion-parameter looped language model that adapts its inference compute budget using a shared recurrent block applied one to four times. Depth distillation and self-speculative decoding allow the model to scale benchmark performance and boost decoding throughput, with model weights released in BF16, NVFP4, and GGUF formats.",
+      "why_it_matters": "You can deploy a 4B model that scales to rival much larger systems while cutting output length and improving throughput via variable loop execution.",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "source": "arXiv cs.CL",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Novel 4B hybrid architecture showing performance scaling directly with inference loop iterations.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Dory2.0 is a 4B-parameter looped language model capable of adapting to different inference compute budgets using a shared recurrent block applied one to four times.",
+          "quote": "Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets"
+        },
+        {
+          "claim": "A post-training process called depth distillation enables the model to improve performance across all loop counts by having deeper loops teach shallower loops.",
+          "quote": "We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count"
+        },
+        {
+          "claim": "Scaling Dory2.0's execution from one to four loops increases benchmark performance from 43.3 to 58.6, rivaling a model with nearly nine times the parameters while cutting output length by 44%.",
+          "quote": "Across 13 benchmarks, increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6, on par with a model that has almost 9x as many total parameters"
+        },
+        {
+          "claim": "Self-speculative decoding allows Dory2.0 to boost decoding throughput by up to 1.78x relative to standard four-loop execution using the identical checkpoint.",
+          "quote": "self-speculative decoding, which achieves up to 1.78x the decode throughput of standard four-loop decoding using the same checkpoint."
+        },
+        {
+          "claim": "The model weights for Dory2.0 have been released in BF16, NVFP4, and GGUF formats.",
+          "quote": "We release Dory2.0 weights in BF16, NVFP4, and GGUF formats."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "5217b11db7ee",
+      "title": "California Law Mandates Embedded Disclosures for Generative AI",
+      "summary": "A new California law requires any individual producing a generative AI model accessible to Californians to embed tamper-resistant metadata like provider names and timestamps into outputs starting January 1. Additionally, platforms with over two million monthly users must detect and display these marks on uploaded content, with violations carrying a $5,000 penalty.",
+      "why_it_matters": "You must ensure your generative AI tools and platforms serving California users embed required metadata and display disclosure marks to avoid financial penalties.",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "reclaimthenet.org via Hacker News",
+      "domain": "reclaimthenet.org",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Major state regulatory move impacting compliance requirements for generative AI tools and watermarking.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "A new California law taking effect January 1 bans platforms from knowingly distributing AI systems that generate images, video, or audio without embedded disclosures.",
+          "quote": "A GenAI system hosting platform shall not knowingly make available a GenAI system that does not place disclosures."
+        },
+        {
+          "claim": "Under SB 1000, any individual who produces a generative AI model accessible to Californians is subject to the rules, removing a prior threshold of one million monthly users.",
+          "quote": "Before that, only systems with more than a million monthly users were covered; now it's anybody who \"creates, codes, or otherwise produces\" a model"
+        },
+        {
+          "claim": "AI models must embed specific data into outputs, including the provider's name, a date, a time, and a unique identifier that is extremely difficult to tamper with or remove.",
+          "quote": "What is clear is that the mark has to be \"permanent or extraordinarily difficult to remove or tamper with\""
+        },
+        {
+          "claim": "Violating these disclosure requirements carries a penalty of $5,000 per violation.",
+          "quote": "As ever, there is a stick: $5,000 for each violation."
+        },
+        {
+          "claim": "Platforms such as social media, search engines, and messaging services with over two million monthly users must detect and display these marks on uploaded content starting January 1.",
+          "quote": "Social media, search engines, and large messaging services with over 2,000,000 monthly users must now look for these marks in user-uploaded content and display them to other users."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "66f73efb0f03",
+      "title": "UNVEIL Detects Disguised Refusal Removal in Open-Weight Models",
+      "summary": "Open-weight language models can have their refusal mechanisms stripped and hidden from standard audits using reparameterisation. Researchers developed UNVEIL, which successfully identified 97% of tested attack cases across models up to 9B parameters with zero false alarms on benign fine-tunes.",
+      "why_it_matters": "You can use UNVEIL to reliably audit open-weight models for hidden weight disguises and stripped refusal mechanisms.",
+      "url": "https://arxiv.org/abs/2612.47488",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Introduces detection mechanisms for disguised refusal removal (abliteration) in open-weight language models.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Open-weight language models can be abliterated by having their refusal mechanisms stripped out and then republished without obvious signs of modification.",
+          "quote": "A model can be abliterated, its refusal behaviour removed by projecting a few directions out of its weights, and republished on a public hub as an ordinary fine-tune"
+        },
+        {
+          "claim": "Actors can hide changes made to model weights from standard audits through reparameterisation.",
+          "quote": "Existing weight-based audits compare a checkpoint with its base, but an editor can disguise the edit by reparameterising the weights without changing the model's function."
+        },
+        {
+          "claim": "Researchers developed UNVEIL to reverse weight disguises and analyze the specific content stripped from the base model.",
+          "quote": "We propose UNVEIL, which undoes these reparameterisations and tests whether the content removed from the base is concentrated in a few directions."
+        },
+        {
+          "claim": "UNVEIL successfully identified 97% of 209 tested attack cases across models of up to 9B parameters with zero false alarms on benign fine-tunes.",
+          "quote": "Under reparameterisation, repair and decoy attacks on public checkpoints of up to 9B parameters, UNVEIL detects 97% of 209 attacked cases with no false alarm on 60 benign fine-tunes"
+        },
+        {
+          "claim": "UNVEIL outperforms the strongest existing baseline, which achieved a 74% detection rate.",
+          "quote": "against 74% for the strongest baseline, and 97% at a 2.6% false-positive rate with cross-family thresholds."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "fe00794231f4",
+      "title": "Wang Predicts Economic Disruption and Wealth Redistribution from AI",
+      "summary": "During an event, Wang asserted that AI would surpass humans in building businesses and potentially hollow out the broader economy. Wang also predicted that governments would eventually step in to redistribute the massive wealth created by AI.",
+      "why_it_matters": "Expectations of extreme economic restructuring and government intervention point toward significant future shifts in how wealth and business operations are managed.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Reveals internal Meta leadership perspectives contrasting with public statements on AI progress.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "During the event, Wang asserted that AI would surpass humans in building businesses and potentially hollow out the broader economy.",
+          "quote": "Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy."
+        },
+        {
+          "claim": "Wang also predicted that governments would eventually step in to redistribute the massive wealth created by AI.",
+          "quote": "he said governments would redistribute the enormous wealth AI creates."
+        },
+        {
+          "claim": "Following the report, Wang posted an apology on X regarding the offensive language he used during the talk.",
+          "quote": "Wang later apologized on X for his language, which included referring to humans as “stupid” and “retards.”"
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": [
+        {
+          "text": "Meta's chief AI officer",
+          "problem": "The verified facts state Wang made these assertions, but do not state that he is Meta's chief AI officer.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "fe367ffbde51",
+      "title": "SignoffBench Evaluates LLM Agent Approval Requests",
+      "summary": "An audit of deployed products revealed that approval fields only ask about action purposes rather than problems, and small models improperly request approval in 45% of cases warranting a stop. To address this, researchers introduced SignoffBench with 240 paired scenarios, showing that asking openly for effects, fit, and grounds improves summary quality without increasing false alarms.",
+      "why_it_matters": "You can use the findings from SignoffBench to redesign how your LLM agents prompt users for approval, preventing dangerous misclassifications.",
+      "url": "https://arxiv.org/abs/2612.47438",
+      "source": "arXiv cs.CL",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Audits human-in-the-loop safety summaries in 19 commercial agent deployments.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "An audit of 19 deployed products revealed that approval fields only ask about action purposes or needs, never about problems.",
+          "quote": "An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered."
+        },
+        {
+          "claim": "The researchers introduced SignoffBench, which consists of 240 paired scenarios to test agent approval requests.",
+          "quote": "We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending actions, differing in one tool output that decides whether to halt or approve."
+        },
+        {
+          "claim": "Small models improperly request approval in 45% of cases that actually warrant stopping.",
+          "quote": "small models request approval in 45% of cases that should be stopped and omit the decisive fact in 44% of those requests."
+        },
+        {
+          "claim": "Asking openly for effects, fit, and grounds improves the quality of the summaries without increasing false alarms.",
+          "quote": "Asking for effects, fit, and grounds improves summaries without adding false alarms."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}

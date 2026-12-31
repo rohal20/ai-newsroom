@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Wednesday 30 December 2026](2026-12-30.md): Recent AI research addresses critical engineering challenges including flaky agent testing, large-scale multi-agent routing, KV-cache compression risk control, and verifiable LLM inference, alongside industry discussions on AI economic impact.
+**Latest:** [Thursday 31 December 2026](2026-12-31.md): Recent developments include the release of the Dory2.0 looped language model, new California AI watermarking legislation, a detection method for disguised refusal removal, internal Meta predictions on AI economic impacts, and a benchmark for evaluating LLM agent approval requests.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Thu 31 Dec 2026](2026-12-31.md) | Recent developments include the release of the Dory2.0 looped language model, new California AI watermarking legislation, a detection method for disguised refusal removal, internal Meta predictions on AI economic impacts, and a benchmark for evaluating LLM agent approval requests. | 5 | 1 rewritten |
 | [Wed 30 Dec 2026](2026-12-30.md) | Recent AI research addresses critical engineering challenges including flaky agent testing, large-scale multi-agent routing, KV-cache compression risk control, and verifiable LLM inference, alongside industry discussions on AI economic impact. | 5 | 1 rewritten |
 | [Tue 29 Dec 2026](2026-12-29.md) | Recent developments cover Claude Desktop removing a fraud prevention module, analyses showing AI 'rogue' incidents stem from human prompts, new chip export controls passing despite warnings, and shifting employment and vulnerability trends in tech. | 5 | 1 rewritten, 1 facts only |
 | [Mon 28 Dec 2026](2026-12-28.md) | Tech giants are safeguarding cryptography and facing geopolitical chip tensions, while Asia-Pacific suffers AI-assisted cyberattacks and researchers run neural nets inside Super Mario Bros. | 5 | 1 rewritten |
