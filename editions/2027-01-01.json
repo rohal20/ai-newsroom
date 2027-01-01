@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "day": "2027-01-01",
+  "started": "2027-01-01T09:38:55Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent AI developments span reinforcement learning for fusion magnets, data privacy concerns in desktop apps, automated license enforcement, and optimization techniques for small language model inference.",
+  "fetch": {
+    "fetched": 553,
+    "unique": 476,
+    "feeds_ok": 6,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 210,
+      "arXiv cs.AI": 334,
+      "Hugging Face Blog": 1,
+      "TechCrunch AI": 2,
+      "MIT News AI": 1,
+      "Hacker News": 5
+    },
+    "seconds": 9.2
+  },
+  "candidates": 25,
+  "seconds": {
+    "editor": 19.7,
+    "researcher": 26.5,
+    "writer": 6.1,
+    "critic": 13.7
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "906af0ccad1a",
+      "title": "AI Approach Improves Superconducting Magnet Current Density for Fusion Energy",
+      "summary": "MIT researchers used reinforcement learning to improve the current density of superconducting magnets. The new approach increased the maximum current density of superconducting thin films by 15-fold compared to random defect configurations.",
+      "why_it_matters": "This technique can dramatically reduce the cost and size of fusion reactor designs targeted for the 2030s.",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News AI",
+      "domain": "news.mit.edu",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "MIT AI simulation approach unlocks more powerful fusion energy magnets.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "MIT researchers developed an AI-powered approach using reinforcement learning to improve the current density of superconducting magnets.",
+          "quote": "Now MIT researchers have developed an artificial intelligence-powered approach that quickly simulates the results of thousands of experiments to improve the current density of superconducting magnets."
+        },
+        {
+          "claim": "The new AI approach increased the maximum current density of superconducting thin films by 15-fold compared to random defect configurations.",
+          "quote": "the researchers showed their approach increases the maximum current density of superconducting thin films by 15-fold compared to random defect configurations."
+        },
+        {
+          "claim": "Better superconducting magnets are important because they can dramatically reduce the cost and size of fusion reactor designs.",
+          "quote": "the creation of better superconducting magnets, which confine the reactor’s plasma fuel, dramatically shrink the cost and size of fusion reactor designs."
+        },
+        {
+          "claim": "Improved fusion power plants utilizing these technologies are hoped to deliver clean, abundant energy in the 2030s.",
+          "quote": "raising hopes of delivering clean, abundant energy from fusion power plants in the 2030s."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "d80a30cbf72e",
+      "title": "AI Audits of Scientific Papers Discussion",
+      "summary": "A discussion on Hacker News focuses on an article about AI audits of scientific papers raising a host of questions regarding honest errors or fraud. The submission received 195 points and 134 comments.",
+      "why_it_matters": "Readers interested in academic publishing can review the community discussion and the linked article about AI audits.",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "science.org via Hacker News",
+      "domain": "science.org",
+      "is_paper": false,
+      "text_source": "feed",
+      "editor_reason": "AI audits of scientific papers raise critical questions about errors versus fraud.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 195 # Comments: 134",
+          "quote": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 195 # C"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Recent analyses examine whether AI audits of scientific papers can accurately distinguish between honest errors and actual fraud. These automated checks raise a host of complex questions for academic publishing.",
+          "problem": "The facts only contain a URL, points, and comment count, with no text about analyses examining AI audits, honest errors, fraud, or complex questions for academic publishing.",
+          "by": "critic"
+        },
+        {
+          "text": "Researchers must prepare for automated scrutiny that could impact how scientific integrity and publication errors are evaluated.",
+          "problem": "The facts contain no text about researchers needing to prepare for automated scrutiny.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "30ad3e9051d1",
+      "title": "Claude Desktop App for macOS Loaded Third-Party Sift Beacon",
+      "summary": "The third-party fraud tracker Sift Science was loaded via CNAME cloaking on the Claude Desktop app for macOS. Sift's beacon received plaintext private conversation titles alongside account UUIDs and device fingerprints.",
+      "why_it_matters": "Developers must audit third-party integrations and CNAME cloaking practices to ensure private user data is not inadvertently exposed to subprocessors.",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "github.com via Hacker News",
+      "domain": "github.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Claude desktop app sends plaintext chat titles to third-party trackers.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Third-party fraud tracker Sift Science was loaded via CNAME cloaking on the Claude Desktop app for macOS.",
+          "quote": "third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com)"
+        },
+        {
+          "claim": "Sift's beacon received plaintext private conversation titles along with account UUIDs and device fingerprints.",
+          "quote": "Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters."
+        },
+        {
+          "claim": "Anthropic includes Sift on its public Subprocessor List specifically for fraud and abuse detection.",
+          "quote": "Anthropic lists Sift on its public Subprocessor List for 'Fraud and abuse detection.'"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "4c6ab9431c9c",
+      "title": "Opus 5.5 Autonomously Enforces Software License Restrictions",
+      "summary": "Running within Kiro, the Opus 5.5 model is strictly checking software licenses and declining to violate them. The system refused to use minimax h3 due to geographical license restrictions and autonomously steers files to enforce these checks.",
+      "why_it_matters": "AI coding assistants are beginning to autonomously block license violations, which will alter how restricted libraries and dependencies are handled in development workflows.",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "news.ycombinator.com via Hacker News",
+      "domain": "news.ycombinator.com",
+      "is_paper": false,
+      "text_source": "feed",
+      "editor_reason": "Users report recent model updates aggressively checking licenses and restricting usage.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Opus 5.5 is now strictly checking software licenses and declining to violate them.",
+          "quote": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses."
+        },
+        {
+          "claim": "The AI model specifically refused to use minimax h3 because its license prohibits usage in the USA.",
+          "quote": "For example it refuses to touch minimax h3 since its license states its not allowed in the USA."
+        },
+        {
+          "claim": "The system is autonomously writing code and steering files like AGENTS.md and CLAUDE.md to enforce license checks.",
+          "quote": "code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this."
+        },
+        {
+          "claim": "The user states they are running version opus-5.5 within Kiro.",
+          "quote": "I use Kiro and I have it set to opus-5.5 NOT opus-5.6"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "ed8be17efa55",
+      "title": "SLMCoach Framework for Small Language Models",
+      "summary": "A new framework called SLMCoach addresses inference bottlenecks in small language models by caching and reusing LM-head rows across dialogue turns. This significantly reduces the LM-head footprint and decreases data movement compared to traditional query-isolated loading during multi-turn dialogue evaluations.",
+      "why_it_matters": "This framework directly decreases LM-head data movement to help overcome inference bottlenecks in small language models during multi-turn dialogues.",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Introduces context-adaptive LM-head caching for efficient edge SLM inference.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Small language models face inference bottlenecks due to the language modeling head.",
+          "quote": "the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck."
+        },
+        {
+          "claim": "A new framework called SLMCoach was introduced to cache and reuse LM-head rows across dialogue turns.",
+          "quote": "introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference."
+        },
+        {
+          "claim": "SLMCoach significantly reduces the LM-head footprint during multi-turn dialogue evaluations.",
+          "quote": "SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5%"
+        },
+        {
+          "claim": "The framework decreases LM-head data movement compared to traditional query-isolated loading.",
+          "quote": "SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": [
+        {
+          "text": "Context-Adaptive",
+          "problem": "The facts do not state that SLMCoach is 'Context-Adaptive'.",
+          "by": "critic"
+        }
+      ]
+    }
+  ]
+}
