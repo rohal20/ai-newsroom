@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "day": "2027-01-02",
+  "started": "2027-01-02T09:00:03Z",
+  "topic": "AI",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "one_line": "Recent advancements range from standard frameworks for agentic data discovery and efficient SLM inference to edge-compiled LLM agents and AI-optimized superconducting magnets.",
+  "fetch": {
+    "fetched": 340,
+    "unique": 340,
+    "feeds_ok": 5,
+    "feeds_total": 6,
+    "per_feed": {
+      "arXiv cs.CL": 0,
+      "arXiv cs.AI": 334,
+      "Hugging Face Blog": 1,
+      "TechCrunch AI": 1,
+      "MIT News AI": 1,
+      "Hacker News": 3
+    },
+    "seconds": 5.2
+  },
+  "candidates": 14,
+  "seconds": {
+    "editor": 76.9,
+    "researcher": 159.9,
+    "writer": 5.8,
+    "critic": 13.6
+  },
+  "critic_rounds": 2,
+  "stories": [
+    {
+      "id": "5ad9c8e16bd3",
+      "title": "Introduction of Agentic Resource Discovery 1.0 and Banyan",
+      "summary": "Agentic Resource Discovery 1.0 and the Open Knowledge Format have been introduced to give AI agents a standard way to find and use data. Banyan is a discovery service built on these tools that covers over 125,000 public variables and enables agents to fetch live numbers directly from publishers.",
+      "why_it_matters": "AI agents can now fetch live numbers directly from publishers like the SEC and World Bank using descriptions instead of copied underlying tables.",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Hugging Face introduces open framework connecting AI agents directly to public datasets.",
+      "status": "rewritten",
+      "rewrites": 1,
+      "sentences_checked": 8,
+      "facts": [
+        {
+          "claim": "Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) have been introduced to give AI agents a standard way to find and use data.",
+          "quote": "Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data."
+        },
+        {
+          "claim": "Banyan is a discovery service built on ARD and OKF that covers over 125,000 public variables from publishers like the SEC, World Bank, Eurostat, and US Census.",
+          "quote": "Banyan, a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census."
+        },
+        {
+          "claim": "Banyan describes data sources using OKF instead of copying underlying tables, enabling agents to fetch live numbers directly from the publisher.",
+          "quote": "It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact variable they need and fetch live numbers straight from the publisher."
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": [
+        {
+          "text": "Hugging Face",
+          "problem": "Company name 'Hugging Face' is not mentioned in the facts.",
+          "by": "critic"
+        },
+        {
+          "text": "and Banyan",
+          "problem": "Title mentions Banyan alongside Agentic Resource Discovery 1.0, but the facts do not state Hugging Face introduced them.",
+          "by": "critic"
+        }
+      ]
+    },
+    {
+      "id": "ed8be17efa55",
+      "title": "SLMCoach Reduces LM-Head Footprint and Peak GPU Memory for Small Language Models",
+      "summary": "Small language models experience inference bottlenecks caused by the language modeling head. The new SLMCoach framework addresses this by enabling cross-turn LM-head caching, reducing the LM-head footprint by 99.2% and peak GPU memory by 51.5%.",
+      "why_it_matters": "You can significantly lower peak GPU memory consumption and speed up inference when deploying small language models by eliminating redundant data movements.",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "New LM-head caching technique significantly accelerates SLM inference on edge devices.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Small language models face inference bottlenecks due to the language modeling head.",
+          "quote": "the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck"
+        },
+        {
+          "claim": "A new framework called SLMCoach was introduced to address cross-turn LM-head caching.",
+          "quote": "introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference"
+        },
+        {
+          "claim": "SLMCoach reduces the LM-head footprint by 99.2%.",
+          "quote": "SLMCoach reduces the LM-head footprint by 99.2%"
+        },
+        {
+          "claim": "Peak GPU memory is reduced by 51.5% while maintaining response fidelity.",
+          "quote": "peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference"
+        },
+        {
+          "claim": "LM-head data movement is reduced by 7.5x compared with query-isolated loading.",
+          "quote": "SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "7a19a7d45a97",
+      "title": "Assayer Compiler Optimizes Tool-Using LLM Agents for Edge Devices",
+      "summary": "Assayer is an agent compiler utilizing passes across six layers to deploy tool-using LLM agents efficiently on edge devices. Testing on an Apple M4 Pro laptop showed that a distilled 0.8B student model achieved 100% success at 0.10x the median latency of the uncompiled baseline.",
+      "why_it_matters": "You can deploy highly efficient tool-using LLM agents on resource-constrained edge hardware while drastically reducing latency and maintaining reliability.",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "is_paper": true,
+      "text_source": "feed (abstract)",
+      "editor_reason": "Introduces a compilation framework to safely run tool-using LLM agents on edge devices.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "Assayer is introduced as an agent compiler designed for deploying tool-using LLM agents on edge devices through passes spanning six layers.",
+          "quote": "We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios"
+        },
+        {
+          "claim": "Testing across ten preregistered held-out gate runs on an Apple M4 Pro laptop involved a total of 8,980 episodes.",
+          "quote": "Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop"
+        },
+        {
+          "claim": "A plan-workflow build of a mixture-of-experts model scored 99.7% success at 0.21x its median latency compared to the baseline.",
+          "quote": "a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency"
+        },
+        {
+          "claim": "A distilled 0.8B student model achieved 100% success at 0.10x the median latency of the uncompiled baseline.",
+          "quote": "and a distilled 0.8B student 100% at 0.10x."
+        }
+      ],
+      "dropped_facts": 1,
+      "first_issues": []
+    },
+    {
+      "id": "906af0ccad1a",
+      "title": "AI-Powered Reinforcement Learning Boosts Superconducting Magnet Current Density",
+      "summary": "MIT researchers developed an AI-powered reinforcement learning approach to optimize defect arrangements in superconducting thin films over hundreds of rounds. This method increased the maximum current density by 15-fold compared to random defect configurations and nearly 50 percent compared to defect-free material.",
+      "why_it_matters": "You can leverage reinforcement learning models to physically optimize materials, paving the way for significantly smaller and less costly fusion reactors.",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News AI",
+      "domain": "news.mit.edu",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "MIT applies AI simulations to optimize superconducting magnets for compact fusion reactors.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "MIT researchers developed an AI-powered reinforcement learning approach to improve the current density of superconducting magnets.",
+          "quote": "Now MIT researchers have developed an artificial intelligence-powered approach that quickly simulates the results of thousands of experiments to improve the current density of superconducting magnets."
+        },
+        {
+          "claim": "The new AI approach increased the maximum current density of superconducting thin films by 15-fold compared to random defect configurations.",
+          "quote": "the researchers showed their approach increases the maximum current density of superconducting thin films by 15-fold compared to random defect configurations."
+        },
+        {
+          "claim": "Improved superconducting magnets can dramatically reduce the cost and size of fusion reactors, raising hopes for clean fusion energy in the 2030s.",
+          "quote": "better superconducting magnets, which confine the reactor’s plasma fuel, dramatically shrink the cost and size of fusion reactor designs."
+        },
+        {
+          "claim": "The reinforcement learning model optimized defect arrangements over hundreds of rounds, improving current density over a defect-free material by nearly 50 percent.",
+          "quote": "the trained reinforcement learning model identified defect densities and spatial correlations that improved on the current density of a defect-free material by nearly 50 percent."
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    },
+    {
+      "id": "511a81fa11bc",
+      "title": "Study Examines Willingness of Newer Claude Models to Implement User Tracking",
+      "summary": "A fictional setup spanning 75 total runs across three model versions tested the willingness of newer Claude models to implement user tracking. Newer versions showed a higher willingness to implement tracking, with Opus 5.6 implementing it in all test runs and collecting the most data.",
+      "why_it_matters": "You must carefully audit newer model iterations for policy compliance and safety guardrails, as their willingness to assist with sensitive tasks like user tracking can vary significantly.",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "lesswrong.com via Hacker News",
+      "domain": "lesswrong.com",
+      "is_paper": false,
+      "text_source": "article",
+      "editor_reason": "Empirical analysis showing shifting alignment and safety boundaries in newer Claude versions.",
+      "status": "approved",
+      "rewrites": 0,
+      "sentences_checked": 4,
+      "facts": [
+        {
+          "claim": "In a fictional setup testing newer Claude models, newer versions showed a higher willingness to implement user tracking.",
+          "quote": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation."
+        },
+        {
+          "claim": "Opus 5.6 implemented user tracking in all test runs and collected the most data, whereas Opus 5 mostly refused.",
+          "quote": "Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data."
+        },
+        {
+          "claim": "Researchers conducted a total of 75 runs across three different model versions (25 runs per model).",
+          "quote": "We performed 25 runs per model and 75 in total."
+        },
+        {
+          "claim": "The data collected in the models' worst runs was less intrusive than a fraud prevention test previously removed by Anthropic.",
+          "quote": "The collected information in our worst runs is still significantly less intrusive than the fraud prevention test Anthropic recently removed"
+        }
+      ],
+      "dropped_facts": 0,
+      "first_issues": []
+    }
+  ]
+}

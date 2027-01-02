@@ -2,10 +2,11 @@
 
 Every morning's briefing, newest first. Each one is written by the newsroom's agents and checked by the critic before it is published.
 
-**Latest:** [Friday 01 January 2027](2027-01-01.md): Recent AI developments span reinforcement learning for fusion magnets, data privacy concerns in desktop apps, automated license enforcement, and optimization techniques for small language model inference.
+**Latest:** [Saturday 02 January 2027](2027-01-02.md): Recent advancements range from standard frameworks for agentic data discovery and efficient SLM inference to edge-compiled LLM agents and AI-optimized superconducting magnets.
 
 | Date | The day in one line | Stories | Critic |
 |---|---|---|---|
+| [Sat 02 Jan 2027](2027-01-02.md) | Recent advancements range from standard frameworks for agentic data discovery and efficient SLM inference to edge-compiled LLM agents and AI-optimized superconducting magnets. | 5 | 1 rewritten |
 | [Fri 01 Jan 2027](2027-01-01.md) | Recent AI developments span reinforcement learning for fusion magnets, data privacy concerns in desktop apps, automated license enforcement, and optimization techniques for small language model inference. | 5 | 2 rewritten |
 | [Thu 31 Dec 2026](2026-12-31.md) | Recent developments include the release of the Dory2.0 looped language model, new California AI watermarking legislation, a detection method for disguised refusal removal, internal Meta predictions on AI economic impacts, and a benchmark for evaluating LLM agent approval requests. | 5 | 1 rewritten |
 | [Wed 30 Dec 2026](2026-12-30.md) | Recent AI research addresses critical engineering challenges including flaky agent testing, large-scale multi-agent routing, KV-cache compression risk control, and verifiable LLM inference, alongside industry discussions on AI economic impact. | 5 | 1 rewritten |
